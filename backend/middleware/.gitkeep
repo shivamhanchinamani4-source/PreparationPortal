@@ -1,0 +1,2 @@
+# Middleware folder for MVC architecture
+# Middleware handles request pre-processing, validation, and error handling.

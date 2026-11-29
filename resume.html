@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATS Resume Preparation & Builder | PrepLaunch Portal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-brand">
+        <div class="brand-icon">P</div>
+        <div>Prep<span>Launch</span></div>
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">☰</button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="aptitude.html" class="nav-link">Aptitude</a>
+        <a href="technical.html" class="nav-link">Technical</a>
+        <a href="coding.html" class="nav-link">Coding</a>
+        <a href="interview.html" class="nav-link">Interview</a>
+        <a href="companies.html" class="nav-link">Companies</a>
+        <a href="resume.html" class="nav-link active">Resume</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+      </div>
+
+      <div class="nav-auth" id="navAuth">
+        <!-- Dynamic -->
+      </div>
+    </div>
+  </nav>
+
+  <main style="flex: 1; padding: 2.5rem 0;">
+    <div class="container">
+
+      <!-- Header Banner -->
+      <div class="card" style="margin-bottom: 2rem; background: linear-gradient(135deg, #1e293b, #334155); color: white; border: none; padding: 2rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+          <div>
+            <span class="badge" style="background: rgba(255,255,255,0.15); color: #38bdf8; margin-bottom: 0.5rem;">
+              ATS-Optimized Engineering Resume Builder
+            </span>
+            <h1 style="font-size: 2rem; font-weight: 800; margin-bottom: 0.35rem;">
+              Resume Preparation & Readiness Audit
+            </h1>
+            <p style="color: #cbd5e1; font-size: 0.95rem;">
+              Craft a clean, professional, single-column ATS resume with live preview, real-time score auditing, and one-click PDF printing.
+            </p>
+          </div>
+          <div style="display: flex; gap: 0.75rem;">
+            <button class="btn btn-secondary" onclick="loadSampleResume()">
+              📋 Load Sample CSE Resume
+            </button>
+            <button class="btn btn-primary" onclick="printResume()">
+              🖨️ Print / Save as PDF
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ATS Score Bar Card -->
+      <div class="card" style="margin-bottom: 2rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+          <div>
+            <strong style="font-size: 1.05rem; color: var(--text-main);">ATS Compatibility & Readiness Score:</strong>
+            <span style="font-size: 0.85rem; color: var(--text-muted); margin-left: 0.5rem;">Based on contact info, skills categorization, and quantifiable metrics</span>
+          </div>
+          <span class="badge badge-success" id="atsScoreBadge" style="font-size: 0.9rem; padding: 0.4rem 0.85rem;">95 / 100</span>
+        </div>
+        <div style="width: 100%; height: 10px; background: var(--bg-subtle); border-radius: var(--radius-full); overflow: hidden;">
+          <div id="atsScoreBar" style="width: 95%; height: 100%; background: linear-gradient(90deg, #10b981, #059669); border-radius: var(--radius-full); transition: width 0.4s ease;"></div>
+        </div>
+      </div>
+
+      <!-- Main Resume Workspace: Left Form, Right Preview -->
+      <div class="resume-layout">
+        
+        <!-- Left: Form Editor & ATS Checklist -->
+        <div class="resume-editor-panel">
+          
+          <!-- Template selector -->
+          <div style="margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
+            <label class="form-label">Select Resume Template</label>
+            <div style="display: flex; gap: 0.5rem;">
+              <button class="btn btn-sm btn-outline template-btn active" data-template="modern">Modern Clean</button>
+              <button class="btn btn-sm btn-outline template-btn" data-template="classic">Classic Corporate</button>
+              <button class="btn btn-sm btn-outline template-btn" data-template="minimal">Minimalist Tech</button>
+            </div>
+          </div>
+
+          <form id="resumeForm">
+            <!-- 1. Personal Details -->
+            <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--primary); margin-bottom: 1rem;">
+              1. Personal & Contact Information
+            </h3>
+            <div class="form-group">
+              <label class="form-label" for="resName">Full Name</label>
+              <input type="text" id="resName" class="form-control" placeholder="Rahul Sharma">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="resEmail">Email Address</label>
+                <input type="email" id="resEmail" class="form-control" placeholder="rahul@college.edu">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="resPhone">Phone Number</label>
+                <input type="text" id="resPhone" class="form-control" placeholder="+91 98765 43210">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="resLocation">City, Country</label>
+                <input type="text" id="resLocation" class="form-control" placeholder="Bangalore, India">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="resLinkedin">LinkedIn Profile Handle</label>
+                <input type="text" id="resLinkedin" class="form-control" placeholder="linkedin.com/in/username">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="resGithub">GitHub Profile Handle</label>
+              <input type="text" id="resGithub" class="form-control" placeholder="github.com/username">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="resSummary">Professional Summary</label>
+              <textarea id="resSummary" class="form-control" rows="3" placeholder="Brief summary highlighting core CS strengths and engineering focus..."></textarea>
+            </div>
+
+            <!-- 2. Education -->
+            <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--primary); margin: 1.75rem 0 1rem;">
+              2. Education Details
+            </h3>
+            <div class="form-group">
+              <label class="form-label" for="resEducation">Degree | Institution | Year | CGPA (One per line)</label>
+              <textarea id="resEducation" class="form-control" rows="3" placeholder="B.Tech in CSE | National Institute of Technology | 2022 - 2026 | CGPA: 8.85&#10;12th CBSE | Delhi Public School | 2020 - 2022 | 94.2%"></textarea>
+            </div>
+
+            <!-- 3. Technical Skills -->
+            <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--primary); margin: 1.75rem 0 1rem;">
+              3. Technical Skills
+            </h3>
+            <div class="form-group">
+              <label class="form-label" for="resLanguages">Programming Languages</label>
+              <input type="text" id="resLanguages" class="form-control" placeholder="Java, C++, Python, JavaScript, SQL">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="resFrameworks">Frameworks & Libraries</label>
+              <input type="text" id="resFrameworks" class="form-control" placeholder="React, Node.js, Spring Boot, Express">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="resDatabases">Databases & Cloud</label>
+              <input type="text" id="resDatabases" class="form-control" placeholder="PostgreSQL, MongoDB, Redis, AWS">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="resTools">Developer Tools</label>
+              <input type="text" id="resTools" class="form-control" placeholder="Git, GitHub, Docker, Postman, Linux">
+            </div>
+
+            <!-- 4. Projects -->
+            <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--primary); margin: 1.75rem 0 1rem;">
+              4. Technical Projects
+            </h3>
+            <div class="form-group">
+              <label class="form-label" for="resProjects">Project Title (Tech Stack) followed by bullet points with quantifiable impact</label>
+              <textarea id="resProjects" class="form-control" rows="6" placeholder="Placement Portal (HTML, CSS, JS)&#10;• Built complete student placement platform with 500+ aptitude questions&#10;• Designed real-time timed test engine with color-coded palette"></textarea>
+            </div>
+
+            <!-- 5. Experience / Internships -->
+            <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--primary); margin: 1.75rem 0 1rem;">
+              5. Work Experience / Internships
+            </h3>
+            <div class="form-group">
+              <label class="form-label" for="resExperience">Role at Company (Duration) followed by bullet points</label>
+              <textarea id="resExperience" class="form-control" rows="4" placeholder="Software Intern at TechNova (Jun - Aug 2025)&#10;• Optimized backend database queries, improving dashboard latency by 35%"></textarea>
+            </div>
+
+            <!-- 6. Certifications & Achievements -->
+            <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--primary); margin: 1.75rem 0 1rem;">
+              6. Certifications & Achievements
+            </h3>
+            <div class="form-group">
+              <label class="form-label" for="resCertifications">Certifications (One per line)</label>
+              <textarea id="resCertifications" class="form-control" rows="2" placeholder="AWS Certified Cloud Practitioner (2025)"></textarea>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="resAchievements">Honors & Achievements (One per line)</label>
+              <textarea id="resAchievements" class="form-control" rows="2" placeholder="Global Rank 420 in TCS CodeVita&#10;Solved 350+ coding problems on LeetCode"></textarea>
+            </div>
+          </form>
+
+          <!-- ATS Readiness Checklist -->
+          <div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border-color);">
+            <h4 style="font-size: 1rem; font-weight: 700; margin-bottom: 0.75rem;">
+              ✅ ATS Checklist & Readiness Audit
+            </h4>
+            <div id="atsChecklistItems">
+              <!-- Injected by resume.js -->
+            </div>
+          </div>
+
+          <!-- Placement Tips Accordion / Card -->
+          <div class="card" style="margin-top: 2rem; background: var(--bg-subtle);">
+            <h4 style="font-size: 0.95rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--primary);">
+              💡 ATS & Placement Resume Best Practices
+            </h4>
+            <ul style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; display: flex; flex-direction: column; gap: 0.4rem;">
+              <li>• Keep resume strictly to <strong>1 single page</strong> for campus placements.</li>
+              <li>• Use standard section headers: <em>Education, Technical Skills, Projects, Experience</em>.</li>
+              <li>• Quantify bullet points with numbers: e.g. <em>"reduced latency by 35%", "handled 500+ requests"</em>.</li>
+              <li>• Avoid text boxes, tables, multiple columns, or graphics that confuse ATS parsers.</li>
+              <li>• Save and submit in <strong>PDF format</strong> unless explicitly asked for Word doc.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right: Live Real-time A4 Resume Preview Sheet -->
+        <div class="resume-preview-panel">
+          <div class="resume-sheet" id="resumeSheetPreview">
+            <!-- Rendered live by resume.js -->
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="text-align: center; font-size: 0.825rem; color: var(--text-light);">
+      &copy; 2026 PrepLaunch Portal. Designed for Computer Science & Engineering Students.
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/resume.js"></script>
+</body>
+</html>

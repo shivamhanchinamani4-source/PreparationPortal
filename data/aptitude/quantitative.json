@@ -1,0 +1,2342 @@
+[
+  {
+    "id": "apt_0001",
+    "category": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "Easy",
+    "question": "What is the unit digit in the product (784 * 618 * 917 * 463)?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "Multiply unit digits: 4 * 8 = 32 (unit 2); 2 * 7 = 14 (unit 4); 4 * 3 = 12 (unit 2). So unit digit is 2."
+  },
+  {
+    "id": "apt_0002",
+    "category": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "Easy",
+    "question": "Which of the following numbers is divisible by 9?",
+    "options": [
+      "56721",
+      "47115",
+      "65312",
+      "73214"
+    ],
+    "answer": 1,
+    "explanation": "Sum of digits for 47115 = 4 + 7 + 1 + 1 + 5 = 18, which is divisible by 9."
+  },
+  {
+    "id": "apt_0003",
+    "category": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "Easy",
+    "question": "What is the smallest prime number?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "2 is the smallest prime number and also the only even prime number."
+  },
+  {
+    "id": "apt_0004",
+    "category": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "Easy",
+    "question": "What is the HCF of 108, 288 and 360?",
+    "options": [
+      "18",
+      "24",
+      "36",
+      "72"
+    ],
+    "answer": 2,
+    "explanation": "108 = 36 * 3, 288 = 36 * 8, 360 = 36 * 10. The greatest common divisor is 36."
+  },
+  {
+    "id": "apt_0005",
+    "category": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "Medium",
+    "question": "Find the remainder when 2^31 is divided by 5.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "2^1=2, 2^2=4, 2^3=8\u22613, 2^4=16\u22611 (mod 5). The cycle length is 4. 31 mod 4 = 3. Hence 2^31 \u2261 2^3 \u2261 8 \u2261 3 (mod 5)."
+  },
+  {
+    "id": "apt_0006",
+    "category": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "Medium",
+    "question": "The sum of two numbers is 25 and their difference is 13. Find their product.",
+    "options": [
+      "114",
+      "116",
+      "118",
+      "120"
+    ],
+    "answer": 0,
+    "explanation": "Let numbers be x and y. x + y = 25, x - y = 13. Adding gives 2x = 38 => x = 19, so y = 6. Product = 19 * 6 = 114."
+  },
+  {
+    "id": "apt_0007",
+    "category": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "Medium",
+    "question": "What is the LCM of 2/3, 8/9, 16/81 and 10/27?",
+    "options": [
+      "80/3",
+      "160/3",
+      "160/81",
+      "80/81"
+    ],
+    "answer": 0,
+    "explanation": "LCM of fractions = LCM of numerators / HCF of denominators. LCM(2, 8, 16, 10) = 80. HCF(3, 9, 81, 27) = 3. Result = 80/3."
+  },
+  {
+    "id": "apt_0008",
+    "category": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "Medium",
+    "question": "How many trailing zeros are in 100! (100 factorial)?",
+    "options": [
+      "20",
+      "22",
+      "24",
+      "26"
+    ],
+    "answer": 2,
+    "explanation": "Count of factor 5: [100/5] + [100/25] = 20 + 4 = 24 zeros."
+  },
+  {
+    "id": "apt_0009",
+    "category": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "Hard",
+    "question": "Find the unit digit in (7^95 - 3^58).",
+    "options": [
+      "0",
+      "4",
+      "6",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "7 has cyclicity of 4: 95 mod 4 = 3 => 7^3 ends in 3. 3 has cyclicity of 4: 58 mod 4 = 2 => 3^2 ends in 9. Since 3 < 9, borrow 1: 13 - 9 = 4."
+  },
+  {
+    "id": "apt_0010",
+    "category": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "Hard",
+    "question": "A number when divided by 899 gives a remainder 63. If the same number is divided by 29, the remainder will be:",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Since 899 = 29 * 31 is exactly divisible by 29, the required remainder is simply 63 mod 29 = 5."
+  },
+  {
+    "id": "apt_0011",
+    "category": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "Hard",
+    "question": "What is the remainder when (67^67 + 67) is divided by 68?",
+    "options": [
+      "1",
+      "63",
+      "66",
+      "67"
+    ],
+    "answer": 2,
+    "explanation": "67 \u2261 -1 (mod 68). (-1)^67 + 67 \u2261 -1 + 67 = 66 (mod 68)."
+  },
+  {
+    "id": "apt_0012",
+    "category": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "Hard",
+    "question": "How many natural numbers between 300 and 1000 are divisible by both 7 and 11?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "LCM(7, 11) = 77. Multiples of 77 between 300 and 1000: ceil(300/77) = 4 (4*77=308), floor(1000/77) = 12 (12*77=924). Count = 12 - 4 + 1 = 9."
+  },
+  {
+    "id": "apt_0013",
+    "category": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "Easy",
+    "question": "If 20% of A is equal to 30% of B, what is the ratio of A to B?",
+    "options": [
+      "2:3",
+      "3:2",
+      "5:6",
+      "6:5"
+    ],
+    "answer": 1,
+    "explanation": "0.20 * A = 0.30 * B => A/B = 30/20 = 3/2."
+  },
+  {
+    "id": "apt_0014",
+    "category": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "Easy",
+    "question": "A student needs 35% marks to pass. If he gets 140 marks and fails by 35 marks, what are the maximum marks?",
+    "options": [
+      "400",
+      "500",
+      "600",
+      "700"
+    ],
+    "answer": 1,
+    "explanation": "Passing marks = 140 + 35 = 175. If 35% = 175, then 100% = (175/35) * 100 = 500."
+  },
+  {
+    "id": "apt_0015",
+    "category": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "Easy",
+    "question": "If the price of sugar increases by 25%, by what percent must a household reduce consumption to keep expenditure constant?",
+    "options": [
+      "15%",
+      "20%",
+      "25%",
+      "30%"
+    ],
+    "answer": 1,
+    "explanation": "Reduction % = [R / (100 + R)] * 100 = [25 / 125] * 100 = 20%."
+  },
+  {
+    "id": "apt_0016",
+    "category": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "Easy",
+    "question": "What is 15% of 40% of 2500?",
+    "options": [
+      "120",
+      "150",
+      "160",
+      "180"
+    ],
+    "answer": 1,
+    "explanation": "40% of 2500 = 1000. 15% of 1000 = 150."
+  },
+  {
+    "id": "apt_0017",
+    "category": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "Medium",
+    "question": "The population of a town increases by 10% in the first year and decreases by 10% in the second year. If the current population is 99,000, what was the initial population?",
+    "options": [
+      "98,000",
+      "100,000",
+      "101,000",
+      "102,000"
+    ],
+    "answer": 1,
+    "explanation": "Net factor = (1 + 0.1)(1 - 0.1) = 0.99. Initial = 99,000 / 0.99 = 100,000."
+  },
+  {
+    "id": "apt_0018",
+    "category": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "Medium",
+    "question": "In an election between two candidates, the winner gets 65% of total votes and wins by a majority of 1500 votes. Find total votes cast.",
+    "options": [
+      "4500",
+      "5000",
+      "6000",
+      "7500"
+    ],
+    "answer": 1,
+    "explanation": "Winner = 65%, Loser = 35%. Difference = 30%. 30% of Total = 1500 => Total = 5000."
+  },
+  {
+    "id": "apt_0019",
+    "category": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "Medium",
+    "question": "A man spends 75% of his income. His income increases by 20% and his expenditure increases by 10%. By what percentage do his savings increase?",
+    "options": [
+      "40%",
+      "45%",
+      "50%",
+      "55%"
+    ],
+    "answer": 2,
+    "explanation": "Let income = 100. Exp = 75, Savings = 25. New income = 120, New exp = 75 * 1.1 = 82.5. New savings = 120 - 82.5 = 37.5. Increase = (37.5 - 25)/25 * 100 = 50%."
+  },
+  {
+    "id": "apt_0020",
+    "category": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "Medium",
+    "question": "If A's salary is 50% more than B's salary, how much percent is B's salary less than A's?",
+    "options": [
+      "25%",
+      "33.33%",
+      "40%",
+      "50%"
+    ],
+    "answer": 1,
+    "explanation": "Formula = [r / (100 + r)] * 100 = [50 / 150] * 100 = 33.33%."
+  },
+  {
+    "id": "apt_0021",
+    "category": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "Hard",
+    "question": "Fresh fruit contains 68% water and dry fruit contains 20% water. How much dry fruit can be obtained from 100 kg of fresh fruits?",
+    "options": [
+      "28 kg",
+      "32 kg",
+      "40 kg",
+      "44 kg"
+    ],
+    "answer": 2,
+    "explanation": "Pulp in 100 kg fresh fruit = (100 - 68)% = 32 kg. In dry fruit, pulp is (100 - 20)% = 80%. Let dry fruit = D. 80% of D = 32 kg => D = 32 / 0.8 = 40 kg."
+  },
+  {
+    "id": "apt_0022",
+    "category": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "Hard",
+    "question": "In an examination, 80% of students passed in English, 85% in Math, and 75% passed in both. If 40 candidates failed in both subjects, find total candidates.",
+    "options": [
+      "350",
+      "400",
+      "450",
+      "500"
+    ],
+    "answer": 1,
+    "explanation": "Passed in at least one = 80 + 85 - 75 = 90%. Failed in both = 100 - 90 = 10%. If 10% = 40, total students = 400."
+  },
+  {
+    "id": "apt_0023",
+    "category": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "Hard",
+    "question": "The price of an item was reduced by 20%. As a result, its sale increased by 80%. What was the net effect on revenue?",
+    "options": [
+      "44% increase",
+      "44% decrease",
+      "36% increase",
+      "36% decrease"
+    ],
+    "answer": 0,
+    "explanation": "Net effect = A + B + (A*B)/100 = -20 + 80 + (-20*80)/100 = 60 - 16 = +44% increase."
+  },
+  {
+    "id": "apt_0024",
+    "category": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "Hard",
+    "question": "A person donates 5% of income to a charity and deposits 20% of the rest in a bank. If he now has Rs. 1919 left, what is his income?",
+    "options": [
+      "Rs. 2400",
+      "Rs. 2500",
+      "Rs. 2525",
+      "Rs. 2600"
+    ],
+    "answer": 2,
+    "explanation": "Remaining after charity = 95%. After bank = 95% * 80% = 76% of income. 0.76 * Income = 1919 => Income = 1919 / 0.76 = 2525."
+  },
+  {
+    "id": "apt_0025",
+    "category": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Easy",
+    "question": "A cycle bought for Rs. 900 was sold for Rs. 1080. What is the gain percent?",
+    "options": [
+      "15%",
+      "18%",
+      "20%",
+      "25%"
+    ],
+    "answer": 2,
+    "explanation": "Gain = 1080 - 900 = 180. Gain % = (180/900) * 100 = 20%."
+  },
+  {
+    "id": "apt_0026",
+    "category": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Easy",
+    "question": "Selling price of an article is Rs. 480 and loss is 20%. What was its cost price?",
+    "options": [
+      "Rs. 560",
+      "Rs. 600",
+      "Rs. 640",
+      "Rs. 680"
+    ],
+    "answer": 1,
+    "explanation": "SP = CP * (1 - 0.20) = 0.8 CP => CP = 480 / 0.8 = 600."
+  },
+  {
+    "id": "apt_0027",
+    "category": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Easy",
+    "question": "If the cost price of 12 pens is equal to the selling price of 8 pens, find the profit percent.",
+    "options": [
+      "25%",
+      "33.33%",
+      "50%",
+      "66.66%"
+    ],
+    "answer": 2,
+    "explanation": "Profit % = [(CP items - SP items) / SP items] * 100 = [(12 - 8) / 8] * 100 = 50%."
+  },
+  {
+    "id": "apt_0028",
+    "category": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Easy",
+    "question": "A shopkeeper allows a 10% discount on marked price of Rs. 500. What is the selling price?",
+    "options": [
+      "Rs. 420",
+      "Rs. 440",
+      "Rs. 450",
+      "Rs. 460"
+    ],
+    "answer": 2,
+    "explanation": "SP = 500 * (1 - 0.10) = Rs. 450."
+  },
+  {
+    "id": "apt_0029",
+    "category": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "question": "A dishonest dealer professes to sell his goods at cost price, but uses a weight of 900 grams for a 1 kg weight. Find his gain percent.",
+    "options": [
+      "10%",
+      "11.11%",
+      "12.5%",
+      "15%"
+    ],
+    "answer": 1,
+    "explanation": "Gain % = [Error / (True value - Error)] * 100 = [100 / 900] * 100 = 11.11%."
+  },
+  {
+    "id": "apt_0030",
+    "category": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "question": "Two articles are sold for Rs. 1200 each. One at 20% gain and the other at 20% loss. What is the overall profit or loss?",
+    "options": [
+      "4% gain",
+      "4% loss",
+      "2% loss",
+      "No profit no loss"
+    ],
+    "answer": 1,
+    "explanation": "When two items are sold at same SP, one at x% gain and other at x% loss, overall result is always a loss of (x/10)^2 % = (20/10)^2 = 4% loss."
+  },
+  {
+    "id": "apt_0031",
+    "category": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "question": "A trader marks his goods 40% above CP and allows a 20% discount. What is his profit percent?",
+    "options": [
+      "12%",
+      "15%",
+      "18%",
+      "20%"
+    ],
+    "answer": 0,
+    "explanation": "Let CP = 100. MP = 140. SP = 140 * 0.80 = 112. Profit = 112 - 100 = 12%."
+  },
+  {
+    "id": "apt_0032",
+    "category": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "question": "By selling an article for Rs. 720, a man loses 10%. At what price should he sell it to gain 15%?",
+    "options": [
+      "Rs. 820",
+      "Rs. 880",
+      "Rs. 920",
+      "Rs. 960"
+    ],
+    "answer": 2,
+    "explanation": "CP = 720 / 0.9 = 800. For 15% gain, SP = 800 * 1.15 = 920."
+  },
+  {
+    "id": "apt_0033",
+    "category": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Hard",
+    "question": "A merchant buys two watches for Rs. 2160. By selling one at 15% profit and the other at 9% loss, he neither gains nor loses. Find CP of the first watch.",
+    "options": [
+      "Rs. 810",
+      "Rs. 850",
+      "Rs. 900",
+      "Rs. 950"
+    ],
+    "answer": 0,
+    "explanation": "Let CPs be x and y. 15% of x = 9% of y => x/y = 9/15 = 3/5. Total ratio = 8 parts = 2160 => 1 part = 270. CP of first = 3 * 270 = Rs. 810."
+  },
+  {
+    "id": "apt_0034",
+    "category": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Hard",
+    "question": "What single discount is equivalent to two successive discounts of 20% and 15%?",
+    "options": [
+      "32%",
+      "35%",
+      "37%",
+      "38%"
+    ],
+    "answer": 0,
+    "explanation": "Single discount = d1 + d2 - (d1*d2)/100 = 20 + 15 - 3 = 32%."
+  },
+  {
+    "id": "apt_0035",
+    "category": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Hard",
+    "question": "A person sold an article at 10% loss. Had he bought it for 20% less and sold it for Rs. 55 more, he would have gained 40%. Find original CP.",
+    "options": [
+      "Rs. 200",
+      "Rs. 220",
+      "Rs. 250",
+      "Rs. 300"
+    ],
+    "answer": 2,
+    "explanation": "Let CP = x. SP1 = 0.9x. New CP = 0.8x. New SP = 0.8x * 1.4 = 1.12x. Given 1.12x - 0.9x = 55 => 0.22x = 55 => x = 55 / 0.22 = 250."
+  },
+  {
+    "id": "apt_0036",
+    "category": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Hard",
+    "question": "A publisher sells a book to a retail dealer at 5% profit, and dealer sells to customer at 10% profit. If customer pays Rs. 346.50, find publisher's cost.",
+    "options": [
+      "Rs. 280",
+      "Rs. 290",
+      "Rs. 300",
+      "Rs. 310"
+    ],
+    "answer": 2,
+    "explanation": "Let cost = C. C * 1.05 * 1.10 = 346.50 => C * 1.155 = 346.50 => C = 300."
+  },
+  {
+    "id": "apt_0037",
+    "category": "Quantitative Aptitude",
+    "topic": "Simple and Compound Interest",
+    "difficulty": "Easy",
+    "question": "Find the simple interest on Rs. 5000 at 8% per annum for 3 years.",
+    "options": [
+      "Rs. 1000",
+      "Rs. 1200",
+      "Rs. 1400",
+      "Rs. 1500"
+    ],
+    "answer": 1,
+    "explanation": "SI = (P * R * T) / 100 = (5000 * 8 * 3) / 100 = Rs. 1200."
+  },
+  {
+    "id": "apt_0038",
+    "category": "Quantitative Aptitude",
+    "topic": "Simple and Compound Interest",
+    "difficulty": "Easy",
+    "question": "In how many years will a sum of money double itself at 10% simple interest?",
+    "options": [
+      "5 years",
+      "8 years",
+      "10 years",
+      "12 years"
+    ],
+    "answer": 2,
+    "explanation": "To double, SI = P. P = (P * 10 * T) / 100 => T = 100 / 10 = 10 years."
+  },
+  {
+    "id": "apt_0039",
+    "category": "Quantitative Aptitude",
+    "topic": "Simple and Compound Interest",
+    "difficulty": "Easy",
+    "question": "What will be the compound interest on Rs. 4000 at 10% per annum for 2 years compounded annually?",
+    "options": [
+      "Rs. 800",
+      "Rs. 840",
+      "Rs. 880",
+      "Rs. 920"
+    ],
+    "answer": 1,
+    "explanation": "Amount = 4000 * (1 + 0.10)^2 = 4000 * 1.21 = 4840. CI = 4840 - 4000 = Rs. 840."
+  },
+  {
+    "id": "apt_0040",
+    "category": "Quantitative Aptitude",
+    "topic": "Simple and Compound Interest",
+    "difficulty": "Easy",
+    "question": "At what rate percent per annum will Rs. 2000 yield Rs. 300 as simple interest in 2.5 years?",
+    "options": [
+      "5%",
+      "6%",
+      "7%",
+      "8%"
+    ],
+    "answer": 1,
+    "explanation": "R = (SI * 100) / (P * T) = (300 * 100) / (2000 * 2.5) = 30000 / 5000 = 6%."
+  },
+  {
+    "id": "apt_0041",
+    "category": "Quantitative Aptitude",
+    "topic": "Simple and Compound Interest",
+    "difficulty": "Medium",
+    "question": "The difference between CI and SI on a certain sum at 5% per annum for 2 years is Rs. 15. Find the principal.",
+    "options": [
+      "Rs. 5000",
+      "Rs. 6000",
+      "Rs. 7000",
+      "Rs. 8000"
+    ],
+    "answer": 1,
+    "explanation": "Difference for 2 years = P * (R/100)^2. 15 = P * (5/100)^2 = P * (1/400) => P = 15 * 400 = Rs. 6000."
+  },
+  {
+    "id": "apt_0042",
+    "category": "Quantitative Aptitude",
+    "topic": "Simple and Compound Interest",
+    "difficulty": "Medium",
+    "question": "A sum of money placed at compound interest doubles itself in 4 years. In how many years will it amount to 8 times itself?",
+    "options": [
+      "8 years",
+      "10 years",
+      "12 years",
+      "16 years"
+    ],
+    "answer": 2,
+    "explanation": "In CI, if a sum doubles in 4 years, it becomes 2^3 = 8 times in 3 * 4 = 12 years."
+  },
+  {
+    "id": "apt_0043",
+    "category": "Quantitative Aptitude",
+    "topic": "Simple and Compound Interest",
+    "difficulty": "Medium",
+    "question": "A sum invested at SI triples itself in 12 years. In how many years will it become 5 times itself?",
+    "options": [
+      "18 years",
+      "20 years",
+      "24 years",
+      "28 years"
+    ],
+    "answer": 2,
+    "explanation": "Triples => SI = 2P in 12 years => Rate = 200/12 = 50/3 %. To become 5 times, SI = 4P => Time = (4 * 100) / (50/3) = 400 * 3 / 50 = 24 years."
+  },
+  {
+    "id": "apt_0044",
+    "category": "Quantitative Aptitude",
+    "topic": "Simple and Compound Interest",
+    "difficulty": "Medium",
+    "question": "Find CI on Rs. 8000 at 20% per annum for 9 months compounded quarterly.",
+    "options": [
+      "Rs. 1261",
+      "Rs. 1320",
+      "Rs. 1400",
+      "Rs. 1461"
+    ],
+    "answer": 0,
+    "explanation": "Quarterly rate = 20/4 = 5%. Time = 9 months = 3 quarters. Amount = 8000 * (1.05)^3 = 8000 * 1.157625 = Rs. 9261. CI = 9261 - 8000 = Rs. 1261."
+  },
+  {
+    "id": "apt_0045",
+    "category": "Quantitative Aptitude",
+    "topic": "Simple and Compound Interest",
+    "difficulty": "Hard",
+    "question": "The compound interest on a sum for 2 years at 10% is Rs. 525. Find the simple interest on the same sum at the same rate and for double the time.",
+    "options": [
+      "Rs. 800",
+      "Rs. 900",
+      "Rs. 1000",
+      "Rs. 1200"
+    ],
+    "answer": 2,
+    "explanation": "CI for 2 years at 10% = P[(1.1)^2 - 1] = 0.21 P = 525 => P = 2500. SI for double time (4 years) at 10% = (2500 * 10 * 4)/100 = Rs. 1000."
+  },
+  {
+    "id": "apt_0046",
+    "category": "Quantitative Aptitude",
+    "topic": "Simple and Compound Interest",
+    "difficulty": "Hard",
+    "question": "A sum of money amounts to Rs. 6690 after 3 years and Rs. 10035 after 6 years on compound interest. Find the sum.",
+    "options": [
+      "Rs. 4460",
+      "Rs. 4500",
+      "Rs. 4620",
+      "Rs. 4800"
+    ],
+    "answer": 0,
+    "explanation": "A3 = P(1+r)^3 = 6690, A6 = P(1+r)^6 = 10035. (1+r)^3 = 10035/6690 = 1.5. Thus P = 6690 / 1.5 = Rs. 4460."
+  },
+  {
+    "id": "apt_0047",
+    "category": "Quantitative Aptitude",
+    "topic": "Simple and Compound Interest",
+    "difficulty": "Hard",
+    "question": "What annual installment will discharge a debt of Rs. 4600 due in 4 years at 10% simple interest?",
+    "options": [
+      "Rs. 900",
+      "Rs. 1000",
+      "Rs. 1100",
+      "Rs. 1200"
+    ],
+    "answer": 1,
+    "explanation": "Installment x discharges: 4x + x * 10/100 * (3 + 2 + 1) = 4.6x. 4.6x = 4600 => x = Rs. 1000."
+  },
+  {
+    "id": "apt_0048",
+    "category": "Quantitative Aptitude",
+    "topic": "Simple and Compound Interest",
+    "difficulty": "Hard",
+    "question": "If difference between CI and SI on a sum for 3 years at 10% per annum is Rs. 93, what is the principal?",
+    "options": [
+      "Rs. 2500",
+      "Rs. 3000",
+      "Rs. 3500",
+      "Rs. 4000"
+    ],
+    "answer": 1,
+    "explanation": "Difference for 3 years = P * (R/100)^2 * (3 + R/100) = P * (0.01) * (3.1) = 0.031 P. 0.031 P = 93 => P = 93 / 0.031 = Rs. 3000."
+  },
+  {
+    "id": "apt_0049",
+    "category": "Quantitative Aptitude",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Easy",
+    "question": "If A:B = 2:3 and B:C = 4:5, find A:B:C.",
+    "options": [
+      "8:12:15",
+      "6:9:15",
+      "8:10:15",
+      "4:6:10"
+    ],
+    "answer": 0,
+    "explanation": "A:B = 8:12, B:C = 12:15. Hence A:B:C = 8:12:15."
+  },
+  {
+    "id": "apt_0050",
+    "category": "Quantitative Aptitude",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Easy",
+    "question": "Find the mean proportional between 9 and 25.",
+    "options": [
+      "12",
+      "15",
+      "18",
+      "21"
+    ],
+    "answer": 1,
+    "explanation": "Mean proportional = sqrt(9 * 25) = sqrt(225) = 15."
+  },
+  {
+    "id": "apt_0051",
+    "category": "Quantitative Aptitude",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Easy",
+    "question": "If Rs. 782 is divided into three parts proportional to 1/2 : 2/3 : 3/4, find the first part.",
+    "options": [
+      "Rs. 196",
+      "Rs. 204",
+      "Rs. 216",
+      "Rs. 224"
+    ],
+    "answer": 1,
+    "explanation": "LCM of denominators (2, 3, 4) = 12. Ratio becomes 6 : 8 : 9. Sum = 23 parts. First part = (6/23) * 782 = 6 * 34 = Rs. 204."
+  },
+  {
+    "id": "apt_0052",
+    "category": "Quantitative Aptitude",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Easy",
+    "question": "Find the third proportional to 16 and 36.",
+    "options": [
+      "64",
+      "72",
+      "81",
+      "90"
+    ],
+    "answer": 2,
+    "explanation": "Third proportional x = b^2 / a = 36^2 / 16 = 1296 / 16 = 81."
+  },
+  {
+    "id": "apt_0053",
+    "category": "Quantitative Aptitude",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Medium",
+    "question": "A bag contains 50p, 25p and 10p coins in the ratio 5:9:4, amounting to Rs. 206. Find number of 50p coins.",
+    "options": [
+      "180",
+      "200",
+      "220",
+      "240"
+    ],
+    "answer": 1,
+    "explanation": "Value ratio = (5*0.50) : (9*0.25) : (4*0.10) = 2.50 : 2.25 : 0.40 = 5.15 per unit. Units = 206 / 5.15 = 40. Number of 50p coins = 5 * 40 = 200."
+  },
+  {
+    "id": "apt_0054",
+    "category": "Quantitative Aptitude",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Medium",
+    "question": "Two numbers are in the ratio 3:5. If 9 is subtracted from each, the ratio becomes 12:23. Find the smaller number.",
+    "options": [
+      "27",
+      "33",
+      "36",
+      "45"
+    ],
+    "answer": 1,
+    "explanation": "Numbers are 3x and 5x. (3x - 9)/(5x - 9) = 12/23 => 69x - 207 = 60x - 108 => 9x = 99 => x = 11. Smaller number = 3 * 11 = 33."
+  },
+  {
+    "id": "apt_0055",
+    "category": "Quantitative Aptitude",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Medium",
+    "question": "The ratio of boys and girls in a college is 7:8. If percentage increase in boys and girls is 20% and 10% respectively, what will be the new ratio?",
+    "options": [
+      "8:9",
+      "21:22",
+      "14:15",
+      "17:18"
+    ],
+    "answer": 1,
+    "explanation": "New ratio = (7 * 1.20) : (8 * 1.10) = 8.4 : 8.8 = 84:88 = 21:22."
+  },
+  {
+    "id": "apt_0056",
+    "category": "Quantitative Aptitude",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Medium",
+    "question": "Salaries of A, B, C are in ratio 2:3:5. If increments of 15%, 10% and 20% are allowed, what will be the respective new ratio?",
+    "options": [
+      "23:33:60",
+      "21:31:55",
+      "25:35:60",
+      "20:30:50"
+    ],
+    "answer": 0,
+    "explanation": "New values: 2 * 1.15 = 2.30; 3 * 1.10 = 3.30; 5 * 1.20 = 6.00. Ratio = 23 : 33 : 60."
+  },
+  {
+    "id": "apt_0057",
+    "category": "Quantitative Aptitude",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Hard",
+    "question": "A vessel contains 60 litres of milk. 12 litres of milk taken out and replaced with water. This process is repeated once more. How much milk is left?",
+    "options": [
+      "36.4 litres",
+      "38.4 litres",
+      "40.2 litres",
+      "42.0 litres"
+    ],
+    "answer": 1,
+    "explanation": "Milk left = Total * (1 - x/Total)^n = 60 * (1 - 12/60)^2 = 60 * (4/5)^2 = 60 * 16/25 = 38.4 litres."
+  },
+  {
+    "id": "apt_0058",
+    "category": "Quantitative Aptitude",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Hard",
+    "question": "If (a + b) : (b + c) : (c + a) = 6 : 7 : 8 and a + b + c = 14, find the value of c.",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "Sum of ratios = 2(a + b + c) = 21k => 2(14) = 21k => k = 28/21 = 4/3. a + b = 6k = 6 * (4/3) = 8. Since a + b + c = 14, c = 14 - 8 = 6."
+  },
+  {
+    "id": "apt_0059",
+    "category": "Quantitative Aptitude",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Hard",
+    "question": "The ratio of expenditure of A, B, C is 16:12:9 and their savings are 20%, 25%, 40% of their incomes. If their total income is Rs. 1530, find B's salary.",
+    "options": [
+      "Rs. 420",
+      "Rs. 450",
+      "Rs. 480",
+      "Rs. 500"
+    ],
+    "answer": 2,
+    "explanation": "Exp: A saves 20% => exp 80% = 16 => Inc_A = 16/0.8 = 20. B saves 25% => exp 75% = 12 => Inc_B = 12/0.75 = 16. C saves 40% => exp 60% = 9 => Inc_C = 9/0.6 = 15. Total ratio = 20 + 16 + 15 = 51 parts. B's salary = (16/51) * 1530 = 16 * 30 = Rs. 480."
+  },
+  {
+    "id": "apt_0060",
+    "category": "Quantitative Aptitude",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Hard",
+    "question": "In a mixture of 45 litres, the ratio of milk and water is 4:1. How much water must be added to make the ratio 3:2?",
+    "options": [
+      "10 litres",
+      "12 litres",
+      "15 litres",
+      "18 litres"
+    ],
+    "answer": 2,
+    "explanation": "Milk = (4/5)*45 = 36 L, Water = 9 L. Let water added be w. 36 / (9 + w) = 3/2 => 3(9 + w) = 72 => 27 + 3w = 72 => 3w = 45 => w = 15 litres."
+  },
+  {
+    "id": "apt_0061",
+    "category": "Quantitative Aptitude",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "question": "Find the average of first 50 natural numbers.",
+    "options": [
+      "25.0",
+      "25.5",
+      "26.0",
+      "26.5"
+    ],
+    "answer": 1,
+    "explanation": "Average of first n natural numbers = (n + 1)/2 = 51/2 = 25.5."
+  },
+  {
+    "id": "apt_0062",
+    "category": "Quantitative Aptitude",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "question": "The average of 5 consecutive odd numbers is 61. What is the difference between highest and lowest numbers?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Difference between 5 consecutive odd numbers is always (5 - 1) * 2 = 8."
+  },
+  {
+    "id": "apt_0063",
+    "category": "Quantitative Aptitude",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "question": "The average age of 24 students and their teacher is 15 years. If teacher's age is excluded, average reduces by 1. Find teacher's age.",
+    "options": [
+      "35 years",
+      "38 years",
+      "39 years",
+      "42 years"
+    ],
+    "answer": 2,
+    "explanation": "Total age with teacher = 25 * 15 = 375. Without teacher = 24 * 14 = 336. Teacher's age = 375 - 336 = 39 years."
+  },
+  {
+    "id": "apt_0064",
+    "category": "Quantitative Aptitude",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "question": "A batsman scores 87 runs in the 17th inning and increases his average by 3. What is his average after 17th inning?",
+    "options": [
+      "36",
+      "39",
+      "42",
+      "45"
+    ],
+    "answer": 1,
+    "explanation": "Let average after 16 innings be x. 16x + 87 = 17(x + 3) => 16x + 87 = 17x + 51 => x = 36. New average = 36 + 3 = 39."
+  },
+  {
+    "id": "apt_0065",
+    "category": "Quantitative Aptitude",
+    "topic": "Average",
+    "difficulty": "Medium",
+    "question": "The average of 11 results is 50. If average of first 6 is 49 and that of last 6 is 52, find the sixth result.",
+    "options": [
+      "52",
+      "54",
+      "56",
+      "58"
+    ],
+    "answer": 2,
+    "explanation": "Sum of all 11 = 550. Sum of first 6 = 294. Sum of last 6 = 312. Sixth result = (294 + 312) - 550 = 606 - 550 = 56."
+  },
+  {
+    "id": "apt_0066",
+    "category": "Quantitative Aptitude",
+    "topic": "Average",
+    "difficulty": "Medium",
+    "question": "The average temperature for Monday, Tuesday and Wednesday was 40\u00b0C. For Tuesday, Wednesday and Thursday it was 41\u00b0C. If Thursday was 42\u00b0C, find Monday's temperature.",
+    "options": [
+      "36\u00b0C",
+      "38\u00b0C",
+      "39\u00b0C",
+      "40\u00b0C"
+    ],
+    "answer": 2,
+    "explanation": "(Tue + Wed + Thu) - (Mon + Tue + Wed) = 3 * 41 - 3 * 40 = 3 => Thu - Mon = 3. Monday = 42 - 3 = 39\u00b0C."
+  },
+  {
+    "id": "apt_0067",
+    "category": "Quantitative Aptitude",
+    "topic": "Average",
+    "difficulty": "Medium",
+    "question": "The average weight of 8 persons increases by 2.5 kg when a new person replaces one of them weighing 65 kg. What is the weight of the new person?",
+    "options": [
+      "80 kg",
+      "82.5 kg",
+      "85 kg",
+      "87.5 kg"
+    ],
+    "answer": 2,
+    "explanation": "Weight of new person = Replaced weight + (Total count * Increase) = 65 + 8 * 2.5 = 65 + 20 = 85 kg."
+  },
+  {
+    "id": "apt_0068",
+    "category": "Quantitative Aptitude",
+    "topic": "Average",
+    "difficulty": "Medium",
+    "question": "A car travels the first 100 km at 50 km/h and the next 100 km at 75 km/h. What is the average speed for the whole journey?",
+    "options": [
+      "58.5 km/h",
+      "60 km/h",
+      "62.5 km/h",
+      "65 km/h"
+    ],
+    "answer": 1,
+    "explanation": "Harmonic mean = 2 * v1 * v2 / (v1 + v2) = 2 * 50 * 75 / (125) = 7500 / 125 = 60 km/h."
+  },
+  {
+    "id": "apt_0069",
+    "category": "Quantitative Aptitude",
+    "topic": "Average",
+    "difficulty": "Hard",
+    "question": "The average score of 50 students is 65. Later it was discovered that a mark of 85 was misread as 35. What is the corrected average?",
+    "options": [
+      "65.5",
+      "66.0",
+      "66.5",
+      "67.0"
+    ],
+    "answer": 1,
+    "explanation": "Difference = 85 - 35 = +50. Increase in average = 50 / 50 = +1. Correct average = 65 + 1 = 66.0."
+  },
+  {
+    "id": "apt_0070",
+    "category": "Quantitative Aptitude",
+    "topic": "Average",
+    "difficulty": "Hard",
+    "question": "A library has an average of 510 visitors on Sundays and 240 on other days. The average number of visitors per day in a month of 30 days beginning with a Sunday is:",
+    "options": [
+      "275",
+      "280",
+      "285",
+      "290"
+    ],
+    "answer": 2,
+    "explanation": "A 30-day month starting with Sunday has 5 Sundays and 25 other days. Total visitors = (5 * 510) + (25 * 240) = 2550 + 6000 = 8550. Average = 8550 / 30 = 285."
+  },
+  {
+    "id": "apt_0071",
+    "category": "Quantitative Aptitude",
+    "topic": "Average",
+    "difficulty": "Hard",
+    "question": "Out of 9 persons, 8 persons spent Rs. 30 each on their meal. The 9th person spent Rs. 20 more than the average expenditure of all nine. What was total money spent?",
+    "options": [
+      "Rs. 280.50",
+      "Rs. 290.00",
+      "Rs. 292.50",
+      "Rs. 302.50"
+    ],
+    "answer": 2,
+    "explanation": "Let overall average be x. 9x = 8 * 30 + (x + 20) => 9x = 260 + x => 8x = 260 => x = 32.50. Total spent = 9 * 32.50 = Rs. 292.50."
+  },
+  {
+    "id": "apt_0072",
+    "category": "Quantitative Aptitude",
+    "topic": "Average",
+    "difficulty": "Hard",
+    "question": "The average salary of all workers in a workshop is Rs. 8000. Average salary of 7 technicians is Rs. 12000 and that of the rest is Rs. 6000. Find total number of workers.",
+    "options": [
+      "20",
+      "21",
+      "24",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "By alligation: (12000 - 8000) = 4000, (8000 - 6000) = 2000. Ratio of technicians to rest = 2000:4000 = 1:2. Technicians = 7 => Rest = 14. Total = 7 + 14 = 21."
+  },
+  {
+    "id": "apt_0073",
+    "category": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "difficulty": "Easy",
+    "question": "A can do a work in 15 days and B in 20 days. If they work together, in how many days will they finish the work?",
+    "options": [
+      "8.5 days",
+      "8.57 days",
+      "9.0 days",
+      "9.5 days"
+    ],
+    "answer": 1,
+    "explanation": "Together in one day = 1/15 + 1/20 = 7/60. Total days = 60/7 \u2248 8.57 days."
+  },
+  {
+    "id": "apt_0074",
+    "category": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "difficulty": "Easy",
+    "question": "Pipe A can fill a tank in 6 hours and Pipe B can empty it in 8 hours. If both open together, how long to fill the tank?",
+    "options": [
+      "18 hours",
+      "20 hours",
+      "24 hours",
+      "28 hours"
+    ],
+    "answer": 2,
+    "explanation": "Net rate = 1/6 - 1/8 = (4 - 3)/24 = 1/24. Time required = 24 hours."
+  },
+  {
+    "id": "apt_0075",
+    "category": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "difficulty": "Easy",
+    "question": "If 12 men can complete a project in 20 days, how many men are needed to complete it in 15 days?",
+    "options": [
+      "15 men",
+      "16 men",
+      "18 men",
+      "20 men"
+    ],
+    "answer": 1,
+    "explanation": "M1 * D1 = M2 * D2 => 12 * 20 = M2 * 15 => M2 = 240 / 15 = 16 men."
+  },
+  {
+    "id": "apt_0076",
+    "category": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "difficulty": "Easy",
+    "question": "A is twice as efficient as B. If together they finish a work in 14 days, in how many days can A alone do it?",
+    "options": [
+      "21 days",
+      "24 days",
+      "28 days",
+      "35 days"
+    ],
+    "answer": 0,
+    "explanation": "Efficiency ratio A:B = 2:1. Together efficiency = 3 units/day. Total work = 14 * 3 = 42 units. A alone = 42 / 2 = 21 days."
+  },
+  {
+    "id": "apt_0077",
+    "category": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "difficulty": "Medium",
+    "question": "A can do a piece of work in 12 days and B in 15 days. They work together for 4 days and then A leaves. How long will B take to finish the remaining work?",
+    "options": [
+      "5 days",
+      "6 days",
+      "7 days",
+      "8 days"
+    ],
+    "answer": 1,
+    "explanation": "Together rate = 1/12 + 1/15 = 9/60 = 3/20. Work done in 4 days = 4 * (3/20) = 3/5. Remaining work = 2/5. B takes (2/5) / (1/15) = (2/5) * 15 = 6 days."
+  },
+  {
+    "id": "apt_0078",
+    "category": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "difficulty": "Medium",
+    "question": "A and B can do a piece of work in 12 days, B and C in 15 days, and C and A in 20 days. In how many days can they finish working together?",
+    "options": [
+      "8 days",
+      "10 days",
+      "12 days",
+      "14 days"
+    ],
+    "answer": 1,
+    "explanation": "2(A + B + C) = 1/12 + 1/15 + 1/20 = (5 + 4 + 3)/60 = 12/60 = 1/5. (A + B + C) = 1/10. So together they finish in 10 days."
+  },
+  {
+    "id": "apt_0079",
+    "category": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "difficulty": "Medium",
+    "question": "Two pipes can fill a cistern in 14 hours and 16 hours. They are opened together, but due to a leak at the bottom it takes 32 minutes more. How long will the leak take to empty full cistern?",
+    "options": [
+      "96 hours",
+      "105 hours",
+      "112 hours",
+      "120 hours"
+    ],
+    "answer": 2,
+    "explanation": "Together without leak = (14*16)/(30) = 224/30 = 7 hr 28 min. With leak = 7 hr 28 min + 32 min = 8 hr. Leak rate = 30/224 - 1/8 = (30 - 28)/224 = 2/224 = 1/112. Time = 112 hours."
+  },
+  {
+    "id": "apt_0080",
+    "category": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "difficulty": "Medium",
+    "question": "A does 4/5 of a work in 20 days. He then calls in B and they finish the remaining work in 3 days. How long would B alone take to do the whole work?",
+    "options": [
+      "30 days",
+      "37.5 days",
+      "40 days",
+      "45 days"
+    ],
+    "answer": 1,
+    "explanation": "A finishes whole work in 20 * (5/4) = 25 days. Remaining work = 1/5 done by (A + B) in 3 days => (A + B) takes 15 days. 1/B = 1/15 - 1/25 = (5 - 3)/75 = 2/75 => B takes 75/2 = 37.5 days."
+  },
+  {
+    "id": "apt_0081",
+    "category": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "difficulty": "Hard",
+    "question": "A, B, and C can complete a work in 10, 12, and 15 days respectively. They started together, but A left after 2 days and B left 3 days before completion. In how many days was the work completed?",
+    "options": [
+      "7 days",
+      "8 days",
+      "9 days",
+      "10 days"
+    ],
+    "answer": 0,
+    "explanation": "Let total work = 60 units. A=6, B=5, C=4 units/day. Let total days = x. A worked for 2 days = 12 units. B worked for (x - 3) days. C worked for x days. 12 + 5(x - 3) + 4x = 60 => 9x - 3 = 60 => 9x = 63 => x = 7 days."
+  },
+  {
+    "id": "apt_0082",
+    "category": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "difficulty": "Hard",
+    "question": "4 men and 6 women can complete a work in 8 days, while 3 men and 7 women can complete it in 10 days. In how many days can 10 women complete it?",
+    "options": [
+      "30 days",
+      "35 days",
+      "40 days",
+      "45 days"
+    ],
+    "answer": 2,
+    "explanation": "8*(4M + 6W) = 10*(3M + 7W) => 32M + 48W = 30M + 70W => 2M = 22W => 1M = 11W. Total work = 8*(44W + 6W) = 400 woman-days. 10 women will take 400 / 10 = 40 days."
+  },
+  {
+    "id": "apt_0083",
+    "category": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "difficulty": "Hard",
+    "question": "A and B can do a work in 12 and 18 days. They work on alternate days starting with A. In how many days will the work be completed?",
+    "options": [
+      "14.33 days",
+      "14.5 days",
+      "15.0 days",
+      "15.5 days"
+    ],
+    "answer": 0,
+    "explanation": "Total work = LCM(12, 18) = 36 units. A = 3, B = 2. In 2 days = 5 units. In 7 cycles (14 days) = 35 units. Remaining 1 unit done by A on day 15 in 1/3 day. Total = 14 + 1/3 = 14.33 days."
+  },
+  {
+    "id": "apt_0084",
+    "category": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "difficulty": "Hard",
+    "question": "Three taps A, B, C can fill a tank in 12, 15, and 20 hours. If A is open all the time and B and C are open for one hour each alternately, the tank will be full in:",
+    "options": [
+      "6 hours",
+      "6.5 hours",
+      "7 hours",
+      "7.5 hours"
+    ],
+    "answer": 2,
+    "explanation": "Total capacity = 60 L. A = 5, B = 4, C = 3 L/h. Hour 1 (A+B) = 9 L. Hour 2 (A+C) = 8 L. In 2 hours = 17 L. In 6 hours = 51 L. Remaining = 9 L filled in 7th hour by (A+B). Total time = 7 hours."
+  },
+  {
+    "id": "apt_0085",
+    "category": "Quantitative Aptitude",
+    "topic": "Time, Speed and Distance",
+    "difficulty": "Easy",
+    "question": "Convert a speed of 72 km/h into metres per second.",
+    "options": [
+      "15 m/s",
+      "20 m/s",
+      "25 m/s",
+      "30 m/s"
+    ],
+    "answer": 1,
+    "explanation": "72 * (5/18) = 20 m/s."
+  },
+  {
+    "id": "apt_0086",
+    "category": "Quantitative Aptitude",
+    "topic": "Time, Speed and Distance",
+    "difficulty": "Easy",
+    "question": "A train 150 m long crosses a pole in 9 seconds. What is the speed of the train in km/h?",
+    "options": [
+      "50 km/h",
+      "54 km/h",
+      "60 km/h",
+      "66 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Speed = 150/9 m/s = (150/9) * (18/5) = 60 km/h."
+  },
+  {
+    "id": "apt_0087",
+    "category": "Quantitative Aptitude",
+    "topic": "Time, Speed and Distance",
+    "difficulty": "Easy",
+    "question": "A man walks at 5 km/h and crosses a bridge in 15 minutes. What is the length of the bridge?",
+    "options": [
+      "1000 m",
+      "1250 m",
+      "1500 m",
+      "1750 m"
+    ],
+    "answer": 1,
+    "explanation": "Distance = Speed * Time = 5000 m/h * (15/60) h = 1250 m."
+  },
+  {
+    "id": "apt_0088",
+    "category": "Quantitative Aptitude",
+    "topic": "Time, Speed and Distance",
+    "difficulty": "Easy",
+    "question": "A car covers a distance of 450 km in 6 hours. What was its average speed?",
+    "options": [
+      "70 km/h",
+      "75 km/h",
+      "80 km/h",
+      "85 km/h"
+    ],
+    "answer": 1,
+    "explanation": "Speed = 450 / 6 = 75 km/h."
+  },
+  {
+    "id": "apt_0089",
+    "category": "Quantitative Aptitude",
+    "topic": "Time, Speed and Distance",
+    "difficulty": "Medium",
+    "question": "Two trains of length 140 m and 160 m run on parallel tracks at 40 km/h and 50 km/h in opposite directions. In how many seconds will they pass each other?",
+    "options": [
+      "10 seconds",
+      "12 seconds",
+      "14 seconds",
+      "16 seconds"
+    ],
+    "answer": 1,
+    "explanation": "Relative speed = 40 + 50 = 90 km/h = 90 * (5/18) = 25 m/s. Total distance = 140 + 160 = 300 m. Time = 300 / 25 = 12 seconds."
+  },
+  {
+    "id": "apt_0090",
+    "category": "Quantitative Aptitude",
+    "topic": "Time, Speed and Distance",
+    "difficulty": "Medium",
+    "question": "A man can row downstream at 14 km/h and upstream at 8 km/h. Find the speed of the stream.",
+    "options": [
+      "2 km/h",
+      "3 km/h",
+      "4 km/h",
+      "5 km/h"
+    ],
+    "answer": 1,
+    "explanation": "Speed of stream = (Downstream - Upstream)/2 = (14 - 8)/2 = 3 km/h."
+  },
+  {
+    "id": "apt_0091",
+    "category": "Quantitative Aptitude",
+    "topic": "Time, Speed and Distance",
+    "difficulty": "Medium",
+    "question": "Walking at 3/4 of his usual speed, a man reaches his office 20 minutes late. Find his usual time.",
+    "options": [
+      "40 minutes",
+      "50 minutes",
+      "60 minutes",
+      "80 minutes"
+    ],
+    "answer": 2,
+    "explanation": "Usual time = Late time * [numerator / (denominator - numerator)] = 20 * [3 / (4 - 3)] = 60 minutes."
+  },
+  {
+    "id": "apt_0092",
+    "category": "Quantitative Aptitude",
+    "topic": "Time, Speed and Distance",
+    "difficulty": "Medium",
+    "question": "A thief is spotted by a policeman from 200 m. Thief runs at 10 km/h and policeman at 12 km/h. At what distance will policeman catch the thief?",
+    "options": [
+      "800 m",
+      "1000 m",
+      "1200 m",
+      "1400 m"
+    ],
+    "answer": 2,
+    "explanation": "Relative speed = 2 km/h = 2 * (5/18) = 5/9 m/s. Time to catch = 200 / (5/9) = 360 seconds. Distance by policeman = 12 * (5/18) * 360 = (10/3) * 360 = 1200 m."
+  },
+  {
+    "id": "apt_0093",
+    "category": "Quantitative Aptitude",
+    "topic": "Time, Speed and Distance",
+    "difficulty": "Hard",
+    "question": "A train leaves station A at 6 AM at 60 km/h. Another train leaves A at 9 AM in the same direction at 90 km/h. At what distance from A do they meet?",
+    "options": [
+      "450 km",
+      "540 km",
+      "600 km",
+      "720 km"
+    ],
+    "answer": 1,
+    "explanation": "In 3 hours (6 to 9 AM), first train covers 60 * 3 = 180 km. Relative speed = 90 - 60 = 30 km/h. Time to catch = 180 / 30 = 6 hours. Distance from A = 90 * 6 = 540 km."
+  },
+  {
+    "id": "apt_0094",
+    "category": "Quantitative Aptitude",
+    "topic": "Time, Speed and Distance",
+    "difficulty": "Hard",
+    "question": "A boat covers 24 km upstream and 36 km downstream in 6 hours, and 36 km upstream and 24 km downstream in 6.5 hours. Find the speed of current.",
+    "options": [
+      "1.5 km/h",
+      "2 km/h",
+      "2.5 km/h",
+      "3 km/h"
+    ],
+    "answer": 1,
+    "explanation": "Let 1/u = x and 1/d = y. 24x + 36y = 6 and 36x + 24y = 6.5. Solving gives x = 1/8 (u = 8 km/h) and y = 1/12 (d = 12 km/h). Speed of current = (12 - 8)/2 = 2 km/h."
+  },
+  {
+    "id": "apt_0095",
+    "category": "Quantitative Aptitude",
+    "topic": "Time, Speed and Distance",
+    "difficulty": "Hard",
+    "question": "Excluding stoppages, the speed of a bus is 54 km/h and including stoppages it is 45 km/h. For how many minutes does the bus stop per hour?",
+    "options": [
+      "9 minutes",
+      "10 minutes",
+      "12 minutes",
+      "15 minutes"
+    ],
+    "answer": 1,
+    "explanation": "Stoppage time per hour = [(Fast speed - Slow speed) / Fast speed] * 60 = [(54 - 45) / 54] * 60 = (9/54) * 60 = 10 minutes."
+  },
+  {
+    "id": "apt_0096",
+    "category": "Quantitative Aptitude",
+    "topic": "Time, Speed and Distance",
+    "difficulty": "Hard",
+    "question": "Two runners start simultaneously from the same point on a 400 m circular track in the same direction at 6 m/s and 10 m/s. When will they meet for the first time?",
+    "options": [
+      "80 seconds",
+      "100 seconds",
+      "120 seconds",
+      "150 seconds"
+    ],
+    "answer": 1,
+    "explanation": "Relative speed = 10 - 6 = 4 m/s. Time to meet = Distance / Relative speed = 400 / 4 = 100 seconds."
+  },
+  {
+    "id": "apt_0097",
+    "category": "Quantitative Aptitude",
+    "topic": "Problems on Ages",
+    "difficulty": "Easy",
+    "question": "The ratio of present ages of father and son is 5:2. If sum of their ages is 49, find the father's age.",
+    "options": [
+      "30 years",
+      "35 years",
+      "40 years",
+      "42 years"
+    ],
+    "answer": 1,
+    "explanation": "7 parts = 49 => 1 part = 7. Father's age = 5 * 7 = 35 years."
+  },
+  {
+    "id": "apt_0098",
+    "category": "Quantitative Aptitude",
+    "topic": "Problems on Ages",
+    "difficulty": "Easy",
+    "question": "A mother is 4 times as old as her daughter. 10 years hence, she will be twice as old. What is daughter's present age?",
+    "options": [
+      "5 years",
+      "8 years",
+      "10 years",
+      "12 years"
+    ],
+    "answer": 0,
+    "explanation": "M = 4D. In 10 years: 4D + 10 = 2(D + 10) => 4D + 10 = 2D + 20 => 2D = 10 => D = 5 years."
+  },
+  {
+    "id": "apt_0099",
+    "category": "Quantitative Aptitude",
+    "topic": "Problems on Ages",
+    "difficulty": "Easy",
+    "question": "The present ages of three persons are in ratio 4:7:9. Eight years ago, sum of their ages was 56. Find present age of eldest.",
+    "options": [
+      "28 years",
+      "32 years",
+      "36 years",
+      "40 years"
+    ],
+    "answer": 2,
+    "explanation": "Sum of ages 8 years ago was 56 => Present sum = 56 + (3 * 8) = 80. Ratio sum = 4 + 7 + 9 = 20 parts. 1 part = 4. Eldest = 9 * 4 = 36 years."
+  },
+  {
+    "id": "apt_0100",
+    "category": "Quantitative Aptitude",
+    "topic": "Problems on Ages",
+    "difficulty": "Easy",
+    "question": "A man is 24 years older than his son. In two years, his age will be twice the age of his son. Find the son's present age.",
+    "options": [
+      "20 years",
+      "22 years",
+      "24 years",
+      "26 years"
+    ],
+    "answer": 1,
+    "explanation": "F = S + 24. F + 2 = 2(S + 2) => S + 26 = 2S + 4 => S = 22 years."
+  },
+  {
+    "id": "apt_0101",
+    "category": "Quantitative Aptitude",
+    "topic": "Problems on Ages",
+    "difficulty": "Medium",
+    "question": "Six years ago, the ratio of the ages of Kunal and Sagar was 6:5. Four years hence, the ratio will be 11:10. What is Sagar's present age?",
+    "options": [
+      "14 years",
+      "16 years",
+      "18 years",
+      "20 years"
+    ],
+    "answer": 1,
+    "explanation": "Let ages 6 yrs ago be 6x and 5x. In 10 yrs from then: (6x + 10)/(5x + 10) = 11/10 => 60x + 100 = 55x + 110 => 5x = 10 => x = 2. Sagar's age 6 yrs ago = 10 => Present age = 16 years."
+  },
+  {
+    "id": "apt_0102",
+    "category": "Quantitative Aptitude",
+    "topic": "Problems on Ages",
+    "difficulty": "Medium",
+    "question": "The sum of the ages of 5 children born at intervals of 3 years each is 50 years. What is the age of the youngest child?",
+    "options": [
+      "2 years",
+      "4 years",
+      "6 years",
+      "8 years"
+    ],
+    "answer": 1,
+    "explanation": "Let ages be x, x+3, x+6, x+9, x+12. Sum = 5x + 30 = 50 => 5x = 20 => x = 4 years."
+  },
+  {
+    "id": "apt_0103",
+    "category": "Quantitative Aptitude",
+    "topic": "Problems on Ages",
+    "difficulty": "Medium",
+    "question": "A father said to his son, 'I was as old as you are at present at the time of your birth.' If father is 38 now, son's age 5 years ago was:",
+    "options": [
+      "12 years",
+      "14 years",
+      "16 years",
+      "18 years"
+    ],
+    "answer": 1,
+    "explanation": "Let son's age be s. Father was s at son's birth. Father's present age = s + s = 2s = 38 => s = 19. Five years ago, son was 19 - 5 = 14 years."
+  },
+  {
+    "id": "apt_0104",
+    "category": "Quantitative Aptitude",
+    "topic": "Problems on Ages",
+    "difficulty": "Medium",
+    "question": "The average age of a husband and wife at marriage 4 years ago was 25 years. Now with a child, average age of family is 20 years. Age of child is:",
+    "options": [
+      "1 year",
+      "2 years",
+      "3 years",
+      "4 years"
+    ],
+    "answer": 1,
+    "explanation": "Sum of H + W at marriage = 50. Present sum of H + W = 50 + 8 = 58. Present family sum (H + W + C) = 20 * 3 = 60. Child = 60 - 58 = 2 years."
+  },
+  {
+    "id": "apt_0105",
+    "category": "Quantitative Aptitude",
+    "topic": "Problems on Ages",
+    "difficulty": "Hard",
+    "question": "Ten years ago, A was half of B in age. If ratio of their present ages is 3:4, what will be total of their present ages?",
+    "options": [
+      "30 years",
+      "35 years",
+      "40 years",
+      "45 years"
+    ],
+    "answer": 1,
+    "explanation": "Present ages: 3x and 4x. (3x - 10) = 1/2 (4x - 10) => 6x - 20 = 4x - 10 => 2x = 10 => x = 5. Total = 7x = 35 years."
+  },
+  {
+    "id": "apt_0106",
+    "category": "Quantitative Aptitude",
+    "topic": "Problems on Ages",
+    "difficulty": "Hard",
+    "question": "The product of ages of Ankit and Nikita is 240. If twice Nikita's age is more than Ankit's age by 4 years, what is Nikita's age?",
+    "options": [
+      "10 years",
+      "12 years",
+      "14 years",
+      "16 years"
+    ],
+    "answer": 1,
+    "explanation": "Let N be Nikita, A be Ankit. A * N = 240 and 2N - A = 4 => A = 2N - 4. N(2N - 4) = 240 => 2N^2 - 4N - 240 = 0 => N^2 - 2N - 120 = 0 => (N - 12)(N + 10) = 0 => N = 12 years."
+  },
+  {
+    "id": "apt_0107",
+    "category": "Quantitative Aptitude",
+    "topic": "Problems on Ages",
+    "difficulty": "Hard",
+    "question": "The ratio of ages of a man and wife is 4:3. After 4 years, ratio will be 9:7. If at marriage ratio was 5:3, how many years ago were they married?",
+    "options": [
+      "8 years",
+      "10 years",
+      "12 years",
+      "15 years"
+    ],
+    "answer": 2,
+    "explanation": "Present: 4x and 3x. (4x + 4)/(3x + 4) = 9/7 => 28x + 28 = 27x + 36 => x = 8. Present ages: 32 and 24. Let married y years ago: (32 - y)/(24 - y) = 5/3 => 96 - 3y = 120 - 5y => 2y = 24 => y = 12 years ago."
+  },
+  {
+    "id": "apt_0108",
+    "category": "Quantitative Aptitude",
+    "topic": "Problems on Ages",
+    "difficulty": "Hard",
+    "question": "In 10 years, A will be twice as old as B was 10 years ago. If A is 9 years older than B, find present age of B.",
+    "options": [
+      "29 years",
+      "31 years",
+      "35 years",
+      "39 years"
+    ],
+    "answer": 3,
+    "explanation": "A = B + 9. In 10 years: A + 10 = 2(B - 10) => (B + 9) + 10 = 2B - 20 => B + 19 = 2B - 20 => B = 39 years."
+  },
+  {
+    "id": "apt_0109",
+    "category": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "Easy",
+    "question": "What is the probability of getting a sum of 7 when two dice are thrown?",
+    "options": [
+      "1/6",
+      "5/36",
+      "7/36",
+      "1/4"
+    ],
+    "answer": 0,
+    "explanation": "Favourable outcomes: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) = 6. Total = 36. Prob = 6/36 = 1/6."
+  },
+  {
+    "id": "apt_0110",
+    "category": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "Easy",
+    "question": "A card is drawn from a pack of 52 cards. What is the probability of getting a queen of spade?",
+    "options": [
+      "1/13",
+      "1/26",
+      "1/52",
+      "4/52"
+    ],
+    "answer": 2,
+    "explanation": "There is only 1 queen of spade in a standard 52-card deck. Prob = 1/52."
+  },
+  {
+    "id": "apt_0111",
+    "category": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "Easy",
+    "question": "In a single throw of two coins, what is the probability of getting at least one head?",
+    "options": [
+      "1/4",
+      "1/2",
+      "3/4",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "Sample space: HH, HT, TH, TT. At least one head: HH, HT, TH (3 outcomes). Prob = 3/4."
+  },
+  {
+    "id": "apt_0112",
+    "category": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "Easy",
+    "question": "A bag contains 6 red, 4 blue and 2 green balls. One ball is drawn. What is the probability that it is not green?",
+    "options": [
+      "1/6",
+      "5/6",
+      "2/3",
+      "1/2"
+    ],
+    "answer": 1,
+    "explanation": "Total balls = 12. Non-green = 10. Prob = 10/12 = 5/6."
+  },
+  {
+    "id": "apt_0113",
+    "category": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "Medium",
+    "question": "Two cards are drawn together from a pack of 52 cards. Find the probability that both are kings.",
+    "options": [
+      "1/169",
+      "1/221",
+      "2/221",
+      "1/26"
+    ],
+    "answer": 1,
+    "explanation": "4C2 / 52C2 = 6 / 1326 = 1/221."
+  },
+  {
+    "id": "apt_0114",
+    "category": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "Medium",
+    "question": "What is the probability that a leap year selected at random will contain 53 Sundays?",
+    "options": [
+      "1/7",
+      "2/7",
+      "3/7",
+      "5/7"
+    ],
+    "answer": 1,
+    "explanation": "A leap year has 366 days = 52 weeks + 2 extra days. The 2 extra days can be (Sat,Sun) or (Sun,Mon) out of 7 combinations. Prob = 2/7."
+  },
+  {
+    "id": "apt_0115",
+    "category": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "Medium",
+    "question": "Three unbiased coins are tossed. What is the probability of getting exactly two tails?",
+    "options": [
+      "1/8",
+      "3/8",
+      "1/2",
+      "5/8"
+    ],
+    "answer": 1,
+    "explanation": "Outcomes: TTH, THT, HTT = 3. Total outcomes = 2^3 = 8. Prob = 3/8."
+  },
+  {
+    "id": "apt_0116",
+    "category": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "Medium",
+    "question": "A problem is given to three students whose chances of solving it are 1/2, 1/3 and 1/4. What is the probability that the problem is solved?",
+    "options": [
+      "1/4",
+      "1/2",
+      "3/4",
+      "7/8"
+    ],
+    "answer": 2,
+    "explanation": "P(solved) = 1 - P(none solves) = 1 - (1 - 1/2)(1 - 1/3)(1 - 1/4) = 1 - (1/2 * 2/3 * 3/4) = 1 - 1/4 = 3/4."
+  },
+  {
+    "id": "apt_0117",
+    "category": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "Hard",
+    "question": "A box contains 5 red, 4 white, and 3 blue balls. If 3 balls are drawn at random, what is the probability that none is red?",
+    "options": [
+      "7/44",
+      "9/44",
+      "11/44",
+      "13/44"
+    ],
+    "answer": 0,
+    "explanation": "Non-red balls = 7. Total balls = 12. P = 7C3 / 12C3 = 35 / 220 = 7/44."
+  },
+  {
+    "id": "apt_0118",
+    "category": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "Hard",
+    "question": "Two dice are thrown together. What is the probability that the product of the numbers obtained is even?",
+    "options": [
+      "1/4",
+      "1/2",
+      "3/4",
+      "5/6"
+    ],
+    "answer": 2,
+    "explanation": "Product is odd only when both are odd. Number of odd outcomes on both = 3 * 3 = 9. P(odd) = 9/36 = 1/4. P(even) = 1 - 1/4 = 3/4."
+  },
+  {
+    "id": "apt_0119",
+    "category": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "Hard",
+    "question": "Four persons are chosen at random from a group of 3 men, 2 women and 4 children. Find probability that exactly 2 of them are children.",
+    "options": [
+      "10/21",
+      "11/21",
+      "13/21",
+      "15/21"
+    ],
+    "answer": 0,
+    "explanation": "Total persons = 9. Favourable = 4C2 * 5C2 = 6 * 10 = 60. Total = 9C4 = 126. P = 60/126 = 10/21."
+  },
+  {
+    "id": "apt_0120",
+    "category": "Quantitative Aptitude",
+    "topic": "Probability",
+    "difficulty": "Hard",
+    "question": "An urn contains 9 red, 7 white and 4 black balls. If 2 balls are drawn without replacement, find probability that both are of the same colour.",
+    "options": [
+      "63/190",
+      "28/95",
+      "61/190",
+      "67/190"
+    ],
+    "answer": 0,
+    "explanation": "Wait: 9C2 = 36, 7C2 = 21, 4C2 = 6. Total = 63. Total ways = 20C2 = 190. P = 63/190."
+  },
+  {
+    "id": "apt_0121",
+    "category": "Quantitative Aptitude",
+    "topic": "Permutation and Combination",
+    "difficulty": "Easy",
+    "question": "How many different words can be formed using all letters of the word 'LEADER'?",
+    "options": [
+      "180",
+      "360",
+      "720",
+      "1440"
+    ],
+    "answer": 1,
+    "explanation": "Word LEADER has 6 letters with 'E' repeating 2 times. Ways = 6! / 2! = 720 / 2 = 360."
+  },
+  {
+    "id": "apt_0122",
+    "category": "Quantitative Aptitude",
+    "topic": "Permutation and Combination",
+    "difficulty": "Easy",
+    "question": "In how many ways can a committee of 5 members be selected from 8 gentlemen and 4 ladies?",
+    "options": [
+      "792",
+      "840",
+      "920",
+      "1024"
+    ],
+    "answer": 0,
+    "explanation": "Total people = 12. Number of ways = 12C5 = (12*11*10*9*8)/(5*4*3*2*1) = 792."
+  },
+  {
+    "id": "apt_0123",
+    "category": "Quantitative Aptitude",
+    "topic": "Permutation and Combination",
+    "difficulty": "Easy",
+    "question": "How many handshakes are exchanged if each of 12 people shakes hands with every other person once?",
+    "options": [
+      "55",
+      "66",
+      "72",
+      "78"
+    ],
+    "answer": 1,
+    "explanation": "Handshakes = nC2 = 12C2 = (12 * 11) / 2 = 66."
+  },
+  {
+    "id": "apt_0124",
+    "category": "Quantitative Aptitude",
+    "topic": "Permutation and Combination",
+    "difficulty": "Easy",
+    "question": "In how many ways can 5 books be arranged on a shelf?",
+    "options": [
+      "24",
+      "60",
+      "120",
+      "240"
+    ],
+    "answer": 2,
+    "explanation": "5! = 5 * 4 * 3 * 2 * 1 = 120."
+  },
+  {
+    "id": "apt_0125",
+    "category": "Quantitative Aptitude",
+    "topic": "Permutation and Combination",
+    "difficulty": "Medium",
+    "question": "In how many ways can the letters of the word 'OPTICAL' be arranged so that the vowels always come together?",
+    "options": [
+      "480",
+      "720",
+      "960",
+      "1440"
+    ],
+    "answer": 1,
+    "explanation": "Vowels are O, I, A (3 vowels). Consonants are P, T, C, L (4 consonants). Treat (O,I,A) as 1 unit. Units to arrange = 4 + 1 = 5! = 120. Vowels can arrange internally in 3! = 6 ways. Total = 120 * 6 = 720."
+  },
+  {
+    "id": "apt_0126",
+    "category": "Quantitative Aptitude",
+    "topic": "Permutation and Combination",
+    "difficulty": "Medium",
+    "question": "In how many ways can 6 people be seated around a circular table?",
+    "options": [
+      "60",
+      "120",
+      "360",
+      "720"
+    ],
+    "answer": 1,
+    "explanation": "Circular arrangements of n objects = (n - 1)! = 5! = 120."
+  },
+  {
+    "id": "apt_0127",
+    "category": "Quantitative Aptitude",
+    "topic": "Permutation and Combination",
+    "difficulty": "Medium",
+    "question": "From a group of 7 men and 6 women, 5 persons are to be selected to form a committee so that at least 3 men are there. In how many ways can it be done?",
+    "options": [
+      "564",
+      "645",
+      "735",
+      "756"
+    ],
+    "answer": 3,
+    "explanation": "Cases: (3M, 2W) = 7C3 * 6C2 = 35 * 15 = 525; (4M, 1W) = 7C4 * 6C1 = 35 * 6 = 210; (5M) = 7C5 = 21. Total = 525 + 210 + 21 = 756."
+  },
+  {
+    "id": "apt_0128",
+    "category": "Quantitative Aptitude",
+    "topic": "Permutation and Combination",
+    "difficulty": "Medium",
+    "question": "How many 4-digit numbers can be formed using digits 1, 2, 3, 4, 5, 6 without repetition?",
+    "options": [
+      "120",
+      "240",
+      "360",
+      "720"
+    ],
+    "answer": 2,
+    "explanation": "6P4 = 6 * 5 * 4 * 3 = 360."
+  },
+  {
+    "id": "apt_0129",
+    "category": "Quantitative Aptitude",
+    "topic": "Permutation and Combination",
+    "difficulty": "Hard",
+    "question": "In how many ways can the letters of 'MATHEMATICS' be arranged so that vowels never come together?",
+    "options": [
+      "120960",
+      "1088640",
+      "4989600",
+      "4868640"
+    ],
+    "answer": 3,
+    "explanation": "Total permutations = 11! / (2!*2!*2!) = 4,989,600. Permutations where vowels come together = [8!/(2!*2!)] * [4!/2!] = 10080 * 12 = 120,960. Subtracting: 4,989,600 - 120,960 = 4,868,640."
+  },
+  {
+    "id": "apt_0130",
+    "category": "Quantitative Aptitude",
+    "topic": "Permutation and Combination",
+    "difficulty": "Hard",
+    "question": "How many diagonals are there in a regular polygon with 12 sides?",
+    "options": [
+      "48",
+      "54",
+      "60",
+      "66"
+    ],
+    "answer": 1,
+    "explanation": "Number of diagonals = n(n - 3) / 2 = 12 * 9 / 2 = 54."
+  },
+  {
+    "id": "apt_0131",
+    "category": "Quantitative Aptitude",
+    "topic": "Permutation and Combination",
+    "difficulty": "Hard",
+    "question": "A box contains 2 white balls, 3 black balls and 4 red balls. In how many ways can 3 balls be drawn such that at least one black ball is included?",
+    "options": [
+      "64",
+      "70",
+      "74",
+      "80"
+    ],
+    "answer": 0,
+    "explanation": "Total ways to draw 3 balls = 9C3 = 84. Ways without any black ball = 6C3 = 20. Favourable = 84 - 20 = 64."
+  },
+  {
+    "id": "apt_0132",
+    "category": "Quantitative Aptitude",
+    "topic": "Permutation and Combination",
+    "difficulty": "Hard",
+    "question": "In how many ways can 4 boys and 4 girls be seated in a row alternately?",
+    "options": [
+      "576",
+      "1152",
+      "2304",
+      "2880"
+    ],
+    "answer": 1,
+    "explanation": "Case 1 (BGBGBGBG): 4! * 4! = 24 * 24 = 576. Case 2 (GBGBGBGB): 4! * 4! = 576. Total = 576 + 576 = 1152."
+  },
+  {
+    "id": "apt_0133",
+    "category": "Quantitative Aptitude",
+    "topic": "Mixtures and Allegations",
+    "difficulty": "Easy",
+    "question": "In what ratio must tea at Rs. 62 per kg be mixed with tea at Rs. 72 per kg so that the mixture is worth Rs. 64.50 per kg?",
+    "options": [
+      "3:1",
+      "3:2",
+      "4:3",
+      "5:3"
+    ],
+    "answer": 0,
+    "explanation": "(72 - 64.50) : (64.50 - 62) = 7.50 : 2.50 = 3 : 1."
+  },
+  {
+    "id": "apt_0134",
+    "category": "Quantitative Aptitude",
+    "topic": "Mixtures and Allegations",
+    "difficulty": "Easy",
+    "question": "A grocer wishes to sell a mixture of two types of rice costing Rs. 20/kg and Rs. 25/kg at Rs. 24/kg with no profit or loss. In what ratio must he mix?",
+    "options": [
+      "1:4",
+      "1:3",
+      "2:3",
+      "3:4"
+    ],
+    "answer": 0,
+    "explanation": "By alligation: (25 - 24) : (24 - 20) = 1 : 4."
+  },
+  {
+    "id": "apt_0135",
+    "category": "Quantitative Aptitude",
+    "topic": "Mixtures and Allegations",
+    "difficulty": "Easy",
+    "question": "How much water must be added to 60 litres of milk at 1.5 litres for Rs. 20 so as to have a mixture worth Rs. 10 per litre?",
+    "options": [
+      "15 litres",
+      "20 litres",
+      "25 litres",
+      "30 litres"
+    ],
+    "answer": 1,
+    "explanation": "CP of 1 litre pure milk = 20 / 1.5 = Rs. 13.33. Ratio of milk to water = (10 - 0) : (13.33 - 10) = 10 : 3.33 = 3 : 1. If milk is 60 L, water = 60 / 3 = 20 litres."
+  },
+  {
+    "id": "apt_0136",
+    "category": "Quantitative Aptitude",
+    "topic": "Mixtures and Allegations",
+    "difficulty": "Easy",
+    "question": "In what ratio must water be mixed with milk to gain 20% by selling the mixture at cost price?",
+    "options": [
+      "1:4",
+      "1:5",
+      "1:6",
+      "2:5"
+    ],
+    "answer": 1,
+    "explanation": "Ratio of water to milk = Profit % / 100 = 20/100 = 1:5."
+  },
+  {
+    "id": "apt_0137",
+    "category": "Quantitative Aptitude",
+    "topic": "Mixtures and Allegations",
+    "difficulty": "Medium",
+    "question": "A merchant has 1000 kg of sugar, part of which he sells at 8% profit and the rest at 18% profit. He gains 14% on the whole. The quantity sold at 18% profit is:",
+    "options": [
+      "400 kg",
+      "500 kg",
+      "600 kg",
+      "650 kg"
+    ],
+    "answer": 2,
+    "explanation": "By alligation: (18 - 14) : (14 - 8) = 4 : 6 = 2 : 3. Total ratio = 5 parts = 1000 kg => 1 part = 200 kg. At 18% = 3 * 200 = 600 kg."
+  },
+  {
+    "id": "apt_0138",
+    "category": "Quantitative Aptitude",
+    "topic": "Mixtures and Allegations",
+    "difficulty": "Medium",
+    "question": "A jar full of whiskey contains 40% alcohol. A part of this whiskey is replaced by another containing 19% alcohol and now the mixture was found to contain 26% alcohol. What quantity of whiskey was replaced?",
+    "options": [
+      "1/3",
+      "2/3",
+      "2/5",
+      "3/5"
+    ],
+    "answer": 1,
+    "explanation": "Ratio of original left to added = (26 - 19) : (40 - 26) = 7 : 14 = 1 : 2. Replaced portion = 2 / (1 + 2) = 2/3."
+  },
+  {
+    "id": "apt_0139",
+    "category": "Quantitative Aptitude",
+    "topic": "Mixtures and Allegations",
+    "difficulty": "Medium",
+    "question": "Two vessels A and B contain spirit and water in the ratio 5:2 and 7:6. Find the ratio in which these are mixed to get a mixture in ratio 8:5.",
+    "options": [
+      "7:9",
+      "9:7",
+      "3:5",
+      "5:3"
+    ],
+    "answer": 0,
+    "explanation": "Spirit fraction in A = 5/7, in B = 7/13, in mixture = 8/13. By alligation: (8/13 - 7/13) : (5/7 - 8/13) = 1/13 : (65 - 56)/91 = 1/13 : 9/91 = 7/91 : 9/91 = 7 : 9."
+  },
+  {
+    "id": "apt_0140",
+    "category": "Quantitative Aptitude",
+    "topic": "Mixtures and Allegations",
+    "difficulty": "Medium",
+    "question": "From a cask of wine containing 64 litres, 8 litres are drawn out and the cask is filled up with water. If the same process is repeated twice more, how much wine will be left?",
+    "options": [
+      "42.88 litres",
+      "43.74 litres",
+      "44.50 litres",
+      "46.25 litres"
+    ],
+    "answer": 0,
+    "explanation": "Formula: Initial * (1 - x/Total)^n = 64 * (1 - 8/64)^3 = 64 * (7/8)^3 = 343 / 8 = 42.875 \u2248 42.88 litres."
+  },
+  {
+    "id": "apt_0141",
+    "category": "Quantitative Aptitude",
+    "topic": "Mixtures and Allegations",
+    "difficulty": "Hard",
+    "question": "A milkman mixes 20 litres of water with 80 litres of milk. After selling one-fourth of this mixture, he adds water equal to the quantity he sold. What is the current ratio of water to milk?",
+    "options": [
+      "1:2",
+      "2:3",
+      "3:4",
+      "3:5"
+    ],
+    "answer": 1,
+    "explanation": "Left after 1/4 sale: Milk = 60 L, Water = 15 L. Adding 25 L water gives Water = 40 L. Ratio of water to milk = 40:60 = 2:3."
+  },
+  {
+    "id": "apt_0142",
+    "category": "Quantitative Aptitude",
+    "topic": "Mixtures and Allegations",
+    "difficulty": "Hard",
+    "question": "A 20-litre container holds a mixture of milk and water with 80% milk. How much of the mixture should be replaced with water so that the resulting mixture contains 50% milk?",
+    "options": [
+      "6 litres",
+      "7.5 litres",
+      "8 litres",
+      "10 litres"
+    ],
+    "answer": 1,
+    "explanation": "Let x litres be replaced. Milk remaining = 0.8(20 - x). In final 20 L mixture with 50% milk, milk = 10 L. 0.8(20 - x) = 10 => 16 - 0.8x = 10 => 0.8x = 6 => x = 7.5 litres."
+  },
+  {
+    "id": "apt_0143",
+    "category": "Quantitative Aptitude",
+    "topic": "Mixtures and Allegations",
+    "difficulty": "Hard",
+    "question": "Gold is 19 times as heavy as water and copper is 9 times as heavy as water. In what ratio should these be mixed to get an alloy 15 times as heavy as water?",
+    "options": [
+      "2:3",
+      "3:2",
+      "4:3",
+      "5:4"
+    ],
+    "answer": 1,
+    "explanation": "By alligation: (15 - 9) : (19 - 15) = 6 : 4 = 3 : 2."
+  },
+  {
+    "id": "apt_0144",
+    "category": "Quantitative Aptitude",
+    "topic": "Mixtures and Allegations",
+    "difficulty": "Hard",
+    "question": "Three glasses of equal volume contain mixtures of milk and water in ratios 2:1, 3:1 and 3:2. If contents of all three are poured into a single vessel, find ratio of milk to water in the final mixture.",
+    "options": [
+      "121:59",
+      "127:53",
+      "131:49",
+      "137:43"
+    ],
+    "answer": 0,
+    "explanation": "Let capacity be LCM(3, 4, 5) = 60. Glass 1: M = 40, W = 20. Glass 2: M = 45, W = 15. Glass 3: M = 36, W = 24. Total Milk = 40 + 45 + 36 = 121. Total Water = 20 + 15 + 24 = 59. Ratio = 121:59."
+  },
+  {
+    "id": "apt_0520",
+    "category": "Quantitative Aptitude",
+    "topic": "Clocks and Calendar",
+    "difficulty": "Easy",
+    "question": "What was the day of the week on 15th August 1947?",
+    "options": [
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "answer": 1,
+    "explanation": "1600 yrs = 0 odd days, 300 yrs = 1 odd day. 46 yrs (11 leap, 35 ordinary) = 22 + 35 = 57 odd days = 1 odd day. Days in 1947 up to Aug 15 = 31+28+31+30+31+30+31+15 = 227 days = 3 odd days. Total odd days = 1 + 1 + 3 = 5 odd days -> Friday."
+  },
+  {
+    "id": "apt_0521",
+    "category": "Quantitative Aptitude",
+    "topic": "Clocks and Calendar",
+    "difficulty": "Easy",
+    "question": "An accurate clock shows 8 o'clock in the morning. Through how many degrees will the hour hand rotate when the clock shows 2 o'clock in the afternoon?",
+    "options": [
+      "144\u00b0",
+      "150\u00b0",
+      "168\u00b0",
+      "180\u00b0"
+    ],
+    "answer": 3,
+    "explanation": "Time span = 6 hours. Rate of hour hand = 360\u00b0 / 12 = 30\u00b0 per hour. Total rotation = 6 * 30\u00b0 = 180\u00b0."
+  },
+  {
+    "id": "apt_0522",
+    "category": "Quantitative Aptitude",
+    "topic": "Clocks and Calendar",
+    "difficulty": "Easy",
+    "question": "How many times do the hands of an analog clock coincide (overlap) in 24 hours?",
+    "options": [
+      "20 times",
+      "22 times",
+      "24 times",
+      "44 times"
+    ],
+    "answer": 1,
+    "explanation": "In every 12 hours, hands coincide 11 times (between 11 and 1 they coincide once at 12:00). In 24 hours = 11 * 2 = 22 times."
+  },
+  {
+    "id": "apt_0523",
+    "category": "Quantitative Aptitude",
+    "topic": "Clocks and Calendar",
+    "difficulty": "Medium",
+    "question": "Find the angle between the hour hand and the minute hand of a clock at 3:40.",
+    "options": [
+      "120\u00b0",
+      "125\u00b0",
+      "130\u00b0",
+      "135\u00b0"
+    ],
+    "answer": 2,
+    "explanation": "Formula: Angle = |30H - (11/2)M| = |30(3) - (11/2)(40)| = |90 - 220| = 130\u00b0."
+  },
+  {
+    "id": "apt_0524",
+    "category": "Quantitative Aptitude",
+    "topic": "Clocks and Calendar",
+    "difficulty": "Medium",
+    "question": "The calendar for the year 2020 will be identical to which future year?",
+    "options": [
+      "2040",
+      "2044",
+      "2048",
+      "2052"
+    ],
+    "answer": 2,
+    "explanation": "A leap year repeats its calendar every 28 years (unless crossing a non-leap century). 2020 + 28 = 2048."
+  },
+  {
+    "id": "apt_0525",
+    "category": "Quantitative Aptitude",
+    "topic": "Clocks and Calendar",
+    "difficulty": "Hard",
+    "question": "At what time between 4 and 5 o'clock will the hands of a clock be at right angles (90\u00b0) for the first time?",
+    "options": [
+      "4 hr 5 5/11 min",
+      "4 hr 38 2/11 min",
+      "4 hr 10 min",
+      "4 hr 15 min"
+    ],
+    "answer": 0,
+    "explanation": "Angle = |30(4) - (11/2)M| = 90. 120 - 5.5M = 90 => 5.5M = 30 => M = 60/11 = 5 5/11 minutes."
+  },
+  {
+    "id": "apt_0526",
+    "category": "Quantitative Aptitude",
+    "topic": "Mensuration and Geometry",
+    "difficulty": "Easy",
+    "question": "The radius of a circle is increased by 20%. By what percentage does its area increase?",
+    "options": [
+      "20%",
+      "40%",
+      "44%",
+      "48%"
+    ],
+    "answer": 2,
+    "explanation": "Area is proportional to r^2. New area = (1.2)^2 = 1.44 = 44% increase."
+  },
+  {
+    "id": "apt_0527",
+    "category": "Quantitative Aptitude",
+    "topic": "Mensuration and Geometry",
+    "difficulty": "Easy",
+    "question": "If the perimeter of a semi-circle is 36 cm, what is its diameter (taking \u03c0 = 22/7)?",
+    "options": [
+      "7 cm",
+      "14 cm",
+      "21 cm",
+      "28 cm"
+    ],
+    "answer": 1,
+    "explanation": "Perimeter = \u03c0r + 2r = r(22/7 + 2) = r(36/7) = 36 => r = 7 cm. Diameter = 2r = 14 cm."
+  },
+  {
+    "id": "apt_0528",
+    "category": "Quantitative Aptitude",
+    "topic": "Mensuration and Geometry",
+    "difficulty": "Medium",
+    "question": "A solid metallic sphere of radius 6 cm is melted and recast into small solid spheres of radius 2 cm each. How many small spheres can be made?",
+    "options": [
+      "9",
+      "18",
+      "27",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": "Number of spheres = (R / r)^3 = (6 / 2)^3 = 3^3 = 27."
+  },
+  {
+    "id": "apt_0529",
+    "category": "Quantitative Aptitude",
+    "topic": "Mensuration and Geometry",
+    "difficulty": "Medium",
+    "question": "The length, breadth, and height of a room are 12 m, 9 m, and 8 m. Find the length of the longest pole that can be placed in the room.",
+    "options": [
+      "15 m",
+      "17 m",
+      "19 m",
+      "21 m"
+    ],
+    "answer": 1,
+    "explanation": "Longest diagonal = sqrt(L^2 + B^2 + H^2) = sqrt(144 + 81 + 64) = sqrt(289) = 17 m."
+  },
+  {
+    "id": "apt_0530",
+    "category": "Quantitative Aptitude",
+    "topic": "Mensuration and Geometry",
+    "difficulty": "Hard",
+    "question": "If the total surface area of a cube is 294 cm\u00b2, what is its volume?",
+    "options": [
+      "216 cm\u00b3",
+      "343 cm\u00b3",
+      "512 cm\u00b3",
+      "729 cm\u00b3"
+    ],
+    "answer": 1,
+    "explanation": "Surface area = 6a\u00b2 = 294 => a\u00b2 = 49 => a = 7 cm. Volume = a\u00b3 = 7\u00b3 = 343 cm\u00b3."
+  },
+  {
+    "id": "apt_0531",
+    "category": "Quantitative Aptitude",
+    "topic": "Mensuration and Geometry",
+    "difficulty": "Hard",
+    "question": "The ratio between the length and breadth of a rectangular field is 3:2. If the perimeter is 80 m, find its area.",
+    "options": [
+      "320 m\u00b2",
+      "360 m\u00b2",
+      "384 m\u00b2",
+      "400 m\u00b2"
+    ],
+    "answer": 2,
+    "explanation": "Perimeter = 2(3x + 2x) = 10x = 80 => x = 8. Length = 24 m, Breadth = 16 m. Area = 24 * 16 = 384 m\u00b2."
+  }
+]

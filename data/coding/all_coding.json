@@ -1,0 +1,1226 @@
+{
+  "c_programming": {
+    "id": "c_programming",
+    "title": "C Programming",
+    "icon": "code",
+    "description": "Master foundational procedural programming, memory management, pointers, and structs.",
+    "mcqs": [
+      {
+        "id": "c_programming_mcq_001",
+        "topic": "Basics and Data Types",
+        "difficulty": "Easy",
+        "question": "What is the size of an 'int' data type on a standard 32-bit/64-bit GCC compiler?",
+        "options": [
+          "2 bytes",
+          "4 bytes",
+          "8 bytes",
+          "Depends strictly on RAM"
+        ],
+        "answer": 1,
+        "explanation": "In standard 32-bit and 64-bit GCC compilers (ILP32/LP64 models), the size of an int is 4 bytes (32 bits)."
+      },
+      {
+        "id": "c_programming_mcq_002",
+        "topic": "Operators",
+        "difficulty": "Easy",
+        "question": "What is the output of `printf(\"%d\", 5 + 2 * 3);`?",
+        "options": [
+          "21",
+          "11",
+          "16",
+          "15"
+        ],
+        "answer": 1,
+        "explanation": "Multiplication has higher precedence than addition: 2 * 3 = 6; 5 + 6 = 11."
+      },
+      {
+        "id": "c_programming_mcq_003",
+        "topic": "Conditional Statements",
+        "difficulty": "Easy",
+        "question": "Which of the following data types cannot be used in a C `switch` statement expression?",
+        "options": [
+          "int",
+          "char",
+          "enum",
+          "float"
+        ],
+        "answer": 3,
+        "explanation": "In C, `switch` case expressions only evaluate integer or enumeration types. Float and double are illegal."
+      },
+      {
+        "id": "c_programming_mcq_004",
+        "topic": "Loops",
+        "difficulty": "Easy",
+        "question": "What is the minimum number of times a `do-while` loop executes?",
+        "options": [
+          "0",
+          "1",
+          "2",
+          "Infinite"
+        ],
+        "answer": 1,
+        "explanation": "A `do-while` loop evaluates its condition at the end (exit-controlled), so its body executes at least once."
+      },
+      {
+        "id": "c_programming_mcq_005",
+        "topic": "Arrays",
+        "difficulty": "Easy",
+        "question": "In C, what is the index of the first element in an array?",
+        "options": [
+          "-1",
+          "0",
+          "1",
+          "Undefined"
+        ],
+        "answer": 1,
+        "explanation": "C uses zero-based indexing; the initial element is at index 0."
+      },
+      {
+        "id": "c_programming_mcq_006",
+        "topic": "Strings",
+        "difficulty": "Easy",
+        "question": "Which character automatically terminates strings in C?",
+        "options": [
+          "\\n",
+          "\\0",
+          "\\t",
+          "$"
+        ],
+        "answer": 1,
+        "explanation": "In C, strings are null-terminated arrays of characters terminated by '\\0' (ASCII 0)."
+      },
+      {
+        "id": "c_programming_mcq_007",
+        "topic": "Functions",
+        "difficulty": "Medium",
+        "question": "What happens when a function without a return statement is declared with return type `int` in C?",
+        "options": [
+          "Compile time error",
+          "Returns garbage value or undefined behaviour",
+          "Returns 0 by default",
+          "Runtime exception"
+        ],
+        "answer": 1,
+        "explanation": "In C, failing to return a value from a non-void function results in undefined behavior (often a garbage value in the return register)."
+      },
+      {
+        "id": "c_programming_mcq_008",
+        "topic": "Pointers",
+        "difficulty": "Medium",
+        "question": "What does `int *ptr = NULL;` mean?",
+        "options": [
+          "ptr points to memory address 0",
+          "ptr points to address 1",
+          "ptr points to a random address",
+          "Syntax error"
+        ],
+        "answer": 0,
+        "explanation": "A null pointer in C typically points to virtual memory address 0, signifying it points to no valid memory location."
+      },
+      {
+        "id": "c_programming_mcq_009",
+        "topic": "Pointers",
+        "difficulty": "Medium",
+        "question": "If `int arr[5] = {10, 20, 30, 40, 50};`, what is `*(arr + 2)`?",
+        "options": [
+          "10",
+          "20",
+          "30",
+          "40"
+        ],
+        "answer": 2,
+        "explanation": "Array name `arr` decays to pointer to its first element. `*(arr + 2)` dereferences element at index 2, which is 30."
+      },
+      {
+        "id": "c_programming_mcq_010",
+        "topic": "Structures",
+        "difficulty": "Medium",
+        "question": "What is the difference between `struct` and `union` in C?",
+        "options": [
+          "struct cannot hold pointers",
+          "union allocates memory equal to the sum of all members",
+          "union allocates memory equal to its largest member",
+          "struct members share memory"
+        ],
+        "answer": 2,
+        "explanation": "In a `union`, all members share the same memory location, so the total size equals the size of its largest member."
+      },
+      {
+        "id": "c_programming_mcq_011",
+        "topic": "Recursion",
+        "difficulty": "Medium",
+        "question": "What is the outcome of a recursive function that lacks a base case?",
+        "options": [
+          "Infinite compilation",
+          "Stack Overflow runtime error",
+          "Returns 0",
+          "Automatic memory reallocation"
+        ],
+        "answer": 1,
+        "explanation": "Without a base case, recursion pushes frames onto the call stack continuously until stack memory is exhausted (Stack Overflow)."
+      },
+      {
+        "id": "c_programming_mcq_012",
+        "topic": "Pointers",
+        "difficulty": "Hard",
+        "question": "What does the declaration `int (*fp)(int, int);` define?",
+        "options": [
+          "A function returning an array of pointers",
+          "A pointer to a function taking two ints and returning an int",
+          "A pointer to an int variable",
+          "An array of function calls"
+        ],
+        "answer": 1,
+        "explanation": "Parentheses around `*fp` bind it as a pointer. It declares `fp` as a pointer to a function accepting two integer arguments and returning an integer."
+      },
+      {
+        "id": "c_programming_mcq_013",
+        "topic": "Basics and Data Types",
+        "difficulty": "Hard",
+        "question": "What is the output of `printf(\"%d\", sizeof('a'));` in standard C?",
+        "options": [
+          "1",
+          "4",
+          "2",
+          "8"
+        ],
+        "answer": 1,
+        "explanation": "In standard C, character literals like 'a' are of type `int`, so `sizeof('a')` is equivalent to `sizeof(int)`, which is 4 bytes."
+      },
+      {
+        "id": "c_programming_mcq_014",
+        "topic": "Pointers",
+        "difficulty": "Hard",
+        "question": "What is a 'dangling pointer' in C?",
+        "options": [
+          "A pointer initialized to NULL",
+          "A pointer that points to a deallocated/freed memory location",
+          "A pointer that points to another pointer",
+          "A void pointer"
+        ],
+        "answer": 1,
+        "explanation": "A dangling pointer arises when an allocated memory block is freed (`free(ptr)`) without resetting `ptr` to `NULL`."
+      },
+      {
+        "id": "c_programming_mcq_015",
+        "topic": "Operators",
+        "difficulty": "Hard",
+        "question": "What is the value of `x` after: `int a=5; int x = a++ + ++a;`?",
+        "options": [
+          "10",
+          "12",
+          "11",
+          "Undefined Behavior in C standard"
+        ],
+        "answer": 3,
+        "explanation": "Modifying variable `a` multiple times between sequence points causes Undefined Behavior in ANSI C."
+      }
+    ],
+    "challenges": [
+      {
+        "id": "c_programming_code_001",
+        "title": "Reverse a String in Place",
+        "difficulty": "Easy",
+        "topic": "Strings",
+        "problem": "Write a C program that reverses a null-terminated string in place without allocating a second array.",
+        "sampleInput": "Input: \"placement\"",
+        "sampleOutput": "Output: \"tnemecalp\"",
+        "approach": "Use two pointers (or indices): one at start (0) and one at end (strlen - 1). Swap characters moving inwards until start >= end.",
+        "code": "#include <stdio.h>\n#include <string.h>\n\nvoid reverseString(char str[]) {\n    int left = 0;\n    int right = strlen(str) - 1;\n    while (left < right) {\n        char temp = str[left];\n        str[left] = str[right];\n        str[right] = temp;\n        left++;\n        right--;\n    }\n}\n\nint main() {\n    char s[] = \"placement\";\n    reverseString(s);\n    printf(\"Reversed: %s\\n\", s);\n    return 0;\n}"
+      },
+      {
+        "id": "c_programming_code_002",
+        "title": "Check Palindrome Number",
+        "difficulty": "Easy",
+        "topic": "Basics and Loops",
+        "problem": "Given an integer N, return 1 if it is a palindrome, or 0 otherwise without using string conversions.",
+        "sampleInput": "Input: 1221",
+        "sampleOutput": "Output: 1 (Palindrome)",
+        "approach": "Extract digits using modulo 10 and construct the reversed integer. Compare reversed with original.",
+        "code": "#include <stdio.h>\n\nint isPalindrome(int n) {\n    if (n < 0) return 0;\n    int original = n;\n    long reversed = 0;\n    while (n > 0) {\n        reversed = (reversed * 10) + (n % 10);\n        n /= 10;\n    }\n    return original == reversed;\n}\n\nint main() {\n    int num = 1221;\n    if (isPalindrome(num)) printf(\"%d is Palindrome\\n\", num);\n    else printf(\"%d is Not Palindrome\\n\", num);\n    return 0;\n}"
+      },
+      {
+        "id": "c_programming_code_003",
+        "title": "Dynamic Matrix Multiplication",
+        "difficulty": "Medium",
+        "topic": "Pointers and Arrays",
+        "problem": "Allocate two 2D matrices dynamically using `malloc` and compute their matrix product.",
+        "sampleInput": "Input: 2x2 Matrix A and B",
+        "sampleOutput": "Output: 2x2 Product Matrix C",
+        "approach": "Verify columns of A match rows of B. Allocate rows using pointers to pointers (`int**`). Compute C[i][j] = sum(A[i][k] * B[k][j]).",
+        "code": "#include <stdio.h>\n#include <stdlib.h>\n\nint main() {\n    int r1 = 2, c1 = 2, r2 = 2, c2 = 2;\n    int A[2][2] = {{1, 2}, {3, 4}};\n    int B[2][2] = {{5, 6}, {7, 8}};\n    int C[2][2] = {0};\n\n    for (int i = 0; i < r1; i++) {\n        for (int j = 0; j < c2; j++) {\n            for (int k = 0; k < c1; k++) {\n                C[i][j] += A[i][k] * B[k][j];\n            }\n        }\n    }\n\n    printf(\"Product Matrix:\\n\");\n    for (int i = 0; i < r1; i++) {\n        for (int j = 0; j < c2; j++) {\n            printf(\"%d \", C[i][j]);\n        }\n        printf(\"\\n\");\n    }\n    return 0;\n}"
+      }
+    ]
+  },
+  "cpp": {
+    "id": "cpp",
+    "title": "C++ & OOP",
+    "icon": "layers",
+    "description": "Object-Oriented Programming, Polymorphism, Virtual Functions, and Standard Template Library (STL).",
+    "mcqs": [
+      {
+        "id": "cpp_mcq_001",
+        "topic": "OOP Concepts",
+        "difficulty": "Easy",
+        "question": "Which pillar of OOP binds data and functions together into a single unit?",
+        "options": [
+          "Inheritance",
+          "Polymorphism",
+          "Encapsulation",
+          "Abstraction"
+        ],
+        "answer": 2,
+        "explanation": "Encapsulation is the bundling of data and the methods that operate on that data into a single unit (class)."
+      },
+      {
+        "id": "cpp_mcq_002",
+        "topic": "Constructors",
+        "difficulty": "Easy",
+        "question": "What is the return type of a constructor in C++?",
+        "options": [
+          "void",
+          "int",
+          "No return type",
+          "Object reference"
+        ],
+        "answer": 2,
+        "explanation": "Constructors in C++ do not have any return type, not even void."
+      },
+      {
+        "id": "cpp_mcq_003",
+        "topic": "Polymorphism",
+        "difficulty": "Easy",
+        "question": "Which keyword is used to achieve runtime polymorphism in C++?",
+        "options": [
+          "static",
+          "virtual",
+          "friend",
+          "inline"
+        ],
+        "answer": 1,
+        "explanation": "Declaring a member function `virtual` enables dynamic dispatch via the virtual method table (vtable)."
+      },
+      {
+        "id": "cpp_mcq_004",
+        "topic": "Inheritance",
+        "difficulty": "Easy",
+        "question": "Which type of inheritance occurs when a derived class inherits from multiple base classes?",
+        "options": [
+          "Single",
+          "Multilevel",
+          "Multiple",
+          "Hierarchical"
+        ],
+        "answer": 2,
+        "explanation": "Multiple inheritance occurs when one class inherits directly from more than one base class."
+      },
+      {
+        "id": "cpp_mcq_005",
+        "topic": "STL",
+        "difficulty": "Easy",
+        "question": "Which STL container guarantees O(1) average time complexity for insertions and lookups?",
+        "options": [
+          "std::vector",
+          "std::map",
+          "std::unordered_map",
+          "std::list"
+        ],
+        "answer": 2,
+        "explanation": "`std::unordered_map` is implemented as a hash table, providing O(1) average time complexity."
+      },
+      {
+        "id": "cpp_mcq_006",
+        "topic": "Classes and Objects",
+        "difficulty": "Medium",
+        "question": "What is the size of an empty class in C++?",
+        "options": [
+          "0 bytes",
+          "1 byte",
+          "4 bytes",
+          "Compiler error"
+        ],
+        "answer": 1,
+        "explanation": "To ensure that two distinct objects have different memory addresses, an empty class has a size of 1 byte in C++."
+      },
+      {
+        "id": "cpp_mcq_007",
+        "topic": "Polymorphism",
+        "difficulty": "Medium",
+        "question": "What problem arises when two base classes share a common ancestor in multiple inheritance?",
+        "options": [
+          "Liskov problem",
+          "Diamond Problem",
+          "Deadlock",
+          "Memory leak"
+        ],
+        "answer": 1,
+        "explanation": "The Diamond Problem occurs when a class inherits from two classes that both inherit from one common base class. Solved using `virtual base class`."
+      },
+      {
+        "id": "cpp_mcq_008",
+        "topic": "Constructors",
+        "difficulty": "Medium",
+        "question": "When is the Copy Constructor called in C++?",
+        "options": [
+          "When an object is initialized with another existing object",
+          "When an object is passed by value to a function",
+          "When an object is returned by value from a function",
+          "All of the above"
+        ],
+        "answer": 3,
+        "explanation": "The copy constructor is invoked whenever a new object is initialized as a copy of an existing object, passed by value, or returned by value."
+      },
+      {
+        "id": "cpp_mcq_009",
+        "topic": "STL",
+        "difficulty": "Medium",
+        "question": "What is the underlying data structure of `std::map` in C++?",
+        "options": [
+          "Hash Table",
+          "Red-Black Tree",
+          "Binary Heap",
+          "Doubly Linked List"
+        ],
+        "answer": 1,
+        "explanation": "In standard C++ implementations, `std::map` and `std::set` are implemented as self-balancing Red-Black Trees (O(log N))."
+      },
+      {
+        "id": "cpp_mcq_010",
+        "topic": "Function Overloading",
+        "difficulty": "Medium",
+        "question": "Can two functions in C++ be overloaded solely on the basis of return type?",
+        "options": [
+          "Yes",
+          "No",
+          "Only if static",
+          "Only if inline"
+        ],
+        "answer": 1,
+        "explanation": "No. Function overloading in C++ requires a difference in parameter count, parameter types, or ordering. Return type alone is insufficient."
+      },
+      {
+        "id": "cpp_mcq_011",
+        "topic": "Polymorphism",
+        "difficulty": "Hard",
+        "question": "Why should a base class destructor always be declared `virtual` if derived objects are deleted via base pointers?",
+        "options": [
+          "To increase execution speed",
+          "To prevent memory leaks by ensuring the derived destructor is invoked",
+          "To allow multiple constructors",
+          "C++ compiler enforces it"
+        ],
+        "answer": 1,
+        "explanation": "Without a virtual destructor, deleting a derived object via a base pointer only invokes the base destructor, leaking derived resources."
+      },
+      {
+        "id": "cpp_mcq_012",
+        "topic": "STL",
+        "difficulty": "Hard",
+        "question": "What is iterator invalidation in `std::vector` when `push_back()` causes a reallocation?",
+        "options": [
+          "Only end() is invalidated",
+          "All existing iterators and references are invalidated",
+          "No iterators are invalidated",
+          "Only begin() is invalidated"
+        ],
+        "answer": 1,
+        "explanation": "When `vector` capacity is exceeded, memory is reallocated and elements are moved, invalidating ALL preexisting iterators and references."
+      },
+      {
+        "id": "cpp_mcq_013",
+        "topic": "OOP Concepts",
+        "difficulty": "Hard",
+        "question": "What does the keyword `mutable` signify when applied to a class member variable?",
+        "options": [
+          "It can be modified even within a `const` member function",
+          "It is stored in read-only memory",
+          "It cannot be inherited",
+          "It is thread-safe"
+        ],
+        "answer": 0,
+        "explanation": "`mutable` allows a member variable to be altered even if the containing object is `const` or inside a `const` member function."
+      }
+    ],
+    "challenges": [
+      {
+        "id": "cpp_code_001",
+        "title": "Two Sum with std::unordered_map",
+        "difficulty": "Easy",
+        "topic": "STL",
+        "problem": "Given an array of integers nums and an integer target, return indices of two numbers that add up to target in O(N) time.",
+        "sampleInput": "Input: nums = [2, 7, 11, 15], target = 9",
+        "sampleOutput": "Output: [0, 1]",
+        "approach": "Iterate through nums. For each element x, check if (target - x) exists in the hash map. If yes, return indices; otherwise insert x with its index.",
+        "code": "#include <iostream>\n#include <vector>\n#include <unordered_map>\n\nstd::vector<int> twoSum(const std::vector<int>& nums, int target) {\n    std::unordered_map<int, int> seen;\n    for (int i = 0; i < (int)nums.size(); i++) {\n        int complement = target - nums[i];\n        if (seen.find(complement) != seen.end()) {\n            return {seen[complement], i};\n        }\n        seen[nums[i]] = i;\n    }\n    return {};\n}\n\nint main() {\n    std::vector<int> nums = {2, 7, 11, 15};\n    int target = 9;\n    std::vector<int> res = twoSum(nums, target);\n    std::cout << \"Indices: [\" << res[0] << \", \" << res[1] << \"]\\n\";\n    return 0;\n}"
+      },
+      {
+        "id": "cpp_code_002",
+        "title": "Custom String Class with Deep Copy",
+        "difficulty": "Medium",
+        "topic": "OOP & Rule of Three",
+        "problem": "Implement a simple CustomString class managing dynamic char buffer, demonstrating copy constructor and destructor.",
+        "sampleInput": "Input: CustomString s1(\"Placement\"); CustomString s2 = s1;",
+        "sampleOutput": "Output: s1 and s2 have identical content but separate heap buffers.",
+        "approach": "Allocate `new char[len + 1]` in constructor. In copy constructor, allocate new buffer and `strcpy` so modifications to one don't affect the other.",
+        "code": "#include <iostream>\n#include <cstring>\n\nclass CustomString {\nprivate:\n    char* data;\npublic:\n    CustomString(const char* str = \"\") {\n        data = new char[strlen(str) + 1];\n        strcpy(data, str);\n    }\n    // Deep Copy Constructor\n    CustomString(const CustomString& other) {\n        data = new char[strlen(other.data) + 1];\n        strcpy(data, other.data);\n    }\n    ~CustomString() {\n        delete[] data;\n    }\n    void print() const {\n        std::cout << data << std::endl;\n    }\n};\n\nint main() {\n    CustomString a(\"Hello Placement\");\n    CustomString b = a; // invokes deep copy\n    a.print();\n    b.print();\n    return 0;\n}"
+      }
+    ]
+  },
+  "java": {
+    "id": "java",
+    "title": "Java & Enterprise",
+    "icon": "coffee",
+    "description": "Core Java, JVM architecture, Collections framework, Multithreading, and Exception Handling.",
+    "mcqs": [
+      {
+        "id": "java_mcq_001",
+        "topic": "Java Basics",
+        "difficulty": "Easy",
+        "question": "Why is Java platform-independent?",
+        "options": [
+          "Because of the compiler only",
+          "Because byte code is executed by the JVM on any OS",
+          "Because it uses pointers directly",
+          "Because it is written in C"
+        ],
+        "answer": 1,
+        "explanation": "Java compiles source code into platform-neutral Bytecode (.class), which is executed by any OS-specific Java Virtual Machine (JVM)."
+      },
+      {
+        "id": "java_mcq_002",
+        "topic": "Strings",
+        "difficulty": "Easy",
+        "question": "What is the difference between `String`, `StringBuilder`, and `StringBuffer`?",
+        "options": [
+          "String is mutable; others immutable",
+          "String is immutable; StringBuffer is thread-safe; StringBuilder is not thread-safe",
+          "StringBuilder is thread-safe; StringBuffer is not",
+          "All are mutable and identical"
+        ],
+        "answer": 1,
+        "explanation": "`String` is immutable. `StringBuffer` is mutable and synchronized (thread-safe). `StringBuilder` is mutable and non-synchronized (faster)."
+      },
+      {
+        "id": "java_mcq_003",
+        "topic": "OOP Concepts",
+        "difficulty": "Easy",
+        "question": "Can an interface in Java have concrete methods with implementations?",
+        "options": [
+          "No, never",
+          "Yes, starting with Java 8 using `default` and `static` keywords",
+          "Only private methods in Java 7",
+          "Only if declared final"
+        ],
+        "answer": 1,
+        "explanation": "Java 8 introduced `default` and `static` methods with implementations inside interfaces."
+      },
+      {
+        "id": "java_mcq_004",
+        "topic": "Exception Handling",
+        "difficulty": "Easy",
+        "question": "Which block is ALWAYS executed whether an exception occurs or not in Java?",
+        "options": [
+          "catch",
+          "try",
+          "finally",
+          "throws"
+        ],
+        "answer": 2,
+        "explanation": "The `finally` block always executes upon leaving the try-catch block, ensuring resource cleanup."
+      },
+      {
+        "id": "java_mcq_005",
+        "topic": "Collections",
+        "difficulty": "Medium",
+        "question": "What is the underlying data structure of an `ArrayList` in Java?",
+        "options": [
+          "Singly Linked List",
+          "Dynamic Array",
+          "Red-Black Tree",
+          "Hash Table"
+        ],
+        "answer": 1,
+        "explanation": "`ArrayList` is backed by a resizable dynamic array that grows by roughly 50% when capacity is exceeded."
+      },
+      {
+        "id": "java_mcq_006",
+        "topic": "Collections",
+        "difficulty": "Medium",
+        "question": "What does the contract between `equals()` and `hashCode()` require in Java?",
+        "options": [
+          "If two objects are equal by equals(), they MUST have identical hashCodes",
+          "If two objects have identical hashCodes, they must be equal",
+          "No relationship exists",
+          "They must return booleans"
+        ],
+        "answer": 0,
+        "explanation": "If `o1.equals(o2)` is true, `o1.hashCode() == o2.hashCode()` MUST be true."
+      },
+      {
+        "id": "java_mcq_007",
+        "topic": "Multithreading",
+        "difficulty": "Medium",
+        "question": "How can you create a thread in Java?",
+        "options": [
+          "By extending Thread class",
+          "By implementing Runnable interface",
+          "By implementing Callable interface",
+          "All of the above"
+        ],
+        "answer": 3,
+        "explanation": "Threads can be created by subclassing `Thread`, or implementing `Runnable` or `Callable` interfaces."
+      },
+      {
+        "id": "java_mcq_008",
+        "topic": "Multithreading",
+        "difficulty": "Medium",
+        "question": "What does the `synchronized` keyword do in Java?",
+        "options": [
+          "Prevents garbage collection",
+          "Acquires an intrinsic monitor lock on an object, permitting only one thread at a time",
+          "Allocates thread-local memory",
+          "Stops deadlocks automatically"
+        ],
+        "answer": 1,
+        "explanation": "`synchronized` ensures mutually exclusive execution of critical sections by acquiring the object's intrinsic monitor lock."
+      },
+      {
+        "id": "java_mcq_009",
+        "topic": "Java Basics",
+        "difficulty": "Hard",
+        "question": "Where are objects allocated in Java memory management?",
+        "options": [
+          "Stack Memory",
+          "Heap Memory",
+          "Method Area / Metaspace",
+          "Native Register"
+        ],
+        "answer": 1,
+        "explanation": "All Java objects are dynamically allocated on the Garbage-Collected Heap. References to them reside on the stack."
+      },
+      {
+        "id": "java_mcq_010",
+        "topic": "Java Basics",
+        "difficulty": "Hard",
+        "question": "What is the difference between `==` and `.equals()` when comparing two String objects in Java?",
+        "options": [
+          "`==` compares content, `.equals()` compares references",
+          "`==` compares memory references; `.equals()` compares character sequence/content",
+          "Both are identical",
+          "`==` is for numbers only"
+        ],
+        "answer": 1,
+        "explanation": "`==` tests reference equality (address in memory), whereas `String.equals()` compares actual character contents."
+      },
+      {
+        "id": "java_mcq_011",
+        "topic": "JDBC",
+        "difficulty": "Hard",
+        "question": "Why is `PreparedStatement` preferred over standard `Statement` in JDBC?",
+        "options": [
+          "Precompiled SQL avoids re-parsing and prevents SQL Injection attacks",
+          "It does not need database credentials",
+          "It uses less RAM",
+          "It bypasses database transactions"
+        ],
+        "answer": 0,
+        "explanation": "`PreparedStatement` is precompiled on the DB server, improving performance and escaping parameter values to prevent SQL injection."
+      }
+    ],
+    "challenges": [
+      {
+        "id": "java_code_001",
+        "title": "Valid Parentheses Checker",
+        "difficulty": "Easy",
+        "topic": "Collections & Stack",
+        "problem": "Given a string `s` containing just characters '(', ')', '{', '}', '[' and ']', determine if input string is valid.",
+        "sampleInput": "Input: \"{[()]}\"",
+        "sampleOutput": "Output: true",
+        "approach": "Push opening brackets onto a `Stack<Character>`. When a closing bracket arrives, verify stack is non-empty and top matches. If end of string is reached with empty stack, it's valid.",
+        "code": "import java.util.Stack;\n\npublic class Solution {\n    public static boolean isValid(String s) {\n        Stack<Character> stack = new Stack<>();\n        for (char c : s.toCharArray()) {\n            if (c == '(' || c == '{' || c == '[') {\n                stack.push(c);\n            } else {\n                if (stack.isEmpty()) return false;\n                char top = stack.pop();\n                if (c == ')' && top != '(') return false;\n                if (c == '}' && top != '{') return false;\n                if (c == ']' && top != '[') return false;\n            }\n        }\n        return stack.isEmpty();\n    }\n\n    public static void main(String[] args) {\n        System.out.println(isValid(\"{[()]}\")); // true\n        System.out.println(isValid(\"{[(])}\")); // false\n    }\n}"
+      },
+      {
+        "id": "java_code_002",
+        "title": "LRU Cache Implementation",
+        "difficulty": "Hard",
+        "topic": "Collections & Design",
+        "problem": "Design a data structure that follows the constraints of a Least Recently Used (LRU) Cache with get(key) and put(key, value) in O(1) time.",
+        "sampleInput": "Input: capacity = 2, put(1, 1), put(2, 2), get(1), put(3, 3)",
+        "sampleOutput": "Output: key 2 evicted, get(2) returns -1",
+        "approach": "Use a Hash Map paired with a Doubly Linked List. The Map stores key -> Node. Move accessed node to head; evict from tail when capacity exceeded.",
+        "code": "import java.util.HashMap;\nimport java.util.Map;\n\nclass LRUCache {\n    class Node {\n        int key, val;\n        Node prev, next;\n        Node(int k, int v) { key = k; val = v; }\n    }\n\n    private int capacity;\n    private Map<Integer, Node> map = new HashMap<>();\n    private Node head = new Node(0, 0), tail = new Node(0, 0);\n\n    public LRUCache(int cap) {\n        capacity = cap;\n        head.next = tail;\n        tail.prev = head;\n    }\n\n    private void remove(Node node) {\n        node.prev.next = node.next;\n        node.next.prev = node.prev;\n    }\n\n    private void insertToHead(Node node) {\n        node.next = head.next;\n        node.prev = head;\n        head.next.prev = node;\n        head.next = node;\n    }\n\n    public int get(int key) {\n        if (!map.containsKey(key)) return -1;\n        Node node = map.get(key);\n        remove(node);\n        insertToHead(node);\n        return node.val;\n    }\n\n    public void put(int key, int val) {\n        if (map.containsKey(key)) {\n            remove(map.get(key));\n        }\n        if (map.size() == capacity) {\n            map.remove(tail.prev.key);\n            remove(tail.prev);\n        }\n        Node node = new Node(key, val);\n        insertToHead(node);\n        map.put(key, node);\n    }\n}"
+      }
+    ]
+  },
+  "python": {
+    "id": "python",
+    "title": "Python & Data Science",
+    "icon": "terminal",
+    "description": "Dynamic typing, List comprehensions, Dicts/Sets, Generators, and Pythonic OOP.",
+    "mcqs": [
+      {
+        "id": "python_mcq_001",
+        "topic": "Python Basics",
+        "difficulty": "Easy",
+        "question": "Is Python an interpreted or compiled language?",
+        "options": [
+          "Purely compiled",
+          "Purely interpreted",
+          "Interpreted: source code is compiled to bytecode (.pyc) then interpreted by PVM",
+          "Neither"
+        ],
+        "answer": 2,
+        "explanation": "Python compiles source `.py` to bytecode `.pyc`, which is executed line-by-line by the Python Virtual Machine (PVM)."
+      },
+      {
+        "id": "python_mcq_002",
+        "topic": "Variables and Data Types",
+        "difficulty": "Easy",
+        "question": "Which of the following data types in Python is IMMUTABLE?",
+        "options": [
+          "list",
+          "dict",
+          "set",
+          "tuple"
+        ],
+        "answer": 3,
+        "explanation": "`tuple`, `int`, `float`, `str`, and `frozenset` are immutable in Python."
+      },
+      {
+        "id": "python_mcq_003",
+        "topic": "Lists and Tuples",
+        "difficulty": "Easy",
+        "question": "What is the output of `[x**2 for x in range(5) if x % 2 != 0]`?",
+        "options": [
+          "[1, 9]",
+          "[0, 4, 16]",
+          "[1, 4, 9]",
+          "[9, 25]"
+        ],
+        "answer": 0,
+        "explanation": "Odd numbers in range(5) are 1 and 3. Squares are 1**2=1 and 3**2=9. Output = [1, 9]."
+      },
+      {
+        "id": "python_mcq_004",
+        "topic": "Dictionaries and Sets",
+        "difficulty": "Easy",
+        "question": "What is the time complexity of searching a key in a Python dictionary?",
+        "options": [
+          "O(N)",
+          "O(1) average",
+          "O(log N)",
+          "O(N^2)"
+        ],
+        "answer": 1,
+        "explanation": "Python dictionaries are implemented with hash tables, offering O(1) average lookup time."
+      },
+      {
+        "id": "python_mcq_005",
+        "topic": "Functions",
+        "difficulty": "Medium",
+        "question": "What do `*args` and `**kwargs` denote in a Python function definition?",
+        "options": [
+          "Pointers to variables",
+          "Arbitrary non-keyword arguments (as a tuple) and arbitrary keyword arguments (as a dict)",
+          "Matrix multiplication",
+          "Reference parameters"
+        ],
+        "answer": 1,
+        "explanation": "`*args` passes variable positional arguments as a tuple; `**kwargs` passes keyword arguments as a dictionary."
+      },
+      {
+        "id": "python_mcq_006",
+        "topic": "OOP",
+        "difficulty": "Medium",
+        "question": "What is the purpose of `__init__` in a Python class?",
+        "options": [
+          "To destroy an object",
+          "Constructor method invoked when a new instance is created to initialize attributes",
+          "To import external modules",
+          "To declare static methods"
+        ],
+        "answer": 1,
+        "explanation": "`__init__` is the instance initializer (constructor) in Python, called when creating a new object."
+      },
+      {
+        "id": "python_mcq_007",
+        "topic": "Exception Handling",
+        "difficulty": "Medium",
+        "question": "Which keyword is used to raise an exception manually in Python?",
+        "options": [
+          "throw",
+          "throws",
+          "raise",
+          "except"
+        ],
+        "answer": 2,
+        "explanation": "In Python, the `raise` keyword is used to manually trigger an exception."
+      },
+      {
+        "id": "python_mcq_008",
+        "topic": "Modules",
+        "difficulty": "Hard",
+        "question": "What is the Global Interpreter Lock (GIL) in CPython?",
+        "options": [
+          "A lock preventing syntax errors",
+          "A mutex that allows only one native thread to execute Python bytecode at a time",
+          "A tool to compile C code",
+          "A security firewall for networking"
+        ],
+        "answer": 1,
+        "explanation": "The GIL is a mutex in CPython that prevents multi-core parallelism for CPU-bound Python bytecode threads."
+      },
+      {
+        "id": "python_mcq_009",
+        "topic": "Functions",
+        "difficulty": "Hard",
+        "question": "What does the `yield` keyword do in Python?",
+        "options": [
+          "Terminates the program",
+          "Turns a function into a Generator that yields values one at a time without consuming memory all at once",
+          "Allocates static memory",
+          "Imports asynchronous libraries"
+        ],
+        "answer": 1,
+        "explanation": "`yield` pauses execution and emits a value, resuming on the next `next()` call, creating memory-efficient generators."
+      }
+    ],
+    "challenges": [
+      {
+        "id": "python_code_001",
+        "title": "Group Anagrams",
+        "difficulty": "Medium",
+        "topic": "Dictionaries and Strings",
+        "problem": "Given an array of strings `strs`, group the anagrams together in any order.",
+        "sampleInput": "Input: [\"eat\", \"tea\", \"tan\", \"ate\", \"nat\", \"bat\"]",
+        "sampleOutput": "Output: [[\"bat\"], [\"nat\", \"tan\"], [\"ate\", \"eat\", \"tea\"]]",
+        "approach": "Use a dictionary where the key is the sorted string (or tuple of char counts) and value is list of matching words.",
+        "code": "from collections import defaultdict\n\ndef groupAnagrams(strs):\n    anagram_map = defaultdict(list)\n    for s in strs:\n        sorted_key = \"\".join(sorted(s))\n        anagram_map[sorted_key].append(s)\n    return list(anagram_map.values())\n\nwords = [\"eat\", \"tea\", \"tan\", \"ate\", \"nat\", \"bat\"]\nprint(groupAnagrams(words))"
+      }
+    ]
+  },
+  "dbms": {
+    "id": "dbms",
+    "title": "DBMS & SQL",
+    "icon": "database",
+    "description": "Relational models, Normalization (1NF to BCNF), ACID transactions, Indexing, and Joins.",
+    "mcqs": [
+      {
+        "id": "dbms_mcq_001",
+        "topic": "Database Fundamentals",
+        "difficulty": "Easy",
+        "question": "What does DBMS stand for?",
+        "options": [
+          "Data Base Management Software",
+          "Database Management System",
+          "Data Bank Modern System",
+          "Distributed Base System"
+        ],
+        "answer": 1,
+        "explanation": "DBMS = Database Management System."
+      },
+      {
+        "id": "dbms_mcq_002",
+        "topic": "Keys",
+        "difficulty": "Easy",
+        "question": "What is a Primary Key?",
+        "options": [
+          "A key that accepts duplicate values",
+          "A unique identifier for a table record that CANNOT contain NULL values",
+          "Any foreign key",
+          "A key containing null values"
+        ],
+        "answer": 1,
+        "explanation": "A primary key uniquely identifies each record in a relational table and strictly rejects NULLs."
+      },
+      {
+        "id": "dbms_mcq_003",
+        "topic": "ACID Properties",
+        "difficulty": "Easy",
+        "question": "What does the 'A' in ACID properties stand for?",
+        "options": [
+          "Accuracy",
+          "Atomicity",
+          "Availability",
+          "Authentication"
+        ],
+        "answer": 1,
+        "explanation": "Atomicity ensures 'all or nothing' transaction execution."
+      },
+      {
+        "id": "dbms_mcq_004",
+        "topic": "Normalization",
+        "difficulty": "Medium",
+        "question": "Which normal form requires removing Partial Dependencies (non-prime attributes depending on part of candidate key)?",
+        "options": [
+          "1NF",
+          "2NF",
+          "3NF",
+          "BCNF"
+        ],
+        "answer": 1,
+        "explanation": "2NF requires 1NF compliance + elimination of partial functional dependencies on composite keys."
+      },
+      {
+        "id": "dbms_mcq_005",
+        "topic": "Normalization",
+        "difficulty": "Medium",
+        "question": "Which normal form removes Transitive Dependencies (X -> Y and Y -> Z)?",
+        "options": [
+          "1NF",
+          "2NF",
+          "3NF",
+          "4NF"
+        ],
+        "answer": 2,
+        "explanation": "3NF requires 2NF compliance + no non-prime attribute being transitively dependent on candidate keys."
+      },
+      {
+        "id": "dbms_mcq_006",
+        "topic": "Indexing",
+        "difficulty": "Medium",
+        "question": "What tree data structure is most widely used in relational database indexes (MySQL InnoDB, Postgres)?",
+        "options": [
+          "Binary Search Tree",
+          "AVL Tree",
+          "B+ Tree",
+          "Trie"
+        ],
+        "answer": 2,
+        "explanation": "B+ Trees store all records in leaf nodes connected by pointers, optimizing high-fanout disk I/O and range scans."
+      },
+      {
+        "id": "dbms_mcq_007",
+        "topic": "Joins",
+        "difficulty": "Medium",
+        "question": "Which JOIN returns all rows from the left table even if there is no match in the right table?",
+        "options": [
+          "INNER JOIN",
+          "LEFT JOIN",
+          "RIGHT JOIN",
+          "FULL OUTER JOIN"
+        ],
+        "answer": 1,
+        "explanation": "A LEFT JOIN returns all records from the left table, with NULLs for unmatched right table columns."
+      },
+      {
+        "id": "dbms_mcq_008",
+        "topic": "Transactions",
+        "difficulty": "Hard",
+        "question": "What is a 'Dirty Read' in database concurrency?",
+        "options": [
+          "A transaction reads data updated by an uncommitted transaction",
+          "A transaction reads duplicate keys",
+          "Reading data from damaged disk sectors",
+          "A query with syntax warnings"
+        ],
+        "answer": 0,
+        "explanation": "A dirty read occurs when Transaction A reads modifications made by Transaction B before B has committed (avoided in READ COMMITTED level)."
+      },
+      {
+        "id": "dbms_mcq_009",
+        "topic": "SQL",
+        "difficulty": "Hard",
+        "question": "What is the difference between `DELETE`, `TRUNCATE`, and `DROP`?",
+        "options": [
+          "DELETE is DDL; TRUNCATE is DML",
+          "DELETE removes specific rows and can be rolled back; TRUNCATE empties table fast (DDL); DROP removes table structure entirely",
+          "TRUNCATE deletes column by column; DELETE deletes whole disk",
+          "They are identical aliases"
+        ],
+        "answer": 1,
+        "explanation": "DELETE is DML (logged per row, can have WHERE, can be rolled back). TRUNCATE is DDL (deallocates pages rapidly). DROP removes schema and data."
+      }
+    ],
+    "challenges": [
+      {
+        "id": "dbms_code_001",
+        "title": "Second Highest Salary Query",
+        "difficulty": "Medium",
+        "topic": "SQL",
+        "problem": "Write a standard SQL query to find the second highest salary from an Employee table without using subqueries longer than 1 level.",
+        "sampleInput": "Input: Employee (id, salary)",
+        "sampleOutput": "Output: Second highest salary or NULL if none exists",
+        "approach": "Use DENSE_RANK() window function, or MAX(salary) WHERE salary < (SELECT MAX(salary) FROM Employee).",
+        "code": "-- Method 1: Subquery with MAX\nSELECT MAX(salary) AS SecondHighestSalary\nFROM Employee\nWHERE salary < (SELECT MAX(salary) FROM Employee);\n\n-- Method 2: Dense Rank (Window Function)\nWITH RankedSalaries AS (\n    SELECT salary, DENSE_RANK() OVER (ORDER BY salary DESC) as rnk\n    FROM Employee\n)\nSELECT salary AS SecondHighestSalary\nFROM RankedSalaries\nWHERE rnk = 2\nLIMIT 1;"
+      }
+    ]
+  },
+  "cse_subjects": {
+    "id": "cse_subjects",
+    "title": "Core CSE Subjects",
+    "icon": "cpu",
+    "description": "Operating Systems, Computer Networks, Data Structures, Algorithms, and Software Engineering.",
+    "mcqs": [
+      {
+        "id": "cse_subjects_mcq_001",
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "What is the primary difference between a Process and a Thread?",
+        "options": [
+          "Threads do not execute code",
+          "A process has its own address space; threads of a process share the same memory space",
+          "Processes are faster to switch than threads",
+          "OS only supports 1 process"
+        ],
+        "answer": 1,
+        "explanation": "A process is an executing program with isolated address space. Threads within a process share code, data, and heap."
+      },
+      {
+        "id": "cse_subjects_mcq_002",
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "Which of the following is NOT one of Coffman's 4 conditions required for a Deadlock?",
+        "options": [
+          "Mutual Exclusion",
+          "Hold and Wait",
+          "Preemption allowed",
+          "Circular Wait"
+        ],
+        "answer": 2,
+        "explanation": "Deadlock requires NO PREEMPTION. If resources can be preempted, deadlock cannot occur."
+      },
+      {
+        "id": "cse_subjects_mcq_003",
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "What is 'Thrashing' in an Operating System?",
+        "options": [
+          "A CPU overheating state",
+          "A state where the CPU spends more time swapping pages in and out than executing processes",
+          "A type of virus infection",
+          "Disk formatting"
+        ],
+        "answer": 1,
+        "explanation": "Thrashing occurs when high degree of multiprogramming exhausts physical RAM, causing continuous page faults."
+      },
+      {
+        "id": "cse_subjects_mcq_004",
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "How many layers are in the OSI Reference Model?",
+        "options": [
+          "4",
+          "5",
+          "7",
+          "8"
+        ],
+        "answer": 2,
+        "explanation": "The OSI reference model consists of 7 layers: Physical, Data Link, Network, Transport, Session, Presentation, Application."
+      },
+      {
+        "id": "cse_subjects_mcq_005",
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Which transport layer protocol provides connection-oriented, reliable, in-order byte stream delivery?",
+        "options": [
+          "UDP",
+          "IP",
+          "TCP",
+          "ICMP"
+        ],
+        "answer": 2,
+        "explanation": "TCP (Transmission Control Protocol) is connection-oriented, reliable, and guarantees in-order delivery via handshakes and ACKs."
+      },
+      {
+        "id": "cse_subjects_mcq_006",
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "What happens during the 3-Way Handshake in TCP connection establishment?",
+        "options": [
+          "SYN -> SYN-ACK -> ACK",
+          "ACK -> SYN -> FIN",
+          "PING -> PONG -> OK",
+          "SYN -> ACK -> RST"
+        ],
+        "answer": 0,
+        "explanation": "Client sends SYN; Server responds with SYN-ACK; Client replies with ACK."
+      },
+      {
+        "id": "cse_subjects_mcq_007",
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "What is the average time complexity of QuickSort?",
+        "options": [
+          "O(N)",
+          "O(N log N)",
+          "O(N^2)",
+          "O(log N)"
+        ],
+        "answer": 1,
+        "explanation": "QuickSort has an average time complexity of O(N log N). Its worst case (when pivot is poorly chosen) is O(N^2)."
+      },
+      {
+        "id": "cse_subjects_mcq_008",
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "Which data structure is used for Breadth-First Search (BFS) graph traversal?",
+        "options": [
+          "Stack",
+          "Queue",
+          "Priority Queue",
+          "Binary Search Tree"
+        ],
+        "answer": 1,
+        "explanation": "BFS explores level by level and relies on a First-In-First-Out (FIFO) Queue."
+      },
+      {
+        "id": "cse_subjects_mcq_009",
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What algorithm finds the Single-Source Shortest Path in a weighted graph with non-negative edge weights?",
+        "options": [
+          "Bellman-Ford",
+          "Dijkstra's Algorithm",
+          "Floyd-Warshall",
+          "Prim's Algorithm"
+        ],
+        "answer": 1,
+        "explanation": "Dijkstra's algorithm efficiently computes single-source shortest paths on non-negative weighted graphs using a min-heap in O((V + E) log V)."
+      },
+      {
+        "id": "cse_subjects_mcq_010",
+        "topic": "Software Engineering",
+        "difficulty": "Easy",
+        "question": "Which software lifecycle model follows a strict linear, non-iterative sequential phase order?",
+        "options": [
+          "Agile",
+          "Scrum",
+          "Waterfall Model",
+          "DevOps"
+        ],
+        "answer": 2,
+        "explanation": "The Waterfall model is a sequential, phase-by-phase development lifecycle."
+      },
+      {
+        "id": "cse_subjects_mcq_011",
+        "topic": "Software Engineering",
+        "difficulty": "Medium",
+        "question": "Which design pattern ensures that a class has only ONE instance and provides a global access point to it?",
+        "options": [
+          "Factory Pattern",
+          "Singleton Pattern",
+          "Observer Pattern",
+          "Adapter Pattern"
+        ],
+        "answer": 1,
+        "explanation": "The Singleton design pattern restricts instantiation to a single object across the entire application runtime."
+      }
+    ],
+    "challenges": [
+      {
+        "id": "cse_subjects_code_001",
+        "title": "Detect Cycle in a Linked List",
+        "difficulty": "Medium",
+        "topic": "Data Structures",
+        "problem": "Given head, the head of a linked list, determine if the linked list contains a cycle using O(1) memory.",
+        "sampleInput": "Input: 3 -> 2 -> 0 -> -4 -> (points back to 2)",
+        "sampleOutput": "Output: true",
+        "approach": "Use Floyd's Cycle-Finding Algorithm (Tortoise and Hare). Slow pointer moves 1 step; Fast pointer moves 2 steps. If they meet, a cycle exists.",
+        "code": "class ListNode:\n    def __init__(self, x):\n        self.val = x\n        self.next = None\n\ndef hasCycle(head):\n    slow = head\n    fast = head\n    while fast and fast.next:\n        slow = slow.next\n        fast = fast.next.next\n        if slow == fast:\n            return True\n    return False"
+      }
+    ]
+  },
+  "sql_practice": {
+    "id": "sql_practice",
+    "title": "Interactive SQL Practice",
+    "icon": "code",
+    "description": "Hands-on SQL challenges: SELECT, GROUP BY, HAVING, Subqueries, Aggregate Functions, and Constraints.",
+    "mcqs": [
+      {
+        "id": "sql_practice_mcq_001",
+        "topic": "SELECT Queries",
+        "difficulty": "Easy",
+        "question": "Which clause is used to eliminate duplicate rows from a query result?",
+        "options": [
+          "UNIQUE",
+          "DISTINCT",
+          "DIFFERENT",
+          "ISOLATE"
+        ],
+        "answer": 1,
+        "explanation": "`SELECT DISTINCT column_name FROM table;` filters out duplicate rows."
+      },
+      {
+        "id": "sql_practice_mcq_002",
+        "topic": "WHERE vs HAVING",
+        "difficulty": "Medium",
+        "question": "What is the primary difference between `WHERE` and `HAVING` clauses in SQL?",
+        "options": [
+          "WHERE filters rows before aggregation; HAVING filters aggregated groups after GROUP BY",
+          "WHERE is only for numbers; HAVING is for strings",
+          "HAVING can only be used with SELECT *",
+          "They are identical"
+        ],
+        "answer": 0,
+        "explanation": "`WHERE` applies row-level filters before grouping. `HAVING` filters group-level results after `GROUP BY`."
+      },
+      {
+        "id": "sql_practice_mcq_003",
+        "topic": "Aggregate Functions",
+        "difficulty": "Easy",
+        "question": "Which aggregate function ignores NULL values when calculating the count?",
+        "options": [
+          "COUNT(*)",
+          "COUNT(column_name)",
+          "SUM()",
+          "Both COUNT(col) and SUM() ignore NULLs"
+        ],
+        "answer": 3,
+        "explanation": "`COUNT(column)` and mathematical aggregates like `SUM()` automatically disregard NULL entries."
+      },
+      {
+        "id": "sql_practice_mcq_004",
+        "topic": "Constraints",
+        "difficulty": "Easy",
+        "question": "Which constraint ensures that all values in a column are different?",
+        "options": [
+          "CHECK",
+          "UNIQUE",
+          "NOT NULL",
+          "DEFAULT"
+        ],
+        "answer": 1,
+        "explanation": "The `UNIQUE` constraint ensures all entries in a specified column are distinct."
+      },
+      {
+        "id": "sql_practice_mcq_005",
+        "topic": "Joins",
+        "difficulty": "Medium",
+        "question": "What is a CROSS JOIN in SQL?",
+        "options": [
+          "Returns Cartesian product of all rows from both tables",
+          "Matches identical keys only",
+          "Returns rows with null values",
+          "A join between 3 tables"
+        ],
+        "answer": 0,
+        "explanation": "A CROSS JOIN produces the Cartesian product: each row of Table A paired with every row of Table B (M * N rows)."
+      }
+    ],
+    "challenges": [
+      {
+        "id": "sql_practice_code_001",
+        "title": "Department Highest Salary",
+        "difficulty": "Medium",
+        "topic": "GROUP BY & Joins",
+        "problem": "Find employees who have the highest salary in each of the departments.\nSchema: Employee(id, name, salary, departmentId), Department(id, name)",
+        "sampleInput": "Employee: [(1, 'Joe', 70000, 1), (2, 'Jim', 90000, 1), (3, 'Henry', 80000, 2)], Department: [(1, 'IT'), (2, 'Sales')]",
+        "sampleOutput": "Department: IT | Employee: Jim | Salary: 90000\nDepartment: Sales | Employee: Henry | Salary: 80000",
+        "approach": "Join Employee with Department, and filter where (departmentId, salary) IN (SELECT departmentId, MAX(salary) FROM Employee GROUP BY departmentId).",
+        "code": "SELECT d.name AS Department, e.name AS Employee, e.salary AS Salary\nFROM Employee e\nJOIN Department d ON e.departmentId = d.id\nWHERE (e.departmentId, e.salary) IN (\n    SELECT departmentId, MAX(salary)\n    FROM Employee\n    GROUP BY departmentId\n);"
+      },
+      {
+        "id": "sql_practice_code_002",
+        "title": "Consecutive Numbers",
+        "difficulty": "Hard",
+        "topic": "Self-Join / Window Functions",
+        "problem": "Find all numbers that appear at least three times consecutively in a Logs table (id, num).",
+        "sampleInput": "Logs: [(1, 1), (2, 1), (3, 1), (4, 2), (5, 1), (6, 2), (7, 2)]",
+        "sampleOutput": "ConsecutiveNums: 1",
+        "approach": "Use LEAD() and LAG() window functions to check if current num matches both previous and next rows, or perform three self-joins.",
+        "code": "-- Window Function approach\nWITH NumberFlags AS (\n    SELECT num,\n           LAG(num, 1) OVER (ORDER BY id) AS prev_num,\n           LEAD(num, 1) OVER (ORDER BY id) AS next_num\n    FROM Logs\n)\nSELECT DISTINCT num AS ConsecutiveNums\nFROM NumberFlags\nWHERE num = prev_num AND num = next_num;"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1667 @@
+[
+  {
+    "id": "apt_0255",
+    "category": "Verbal Ability",
+    "topic": "Grammar",
+    "difficulty": "Easy",
+    "question": "Identify the correct subject-verb agreement: 'Neither of the boys ___ present today.'",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "have been"
+    ],
+    "answer": 1,
+    "explanation": "'Neither' is singular and takes a singular verb 'is'."
+  },
+  {
+    "id": "apt_0256",
+    "category": "Verbal Ability",
+    "topic": "Grammar",
+    "difficulty": "Easy",
+    "question": "Choose the correct preposition: 'She is proficient ___ French and German.'",
+    "options": [
+      "at",
+      "in",
+      "with",
+      "on"
+    ],
+    "answer": 1,
+    "explanation": "The correct idiom is 'proficient in' a language or skill."
+  },
+  {
+    "id": "apt_0257",
+    "category": "Verbal Ability",
+    "topic": "Grammar",
+    "difficulty": "Easy",
+    "question": "Identify the tense: 'By next June, he will have graduated from university.'",
+    "options": [
+      "Future Simple",
+      "Future Continuous",
+      "Future Perfect",
+      "Future Perfect Continuous"
+    ],
+    "answer": 2,
+    "explanation": "'Will have graduated' is in the Future Perfect tense."
+  },
+  {
+    "id": "apt_0258",
+    "category": "Verbal Ability",
+    "topic": "Grammar",
+    "difficulty": "Easy",
+    "question": "Select the correct article: 'He is ___ honest and industrious officer.'",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "answer": 1,
+    "explanation": "'Honest' begins with a vowel sound (silent h), so 'an' is required."
+  },
+  {
+    "id": "apt_0259",
+    "category": "Verbal Ability",
+    "topic": "Grammar",
+    "difficulty": "Easy",
+    "question": "Choose the correct pronoun: 'Between you and ___, this project seems unfeasible.'",
+    "options": [
+      "I",
+      "me",
+      "he",
+      "myself"
+    ],
+    "answer": 1,
+    "explanation": "Prepositions ('between') take objective case pronouns ('me')."
+  },
+  {
+    "id": "apt_0260",
+    "category": "Verbal Ability",
+    "topic": "Grammar",
+    "difficulty": "Medium",
+    "question": "Choose the grammatically correct sentence:",
+    "options": [
+      "Each student must bring their own laptop.",
+      "Each student must bring his or her own laptop.",
+      "Each student must bring theirs own laptop.",
+      "Each students must bring his laptop."
+    ],
+    "answer": 1,
+    "explanation": "'Each' is grammatically singular and takes singular possessive pronoun 'his or her'."
+  },
+  {
+    "id": "apt_0261",
+    "category": "Verbal Ability",
+    "topic": "Grammar",
+    "difficulty": "Medium",
+    "question": "Identify the conditional clause: 'If she had studied harder, she ___ the examination.'",
+    "options": [
+      "would pass",
+      "would have passed",
+      "will pass",
+      "had passed"
+    ],
+    "answer": 1,
+    "explanation": "Third conditional (past unreal): 'If + past perfect' takes 'would have + past participle'."
+  },
+  {
+    "id": "apt_0262",
+    "category": "Verbal Ability",
+    "topic": "Grammar",
+    "difficulty": "Medium",
+    "question": "Fill with correct form: 'The council ___ divided in its opinions regarding the new policy.'",
+    "options": [
+      "was",
+      "were",
+      "is",
+      "are"
+    ],
+    "answer": 1,
+    "explanation": "When a collective noun acts as individuals in disagreement, a plural verb ('were') is used."
+  },
+  {
+    "id": "apt_0263",
+    "category": "Verbal Ability",
+    "topic": "Grammar",
+    "difficulty": "Medium",
+    "question": "Convert to passive voice: 'The chef prepares a five-course meal.'",
+    "options": [
+      "A five-course meal was prepared by the chef.",
+      "A five-course meal is prepared by the chef.",
+      "A five-course meal had been prepared by the chef.",
+      "A five-course meal is being prepared by the chef."
+    ],
+    "answer": 1,
+    "explanation": "Present simple active 'prepares' changes to 'is prepared' in passive."
+  },
+  {
+    "id": "apt_0264",
+    "category": "Verbal Ability",
+    "topic": "Grammar",
+    "difficulty": "Medium",
+    "question": "Choose the correct conjunction: 'Scarcely had I entered the room ___ the telephone rang.'",
+    "options": [
+      "than",
+      "when",
+      "then",
+      "while"
+    ],
+    "answer": 1,
+    "explanation": "'Scarcely... when' and 'Hardly... when' are standard paired correlatives."
+  },
+  {
+    "id": "apt_0265",
+    "category": "Verbal Ability",
+    "topic": "Grammar",
+    "difficulty": "Hard",
+    "question": "Identify the subjunctive mood: 'The manager insisted that the report ___ submitted by noon.'",
+    "options": [
+      "is",
+      "was",
+      "be",
+      "must be"
+    ],
+    "answer": 2,
+    "explanation": "Mandative subjunctive after verbs of insistence takes the base form of the verb ('be submitted')."
+  },
+  {
+    "id": "apt_0266",
+    "category": "Verbal Ability",
+    "topic": "Grammar",
+    "difficulty": "Hard",
+    "question": "Choose the correct sentence involving inversion:",
+    "options": [
+      "Hardly I had left the office when it began to pour.",
+      "Hardly had I left the office when it began to pour.",
+      "Hardly had I left the office than it began to pour.",
+      "Hardly I left the office when it began to pour."
+    ],
+    "answer": 1,
+    "explanation": "Negative adverb 'Hardly' at the start triggers auxiliary-subject inversion: 'Hardly had I left... when'."
+  },
+  {
+    "id": "apt_0267",
+    "category": "Verbal Ability",
+    "topic": "Grammar",
+    "difficulty": "Hard",
+    "question": "Select the correct punctuation: 'She loves reading classical novels ___ however, she dislikes poetry.'",
+    "options": [
+      ",",
+      ";",
+      ":",
+      "-"
+    ],
+    "answer": 1,
+    "explanation": "A conjunctive adverb connecting two independent clauses is preceded by a semicolon and followed by a comma (; however,)."
+  },
+  {
+    "id": "apt_0268",
+    "category": "Verbal Ability",
+    "topic": "Grammar",
+    "difficulty": "Hard",
+    "question": "Which sentence contains a dangling participle?",
+    "options": [
+      "Walking through the forest, the birds were singing sweetly.",
+      "Walking through the forest, I heard birds singing sweetly.",
+      "While I walked through the forest, the birds sang sweetly.",
+      "As we walked through the forest, singing birds welcomed us."
+    ],
+    "answer": 0,
+    "explanation": "In sentence A, 'Walking through the forest' modifies 'the birds', absurdly suggesting birds were walking."
+  },
+  {
+    "id": "apt_0269",
+    "category": "Verbal Ability",
+    "topic": "Grammar",
+    "difficulty": "Hard",
+    "question": "Choose the correct word: 'The company's performance was ___ superior to expectations.'",
+    "options": [
+      "much",
+      "very",
+      "more",
+      "too"
+    ],
+    "answer": 0,
+    "explanation": "Comparative adjectives like 'superior' are modified by 'much' or 'far', not 'very' or 'more'."
+  },
+  {
+    "id": "apt_0270",
+    "category": "Verbal Ability",
+    "topic": "Vocabulary",
+    "difficulty": "Easy",
+    "question": "What does the word 'CANDID' mean?",
+    "options": [
+      "Deceitful",
+      "Outspoken and frank",
+      "Shy and reserved",
+      "Arrogant"
+    ],
+    "answer": 1,
+    "explanation": "'Candid' means truthful, straightforward, and frank."
+  },
+  {
+    "id": "apt_0271",
+    "category": "Verbal Ability",
+    "topic": "Vocabulary",
+    "difficulty": "Easy",
+    "question": "What is the meaning of the idiom 'A blessing in disguise'?",
+    "options": [
+      "A hidden misfortune",
+      "A good thing that seemed bad at first",
+      "An obvious reward",
+      "A false praise"
+    ],
+    "answer": 1,
+    "explanation": "'A blessing in disguise' refers to an apparent misfortune that yields beneficial results."
+  },
+  {
+    "id": "apt_0272",
+    "category": "Verbal Ability",
+    "topic": "Vocabulary",
+    "difficulty": "Easy",
+    "question": "One who knows everything is called:",
+    "options": [
+      "Omnipotent",
+      "Omnipresent",
+      "Omniscient",
+      "Polyglot"
+    ],
+    "answer": 2,
+    "explanation": "Omniscient (omni = all, scient = knowing) means all-knowing."
+  },
+  {
+    "id": "apt_0273",
+    "category": "Verbal Ability",
+    "topic": "Vocabulary",
+    "difficulty": "Easy",
+    "question": "What does 'LUCID' mean?",
+    "options": [
+      "Unclear",
+      "Clearly expressed and easy to understand",
+      "Crazy",
+      "Dark"
+    ],
+    "answer": 1,
+    "explanation": "'Lucid' means expressed clearly and easy to comprehend."
+  },
+  {
+    "id": "apt_0274",
+    "category": "Verbal Ability",
+    "topic": "Vocabulary",
+    "difficulty": "Easy",
+    "question": "What is the meaning of 'To break the ice'?",
+    "options": [
+      "To start a fight",
+      "To initiate conversation in a social setting",
+      "To catch a cold",
+      "To freeze an account"
+    ],
+    "answer": 1,
+    "explanation": "'To break the ice' means to relieve social tension and get a conversation started."
+  },
+  {
+    "id": "apt_0275",
+    "category": "Verbal Ability",
+    "topic": "Vocabulary",
+    "difficulty": "Medium",
+    "question": "What is the meaning of 'EPHEMERAL'?",
+    "options": [
+      "Enduring",
+      "Lasting for a very short time",
+      "Ancient",
+      "Gigantic"
+    ],
+    "answer": 1,
+    "explanation": "'Ephemeral' means transitory, fleeting, or short-lived."
+  },
+  {
+    "id": "apt_0276",
+    "category": "Verbal Ability",
+    "topic": "Vocabulary",
+    "difficulty": "Medium",
+    "question": "One who hates mankind is known as a:",
+    "options": [
+      "Philanthropist",
+      "Misanthrope",
+      "Misogynist",
+      "Cannibal"
+    ],
+    "answer": 1,
+    "explanation": "A 'misanthrope' is a person who dislikes humankind and avoids human society."
+  },
+  {
+    "id": "apt_0277",
+    "category": "Verbal Ability",
+    "topic": "Vocabulary",
+    "difficulty": "Medium",
+    "question": "What does 'UBIQUITOUS' mean?",
+    "options": [
+      "Rare",
+      "Present, appearing, or found everywhere",
+      "Unique",
+      "Dangerous"
+    ],
+    "answer": 1,
+    "explanation": "'Ubiquitous' describes something omnipresent or existing everywhere simultaneously."
+  },
+  {
+    "id": "apt_0278",
+    "category": "Verbal Ability",
+    "topic": "Vocabulary",
+    "difficulty": "Medium",
+    "question": "What is the meaning of the phrase 'Bite the bullet'?",
+    "options": [
+      "To die in battle",
+      "To face an inevitable grim situation with courage",
+      "To taste something bitter",
+      "To surrender"
+    ],
+    "answer": 1,
+    "explanation": "'To bite the bullet' means to endure a painful or difficult situation that cannot be avoided."
+  },
+  {
+    "id": "apt_0279",
+    "category": "Verbal Ability",
+    "topic": "Vocabulary",
+    "difficulty": "Medium",
+    "question": "A government by the wealthy class is called:",
+    "options": [
+      "Democracy",
+      "Plutocracy",
+      "Oligarchy",
+      "Aristocracy"
+    ],
+    "answer": 1,
+    "explanation": "'Plutocracy' is a society ruled or governed by the wealthy."
+  },
+  {
+    "id": "apt_0280",
+    "category": "Verbal Ability",
+    "topic": "Vocabulary",
+    "difficulty": "Hard",
+    "question": "What does the word 'OBFUSCATE' mean?",
+    "options": [
+      "To clarify",
+      "To make obscure, unclear, or unintelligible",
+      "To highlight",
+      "To erase"
+    ],
+    "answer": 1,
+    "explanation": "'Obfuscate' means to deliberately bewilder someone or make something difficult to understand."
+  },
+  {
+    "id": "apt_0281",
+    "category": "Verbal Ability",
+    "topic": "Vocabulary",
+    "difficulty": "Hard",
+    "question": "The word 'SURREPTITIOUS' most nearly means:",
+    "options": [
+      "Open and honest",
+      "Kept secret, especially because it would not be approved of",
+      "Aggressive",
+      "Submissive"
+    ],
+    "answer": 1,
+    "explanation": "'Surreptitious' means clandestine, secret, or stealthy."
+  },
+  {
+    "id": "apt_0282",
+    "category": "Verbal Ability",
+    "topic": "Vocabulary",
+    "difficulty": "Hard",
+    "question": "What does 'PERFUNCTORY' mean?",
+    "options": [
+      "Carried out with enthusiasm",
+      "Carried out with minimum effort or reflection",
+      "Deep and analytical",
+      "Completely perfect"
+    ],
+    "answer": 1,
+    "explanation": "'Perfunctory' means performed merely as a routine duty; superficial or hasty."
+  },
+  {
+    "id": "apt_0283",
+    "category": "Verbal Ability",
+    "topic": "Vocabulary",
+    "difficulty": "Hard",
+    "question": "One who is stubbornly unyielding to reason or pleas is:",
+    "options": [
+      "Compliant",
+      "Recalcitrant",
+      "Amenable",
+      "Pliant"
+    ],
+    "answer": 1,
+    "explanation": "'Recalcitrant' or 'obstinate' refers to having an obstinately uncooperative attitude."
+  },
+  {
+    "id": "apt_0284",
+    "category": "Verbal Ability",
+    "topic": "Vocabulary",
+    "difficulty": "Hard",
+    "question": "What is the meaning of 'ESOTERIC'?",
+    "options": [
+      "Common knowledge",
+      "Intended for or understood by only a small group with specialized knowledge",
+      "Global in scope",
+      "Primitive"
+    ],
+    "answer": 1,
+    "explanation": "'Esoteric' refers to knowledge intended for or understood by only a specialized inner circle."
+  },
+  {
+    "id": "apt_0285",
+    "category": "Verbal Ability",
+    "topic": "Synonyms and Antonyms",
+    "difficulty": "Easy",
+    "question": "Choose the SYNONYM of 'ABUNDANT':",
+    "options": [
+      "Scarce",
+      "Plentiful",
+      "Deficient",
+      "Meager"
+    ],
+    "answer": 1,
+    "explanation": "'Abundant' means existing or available in large quantities; plentiful."
+  },
+  {
+    "id": "apt_0286",
+    "category": "Verbal Ability",
+    "topic": "Synonyms and Antonyms",
+    "difficulty": "Easy",
+    "question": "Choose the ANTONYM of 'TIMID':",
+    "options": [
+      "Fearful",
+      "Bold",
+      "Shy",
+      "Hesitant"
+    ],
+    "answer": 1,
+    "explanation": "'Timid' means lacking courage; its antonym is 'bold'."
+  },
+  {
+    "id": "apt_0287",
+    "category": "Verbal Ability",
+    "topic": "Synonyms and Antonyms",
+    "difficulty": "Easy",
+    "question": "Choose the SYNONYM of 'ENORMOUS':",
+    "options": [
+      "Tiny",
+      "Huge",
+      "Fragile",
+      "Swift"
+    ],
+    "answer": 1,
+    "explanation": "'Enormous' means extremely large; huge."
+  },
+  {
+    "id": "apt_0288",
+    "category": "Verbal Ability",
+    "topic": "Synonyms and Antonyms",
+    "difficulty": "Easy",
+    "question": "Choose the ANTONYM of 'ANCIENT':",
+    "options": [
+      "Historic",
+      "Modern",
+      "Antique",
+      "Archaic"
+    ],
+    "answer": 1,
+    "explanation": "'Ancient' means belonging to the very distant past; antonym is 'modern'."
+  },
+  {
+    "id": "apt_0289",
+    "category": "Verbal Ability",
+    "topic": "Synonyms and Antonyms",
+    "difficulty": "Easy",
+    "question": "Choose the SYNONYM of 'CORDIAL':",
+    "options": [
+      "Hostile",
+      "Warm and friendly",
+      "Cold",
+      "Aloof"
+    ],
+    "answer": 1,
+    "explanation": "'Cordial' means warm, polite, and friendly."
+  },
+  {
+    "id": "apt_0290",
+    "category": "Verbal Ability",
+    "topic": "Synonyms and Antonyms",
+    "difficulty": "Medium",
+    "question": "Choose the SYNONYM of 'DILIGENT':",
+    "options": [
+      "Lazy",
+      "Assiduous",
+      "Indifferent",
+      "Careless"
+    ],
+    "answer": 1,
+    "explanation": "'Diligent' means industrious and persistent; 'assiduous' is its exact synonym."
+  },
+  {
+    "id": "apt_0291",
+    "category": "Verbal Ability",
+    "topic": "Synonyms and Antonyms",
+    "difficulty": "Medium",
+    "question": "Choose the ANTONYM of 'MITIGATE':",
+    "options": [
+      "Alleviate",
+      "Aggravate",
+      "Diminish",
+      "Soothe"
+    ],
+    "answer": 1,
+    "explanation": "'Mitigate' means to make less severe; 'aggravate' means to worsen or exacerbate."
+  },
+  {
+    "id": "apt_0292",
+    "category": "Verbal Ability",
+    "topic": "Synonyms and Antonyms",
+    "difficulty": "Medium",
+    "question": "Choose the SYNONYM of 'PRAGMATIC':",
+    "options": [
+      "Idealistic",
+      "Realistic and practical",
+      "Fanciful",
+      "Theoretical"
+    ],
+    "answer": 1,
+    "explanation": "'Pragmatic' means dealing with things sensibly and realistically."
+  },
+  {
+    "id": "apt_0293",
+    "category": "Verbal Ability",
+    "topic": "Synonyms and Antonyms",
+    "difficulty": "Medium",
+    "question": "Choose the ANTONYM of 'GREGARIOUS':",
+    "options": [
+      "Sociable",
+      "Solitary",
+      "Friendly",
+      "Extroverted"
+    ],
+    "answer": 1,
+    "explanation": "'Gregarious' means fond of company and sociable; 'solitary' is its antonym."
+  },
+  {
+    "id": "apt_0294",
+    "category": "Verbal Ability",
+    "topic": "Synonyms and Antonyms",
+    "difficulty": "Medium",
+    "question": "Choose the SYNONYM of 'METICULOUS':",
+    "options": [
+      "Careless",
+      "Thorough and precise",
+      "Sloppy",
+      "Hasty"
+    ],
+    "answer": 1,
+    "explanation": "'Meticulous' means showing great attention to detail; thorough and precise."
+  },
+  {
+    "id": "apt_0295",
+    "category": "Verbal Ability",
+    "topic": "Synonyms and Antonyms",
+    "difficulty": "Hard",
+    "question": "Choose the ANTONYM of 'EPHEMERAL':",
+    "options": [
+      "Transient",
+      "Perpetual",
+      "Fleeting",
+      "Evanescent"
+    ],
+    "answer": 1,
+    "explanation": "'Ephemeral' means brief or fleeting; 'perpetual' means everlasting."
+  },
+  {
+    "id": "apt_0296",
+    "category": "Verbal Ability",
+    "topic": "Synonyms and Antonyms",
+    "difficulty": "Hard",
+    "question": "Choose the SYNONYM of 'INEFFABLE':",
+    "options": [
+      "Indescribable",
+      "Eloquent",
+      "Articulate",
+      "Definable"
+    ],
+    "answer": 0,
+    "explanation": "'Ineffable' means too great or extreme to be expressed in words."
+  },
+  {
+    "id": "apt_0297",
+    "category": "Verbal Ability",
+    "topic": "Synonyms and Antonyms",
+    "difficulty": "Hard",
+    "question": "Choose the ANTONYM of 'LOQUACIOUS':",
+    "options": [
+      "Voluble",
+      "Reticent",
+      "Garrulous",
+      "Verbose"
+    ],
+    "answer": 1,
+    "explanation": "'Loquacious' means talkative; 'reticent' means disinclined to speak."
+  },
+  {
+    "id": "apt_0298",
+    "category": "Verbal Ability",
+    "topic": "Synonyms and Antonyms",
+    "difficulty": "Hard",
+    "question": "Choose the SYNONYM of 'PELLUCID':",
+    "options": [
+      "Opaque",
+      "Murky",
+      "Translucently clear",
+      "Turbid"
+    ],
+    "answer": 2,
+    "explanation": "'Pellucid' means translucently clear or easily understood."
+  },
+  {
+    "id": "apt_0299",
+    "category": "Verbal Ability",
+    "topic": "Synonyms and Antonyms",
+    "difficulty": "Hard",
+    "question": "Choose the ANTONYM of 'SAGACIOUS':",
+    "options": [
+      "Wise",
+      "Foolish",
+      "Judicious",
+      "Astute"
+    ],
+    "answer": 1,
+    "explanation": "'Sagacious' means having keen mental discernment and good judgment; antonym is 'foolish'."
+  },
+  {
+    "id": "apt_0300",
+    "category": "Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Easy",
+    "question": "Correct the sentence: 'He don't know the answer.'",
+    "options": [
+      "He does not knows the answer.",
+      "He does not know the answer.",
+      "He do not know the answer.",
+      "No correction needed."
+    ],
+    "answer": 1,
+    "explanation": "Subject 'He' takes third-person singular auxiliary 'does not know'."
+  },
+  {
+    "id": "apt_0301",
+    "category": "Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Easy",
+    "question": "Choose the correct version: 'She is more taller than her sister.'",
+    "options": [
+      "She is more tall than her sister.",
+      "She is taller than her sister.",
+      "She is much taller than her sister.",
+      "Both B and C are correct."
+    ],
+    "answer": 3,
+    "explanation": "'More taller' is a double comparative error. Both 'She is taller' and 'She is much taller' are valid corrections."
+  },
+  {
+    "id": "apt_0302",
+    "category": "Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Easy",
+    "question": "Select the correct sentence:",
+    "options": [
+      "I look forward to meet you.",
+      "I look forward to meeting you.",
+      "I look forward meeting you.",
+      "I look forward for meeting you."
+    ],
+    "answer": 1,
+    "explanation": "The idiom 'look forward to' takes a gerund (-ing form): 'look forward to meeting you'."
+  },
+  {
+    "id": "apt_0303",
+    "category": "Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Easy",
+    "question": "Correct: 'One of my friend is an engineer.'",
+    "options": [
+      "One of my friend are an engineer.",
+      "One of my friends is an engineer.",
+      "One of my friends are an engineer.",
+      "One of my friend was an engineer."
+    ],
+    "answer": 1,
+    "explanation": "'One of + plural noun + singular verb': 'One of my friends is an engineer.'"
+  },
+  {
+    "id": "apt_0304",
+    "category": "Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Easy",
+    "question": "Choose the correct phrase: 'He has been working here ___ five years.'",
+    "options": [
+      "since",
+      "for",
+      "from",
+      "during"
+    ],
+    "answer": 1,
+    "explanation": "Use 'for' with a duration/period of time ('for five years'); use 'since' with a specific starting point."
+  },
+  {
+    "id": "apt_0305",
+    "category": "Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Medium",
+    "question": "Correct the parallelism: 'She likes hiking, swimming, and to ride bicycles.'",
+    "options": [
+      "She likes hiking, swimming, and riding bicycles.",
+      "She likes to hike, swimming, and riding bicycles.",
+      "She likes hiking, to swim, and riding bicycles.",
+      "No change required."
+    ],
+    "answer": 0,
+    "explanation": "Parallel structure requires consistent grammatical forms: 'hiking, swimming, and riding'."
+  },
+  {
+    "id": "apt_0306",
+    "category": "Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Medium",
+    "question": "Choose the correct comparison: 'The climate of Pune is better than Mumbai.'",
+    "options": [
+      "The climate of Pune is better than that of Mumbai.",
+      "The climate of Pune is better than Mumbai's climate.",
+      "The climate of Pune is more better than Mumbai.",
+      "Both A and B are correct."
+    ],
+    "answer": 3,
+    "explanation": "Illogical comparison compares climate to a city. It must compare climate to climate: 'that of Mumbai' or 'Mumbai's climate'."
+  },
+  {
+    "id": "apt_0307",
+    "category": "Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Medium",
+    "question": "Identify the correct usage:",
+    "options": [
+      "Hardly had the bell rung than the students rushed out.",
+      "Hardly had the bell rung when the students rushed out.",
+      "No sooner had the bell rung when the students rushed out.",
+      "Scarcely had the bell rung than the students rushed out."
+    ],
+    "answer": 1,
+    "explanation": "'Hardly had... when' is the correct correlative conjunction."
+  },
+  {
+    "id": "apt_0308",
+    "category": "Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Medium",
+    "question": "Correct: 'If I was the CEO, I would implement 4-day workweeks.'",
+    "options": [
+      "If I were the CEO, I would implement 4-day workweeks.",
+      "If I am the CEO, I will implement 4-day workweeks.",
+      "If I had been the CEO, I will implement 4-day workweeks.",
+      "No correction needed."
+    ],
+    "answer": 0,
+    "explanation": "Hypothetical/counterfactual conditions require subjunctive 'were' regardless of subject."
+  },
+  {
+    "id": "apt_0309",
+    "category": "Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Medium",
+    "question": "Select the sentence with correct subject-verb agreement using correlative conjunctions ('neither...nor'):",
+    "options": [
+      "Neither the teacher nor the students was present.",
+      "Neither the teacher nor the students were present.",
+      "Neither the teacher or the students was present.",
+      "Neither the teacher or the students were present."
+    ],
+    "answer": 1,
+    "explanation": "With 'neither... nor', the verb agrees with the closer subject ('students' is plural -> 'were')."
+  },
+  {
+    "id": "apt_0310",
+    "category": "Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Hard",
+    "question": "Correct the modifier error: 'Arriving at the airport, my luggage could not be found.'",
+    "options": [
+      "Arriving at the airport, I could not find my luggage.",
+      "Arriving at the airport, the luggage was lost.",
+      "When arriving at the airport, luggage disappeared.",
+      "No correction needed."
+    ],
+    "answer": 0,
+    "explanation": "The introductory participial phrase must modify 'I', not 'my luggage'."
+  },
+  {
+    "id": "apt_0311",
+    "category": "Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Hard",
+    "question": "Choose the best sentence:",
+    "options": [
+      "Not only did he lose his passport, but also his entire travel allowance.",
+      "He lost not only his passport but also his entire travel allowance.",
+      "He not only lost his passport, but also lost his entire travel allowance.",
+      "Not only he lost his passport but his allowance too."
+    ],
+    "answer": 1,
+    "explanation": "Parallelism: 'lost [not only X] [but also Y]'. Both X and Y are noun phrases."
+  },
+  {
+    "id": "apt_0312",
+    "category": "Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Hard",
+    "question": "Correct: 'The number of applicants have declined this year.'",
+    "options": [
+      "The number of applicants has declined this year.",
+      "A number of applicants has declined this year.",
+      "The numbers of applicants have declined this year.",
+      "No correction needed."
+    ],
+    "answer": 0,
+    "explanation": "'The number of' is singular and takes 'has declined'; 'A number of' is plural."
+  },
+  {
+    "id": "apt_0313",
+    "category": "Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Hard",
+    "question": "Select the grammatically impeccable sentence:",
+    "options": [
+      "Whomever called left no message.",
+      "Whoever called left no message.",
+      "Whoever called left not any message.",
+      "Whom called left no message."
+    ],
+    "answer": 1,
+    "explanation": "Subject of the verb 'called' inside the noun clause must be subjective 'Whoever'."
+  },
+  {
+    "id": "apt_0314",
+    "category": "Verbal Ability",
+    "topic": "Sentence Correction",
+    "difficulty": "Hard",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "She is one of those women who never gives up.",
+      "She is one of those women who never give up.",
+      "She is one of that women who never give up.",
+      "She is a woman who never give up."
+    ],
+    "answer": 1,
+    "explanation": "'Who' refers to the plural antecedent 'women', so it takes the plural verb 'give up'."
+  },
+  {
+    "id": "apt_0315",
+    "category": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "Passage: Artificial intelligence is transforming software engineering by automating routine code generation, assisting in code reviews, and generating test cases. However, complex architectural design and domain modeling still demand human creativity, contextual empathy, and critical judgment.\n\nAccording to the passage, which task is AI automating?",
+    "options": [
+      "Complex architectural design",
+      "Routine code generation",
+      "Domain modeling",
+      "Emotional communication"
+    ],
+    "answer": 1,
+    "explanation": "The passage explicitly notes AI is automating routine code generation."
+  },
+  {
+    "id": "apt_0316",
+    "category": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "Passage: Artificial intelligence is transforming software engineering by automating routine code generation, assisting in code reviews, and generating test cases. However, complex architectural design and domain modeling still demand human creativity, contextual empathy, and critical judgment.\n\nWhat still demands human creativity according to the author?",
+    "options": [
+      "Routine code generation",
+      "Architectural design",
+      "Syntax error detection",
+      "Automated builds"
+    ],
+    "answer": 1,
+    "explanation": "The text affirms complex architectural design and domain modeling demand human creativity."
+  },
+  {
+    "id": "apt_0317",
+    "category": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "question": "Passage: Artificial intelligence is transforming software engineering by automating routine code generation, assisting in code reviews, and generating test cases. However, complex architectural design and domain modeling still demand human creativity, contextual empathy, and critical judgment.\n\nWhat is the primary tone of the passage?",
+    "options": [
+      "Alarmist and fearful",
+      "Balanced and pragmatic",
+      "Overly dismissive",
+      "Skeptical"
+    ],
+    "answer": 1,
+    "explanation": "The author balances recognizing AI's efficiency gains with human cognitive strengths."
+  },
+  {
+    "id": "apt_0318",
+    "category": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Hard",
+    "question": "Passage: Artificial intelligence is transforming software engineering by automating routine code generation, assisting in code reviews, and generating test cases. However, complex architectural design and domain modeling still demand human creativity, contextual empathy, and critical judgment.\n\nWhat central inference can be drawn from the passage?",
+    "options": [
+      "Software engineers will become obsolete soon.",
+      "AI should only be used for UI design.",
+      "AI serves as a cognitive amplifier, not a total replacement for engineers.",
+      "Human judgment is unnecessary in testing."
+    ],
+    "answer": 2,
+    "explanation": "The passage emphasizes complementary roles: AI automates routine tasks while humans guide architecture."
+  },
+  {
+    "id": "apt_0319",
+    "category": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "Passage: The shift towards remote and hybrid work environments has prompted organizations to re-evaluate traditional metrics of employee productivity. Whereas presence was historically equated with diligence, forward-thinking enterprises are now prioritizing asynchronous communication, objective key results (OKRs), and employee well-being.\n\nWhat was traditionally equated with diligence?",
+    "options": [
+      "High OKRs",
+      "Physical presence",
+      "Asynchronous messages",
+      "Employee happiness"
+    ],
+    "answer": 1,
+    "explanation": "The passage states 'presence was historically equated with diligence'."
+  },
+  {
+    "id": "apt_0320",
+    "category": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "Passage: The shift towards remote and hybrid work environments has prompted organizations to re-evaluate traditional metrics of employee productivity. Whereas presence was historically equated with diligence, forward-thinking enterprises are now prioritizing asynchronous communication, objective key results (OKRs), and employee well-being.\n\nModern organizations are prioritizing:",
+    "options": [
+      "Rigid clock-in times",
+      "Objective key results (OKRs)",
+      "Daily physical meetings",
+      "Overtime logs"
+    ],
+    "answer": 1,
+    "explanation": "The text highlights 'prioritizing asynchronous communication, objective key results (OKRs), and employee well-being'."
+  },
+  {
+    "id": "apt_0321",
+    "category": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "question": "Passage: The shift towards remote and hybrid work environments has prompted organizations to re-evaluate traditional metrics of employee productivity. Whereas presence was historically equated with diligence, forward-thinking enterprises are now prioritizing asynchronous communication, objective key results (OKRs), and employee well-being.\n\nWhat prompted organizations to re-evaluate productivity metrics?",
+    "options": [
+      "Supply chain disruptions",
+      "Shift to remote and hybrid work",
+      "Declining stock prices",
+      "Government regulations"
+    ],
+    "answer": 1,
+    "explanation": "The passage opens by identifying 'The shift towards remote and hybrid work environments' as the catalyst."
+  },
+  {
+    "id": "apt_0322",
+    "category": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Hard",
+    "question": "Passage: The shift towards remote and hybrid work environments has prompted organizations to re-evaluate traditional metrics of employee productivity. Whereas presence was historically equated with diligence, forward-thinking enterprises are now prioritizing asynchronous communication, objective key results (OKRs), and employee well-being.\n\nWhich statement best captures the underlying philosophy described?",
+    "options": [
+      "Output and outcome matter more than input hours.",
+      "Employees cannot be trusted without constant monitoring.",
+      "Office buildings should be completely abandoned.",
+      "Asynchronous work diminishes productivity."
+    ],
+    "answer": 0,
+    "explanation": "Replacing seat-time with OKRs reflects a shift towards evaluating real output over mere presence."
+  },
+  {
+    "id": "apt_0323",
+    "category": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "Passage: Renewable energy adoption has accelerated exponentially due to plummeting costs of photovoltaic cells and lithium-ion battery storage. Despite these strides, grid modernization remains a bottleneck. Power grids engineered in the 20th century were designed for centralized, predictable baseload power, making integration of decentralized, intermittent green sources a formidable engineering challenge.\n\nWhat has contributed to accelerated renewable energy adoption?",
+    "options": [
+      "Higher fossil fuel subsidies",
+      "Plummeting costs of photovoltaic cells",
+      "Decreased power demand",
+      "Nuclear fusion breakthroughs"
+    ],
+    "answer": 1,
+    "explanation": "The passage attributes accelerated adoption to plummeting costs of solar cells and storage."
+  },
+  {
+    "id": "apt_0324",
+    "category": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "Passage: Renewable energy adoption has accelerated exponentially due to plummeting costs of photovoltaic cells and lithium-ion battery storage. Despite these strides, grid modernization remains a bottleneck. Power grids engineered in the 20th century were designed for centralized, predictable baseload power, making integration of decentralized, intermittent green sources a formidable engineering challenge.\n\nWhat is identified as a bottleneck in renewable energy integration?",
+    "options": [
+      "Consumer interest",
+      "Grid modernization",
+      "Battery manufacturing",
+      "Solar panel recycling"
+    ],
+    "answer": 1,
+    "explanation": "The text identifies grid modernization as the key bottleneck."
+  },
+  {
+    "id": "apt_0325",
+    "category": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "question": "Passage: Renewable energy adoption has accelerated exponentially due to plummeting costs of photovoltaic cells and lithium-ion battery storage. Despite these strides, grid modernization remains a bottleneck. Power grids engineered in the 20th century were designed for centralized, predictable baseload power, making integration of decentralized, intermittent green sources a formidable engineering challenge.\n\nWhy are 20th-century power grids ill-suited for modern green energy?",
+    "options": [
+      "They lack copper wiring.",
+      "They were designed for centralized, predictable baseload power.",
+      "They are too fast.",
+      "They cannot conduct alternating current."
+    ],
+    "answer": 1,
+    "explanation": "The passage states legacy grids were built for centralized, predictable power rather than decentralized intermittent sources."
+  },
+  {
+    "id": "apt_0326",
+    "category": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "question": "Passage: Renewable energy adoption has accelerated exponentially due to plummeting costs of photovoltaic cells and lithium-ion battery storage. Despite these strides, grid modernization remains a bottleneck. Power grids engineered in the 20th century were designed for centralized, predictable baseload power, making integration of decentralized, intermittent green sources a formidable engineering challenge.\n\nThe word 'intermittent' in the passage most closely means:",
+    "options": [
+      "Constant and reliable",
+      "Occurring at irregular intervals",
+      "Intensely strong",
+      "Inexpensive"
+    ],
+    "answer": 1,
+    "explanation": "'Intermittent' describes fluctuating and non-continuous generation (like wind and solar)."
+  },
+  {
+    "id": "apt_0327",
+    "category": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Hard",
+    "question": "Passage: Renewable energy adoption has accelerated exponentially due to plummeting costs of photovoltaic cells and lithium-ion battery storage. Despite these strides, grid modernization remains a bottleneck. Power grids engineered in the 20th century were designed for centralized, predictable baseload power, making integration of decentralized, intermittent green sources a formidable engineering challenge.\n\nWhich of the following would best alleviate the grid bottleneck mentioned?",
+    "options": [
+      "Increasing coal exploration",
+      "Implementing smart grids and distributed storage infrastructure",
+      "Banning household solar installations",
+      "Reducing electrical safety standards"
+    ],
+    "answer": 1,
+    "explanation": "Modernizing legacy grids through smart grid tech and decentralized storage resolves intermittent integration."
+  },
+  {
+    "id": "apt_0328",
+    "category": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Hard",
+    "question": "Passage: Renewable energy adoption has accelerated exponentially due to plummeting costs of photovoltaic cells and lithium-ion battery storage. Despite these strides, grid modernization remains a bottleneck. Power grids engineered in the 20th century were designed for centralized, predictable baseload power, making integration of decentralized, intermittent green sources a formidable engineering challenge.\n\nA suitable title for this passage would be:",
+    "options": [
+      "The Demise of Solar Power",
+      "Green Energy Expansion: Triumphs and Grid Infrastructure Hurdles",
+      "Why 20th Century Technology Was Superior",
+      "Battery Chemistry Basics"
+    ],
+    "answer": 1,
+    "explanation": "It encapsulates both the cost triumphs of renewables and the structural grid integration hurdles."
+  },
+  {
+    "id": "apt_0329",
+    "category": "Verbal Ability",
+    "topic": "Reading Comprehension",
+    "difficulty": "Hard",
+    "question": "Passage: Renewable energy adoption has accelerated exponentially due to plummeting costs of photovoltaic cells and lithium-ion battery storage. Despite these strides, grid modernization remains a bottleneck. Power grids engineered in the 20th century were designed for centralized, predictable baseload power, making integration of decentralized, intermittent green sources a formidable engineering challenge.\n\nIt can be inferred from the passage that:",
+    "options": [
+      "Photovoltaic costs are rising steeply.",
+      "Baseload power is completely obsolete today.",
+      "Technological progress in generation must be matched by distribution network innovation.",
+      "Renewables have already solved all grid stability issues."
+    ],
+    "answer": 2,
+    "explanation": "The core takeaway is that generation advances alone are insufficient without upgrading distribution networks."
+  },
+  {
+    "id": "apt_0330",
+    "category": "Verbal Ability",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Easy",
+    "question": "He was accused ___ theft by the local authorities.",
+    "options": [
+      "for",
+      "of",
+      "with",
+      "about"
+    ],
+    "answer": 1,
+    "explanation": "The verb 'accused' collogates with 'of'."
+  },
+  {
+    "id": "apt_0331",
+    "category": "Verbal Ability",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Easy",
+    "question": "She has an extraordinary aptitude ___ mathematics.",
+    "options": [
+      "in",
+      "at",
+      "for",
+      "with"
+    ],
+    "answer": 2,
+    "explanation": "One has an 'aptitude for' a subject or field."
+  },
+  {
+    "id": "apt_0332",
+    "category": "Verbal Ability",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Easy",
+    "question": "The meeting was called ___ due to the heavy rainfall.",
+    "options": [
+      "on",
+      "off",
+      "up",
+      "away"
+    ],
+    "answer": 1,
+    "explanation": "'Call off' means to cancel."
+  },
+  {
+    "id": "apt_0333",
+    "category": "Verbal Ability",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Easy",
+    "question": "He is blind ___ his own shortcomings.",
+    "options": [
+      "with",
+      "to",
+      "at",
+      "in"
+    ],
+    "answer": 1,
+    "explanation": "Idiomatically, one is 'blind to' their own faults or errors."
+  },
+  {
+    "id": "apt_0334",
+    "category": "Verbal Ability",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Easy",
+    "question": "We should always abide ___ the rules of the institution.",
+    "options": [
+      "to",
+      "by",
+      "with",
+      "in"
+    ],
+    "answer": 1,
+    "explanation": "The phrasal verb is 'abide by', meaning to follow or obey."
+  },
+  {
+    "id": "apt_0335",
+    "category": "Verbal Ability",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Medium",
+    "question": "The new CEO\u2019s policies were designed to ___ the financial crisis facing the firm.",
+    "options": [
+      "aggravate",
+      "ameliorate",
+      "deteriorate",
+      "procrastinate"
+    ],
+    "answer": 1,
+    "explanation": "'Ameliorate' means to improve or make a bad situation better."
+  },
+  {
+    "id": "apt_0336",
+    "category": "Verbal Ability",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Medium",
+    "question": "Despite the overwhelming odds, the team displayed ___ courage and persevered.",
+    "options": [
+      "faltering",
+      "dauntless",
+      "timorous",
+      "fleeting"
+    ],
+    "answer": 1,
+    "explanation": "'Dauntless' means fearless and determined."
+  },
+  {
+    "id": "apt_0337",
+    "category": "Verbal Ability",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Medium",
+    "question": "The speaker\u2019s remarks were so ___ that they provoked laughter among the audience.",
+    "options": [
+      "solemn",
+      "ludicrous",
+      "somber",
+      "lugubrious"
+    ],
+    "answer": 1,
+    "explanation": "'Ludicrous' means absurd or laughably ridiculous."
+  },
+  {
+    "id": "apt_0338",
+    "category": "Verbal Ability",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Medium",
+    "question": "He was known for his ___ lifestyle, never spending money on unnecessary luxuries.",
+    "options": [
+      "frugal",
+      "lavish",
+      "opulent",
+      "extravagant"
+    ],
+    "answer": 0,
+    "explanation": "'Frugal' means economical and prudent with money."
+  },
+  {
+    "id": "apt_0339",
+    "category": "Verbal Ability",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Medium",
+    "question": "The government decided to ___ the outdated tariff regulations.",
+    "options": [
+      "repeal",
+      "enforce",
+      "prolong",
+      "perpetuate"
+    ],
+    "answer": 0,
+    "explanation": "'Repeal' means to revoke or annul a law or regulation."
+  },
+  {
+    "id": "apt_0340",
+    "category": "Verbal Ability",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Hard",
+    "question": "The author's arguments were so ___ that even skeptics found it difficult to refute them.",
+    "options": [
+      "specious",
+      "cogent",
+      "fallacious",
+      "equivocal"
+    ],
+    "answer": 1,
+    "explanation": "'Cogent' means clear, logical, and convincing."
+  },
+  {
+    "id": "apt_0341",
+    "category": "Verbal Ability",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Hard",
+    "question": "The diplomat's response was intentionally ___, avoiding any definitive commitment.",
+    "options": [
+      "unequivocal",
+      "lucid",
+      "ambiguous",
+      "explicit"
+    ],
+    "answer": 2,
+    "explanation": "'Ambiguous' or 'equivocal' means open to multiple interpretations."
+  },
+  {
+    "id": "apt_0342",
+    "category": "Verbal Ability",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Hard",
+    "question": "His ___ remarks during the solemn ceremony caused widespread embarrassment.",
+    "options": [
+      "flippant",
+      "reverent",
+      "grave",
+      "decorous"
+    ],
+    "answer": 0,
+    "explanation": "'Flippant' means lacking appropriate respect or seriousness."
+  },
+  {
+    "id": "apt_0343",
+    "category": "Verbal Ability",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Hard",
+    "question": "The scientist\u2019s hypothesis was ___ by rigorous empirical experimentation.",
+    "options": [
+      "debunked",
+      "corroborated",
+      "invalidated",
+      "repudiated"
+    ],
+    "answer": 1,
+    "explanation": "'Corroborated' means confirmed or supported with evidence."
+  },
+  {
+    "id": "apt_0344",
+    "category": "Verbal Ability",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Hard",
+    "question": "An ___ leader listens to diverse perspectives rather than enforcing autocratic edicts.",
+    "options": [
+      "enlightened",
+      "arbitrary",
+      "imperious",
+      "intransigent"
+    ],
+    "answer": 0,
+    "explanation": "'Enlightened' means open-minded, well-informed, and reasonable."
+  },
+  {
+    "id": "apt_0345",
+    "category": "Verbal Ability",
+    "topic": "Error Detection",
+    "difficulty": "Easy",
+    "question": "Identify the error segment: 'Neither of the plans (A) / are acceptable (B) / to the management (C) / No error (D)'",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "Segment B has an error. 'Neither' is singular and requires 'is acceptable'."
+  },
+  {
+    "id": "apt_0346",
+    "category": "Verbal Ability",
+    "topic": "Error Detection",
+    "difficulty": "Easy",
+    "question": "Identify the error segment: 'He told to me (A) / that he was (B) / feeling unwell (C) / No error (D)'",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 0,
+    "explanation": "Segment A is incorrect. 'Told' is a transitive verb that does not take the preposition 'to' (should be 'He told me')."
+  },
+  {
+    "id": "apt_0347",
+    "category": "Verbal Ability",
+    "topic": "Error Detection",
+    "difficulty": "Easy",
+    "question": "Identify the error segment: 'Although he worked hard (A) / but he failed (B) / in the exam (C) / No error (D)'",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "Segment B is incorrect. 'Although' should not be paired with 'but'; use a comma or 'yet'."
+  },
+  {
+    "id": "apt_0348",
+    "category": "Verbal Ability",
+    "topic": "Error Detection",
+    "difficulty": "Easy",
+    "question": "Identify the error segment: 'The sceneries of Kashmir (A) / are very (B) / charming (C) / No error (D)'",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 0,
+    "explanation": "Segment A is incorrect. 'Scenery' is an uncountable noun and does not have a plural form 'sceneries'."
+  },
+  {
+    "id": "apt_0349",
+    "category": "Verbal Ability",
+    "topic": "Error Detection",
+    "difficulty": "Easy",
+    "question": "Identify the error segment: 'She has been living (A) / in this city (B) / since five years (C) / No error (D)'",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "Segment C has an error. For a period/duration, use 'for five years', not 'since'."
+  },
+  {
+    "id": "apt_0350",
+    "category": "Verbal Ability",
+    "topic": "Error Detection",
+    "difficulty": "Medium",
+    "question": "Identify the error segment: 'No sooner did the train arrived (A) / at the platform (B) / than the passengers rushed (C) / No error (D)'",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 0,
+    "explanation": "Segment A is incorrect. Auxiliary 'did' takes the base form of the verb: 'No sooner did the train arrive'."
+  },
+  {
+    "id": "apt_0351",
+    "category": "Verbal Ability",
+    "topic": "Error Detection",
+    "difficulty": "Medium",
+    "question": "Identify the error segment: 'He is one of the tallest boy (A) / that has ever played (B) / in our basketball team (C) / No error (D)'",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 0,
+    "explanation": "Segment A has an error. 'One of the + plural noun' requires 'tallest boys'."
+  },
+  {
+    "id": "apt_0352",
+    "category": "Verbal Ability",
+    "topic": "Error Detection",
+    "difficulty": "Medium",
+    "question": "Identify the error segment: 'The teacher prevented (A) / the boy to enter (B) / the laboratory (C) / No error (D)'",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "Segment B is incorrect. 'Prevent' takes the preposition 'from' + gerund: 'prevented the boy from entering'."
+  },
+  {
+    "id": "apt_0353",
+    "category": "Verbal Ability",
+    "topic": "Error Detection",
+    "difficulty": "Medium",
+    "question": "Identify the error segment: 'Suppose if it rains (A) / what will we do (B) / about the event (C) / No error (D)'",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 0,
+    "explanation": "Segment A is redundant. 'Suppose' and 'if' should not be used together. Use either 'Suppose it rains' or 'If it rains'."
+  },
+  {
+    "id": "apt_0354",
+    "category": "Verbal Ability",
+    "topic": "Error Detection",
+    "difficulty": "Medium",
+    "question": "Identify the error segment: 'The cattle is grazing (A) / in the lush green (B) / pasture near the river (C) / No error (D)'",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 0,
+    "explanation": "Segment A is incorrect. 'Cattle' is a plural noun and takes a plural verb: 'The cattle are grazing'."
+  },
+  {
+    "id": "apt_0355",
+    "category": "Verbal Ability",
+    "topic": "Error Detection",
+    "difficulty": "Hard",
+    "question": "Identify the error segment: 'Hardly had he entered the room (A) / than the power (B) / went out completely (C) / No error (D)'",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "Segment B is incorrect. 'Hardly' is correlated with 'when' or 'before', not 'than'."
+  },
+  {
+    "id": "apt_0356",
+    "category": "Verbal Ability",
+    "topic": "Error Detection",
+    "difficulty": "Hard",
+    "question": "Identify the error segment: 'Had I known (A) / about the schedule change, (B) / I would inform you earlier (C) / No error (D)'",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "Segment C is incorrect. Third conditional requires 'would have informed you earlier'."
+  },
+  {
+    "id": "apt_0357",
+    "category": "Verbal Ability",
+    "topic": "Error Detection",
+    "difficulty": "Hard",
+    "question": "Identify the error segment: 'The committee was divided (A) / in their opinion (B) / regarding the proposed merger (C) / No error (D)'",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 0,
+    "explanation": "Segment A is incorrect. When the members of a collective noun hold differing opinions, use plural verb: 'The committee were divided in their opinion'."
+  },
+  {
+    "id": "apt_0358",
+    "category": "Verbal Ability",
+    "topic": "Error Detection",
+    "difficulty": "Hard",
+    "question": "Identify the error segment: 'Being a stormy day, (A) / he decided to stay (B) / indoors and read (C) / No error (D)'",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 0,
+    "explanation": "Segment A has a dangling/unattached participle. It should be: 'It being a stormy day, he decided...'."
+  },
+  {
+    "id": "apt_0359",
+    "category": "Verbal Ability",
+    "topic": "Error Detection",
+    "difficulty": "Hard",
+    "question": "Identify the error segment: 'Not only the manager (A) / but also the employees (B) / was rewarded for excellence (C) / No error (D)'",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "Segment C has an error. In 'not only... but also', the verb agrees with the closer subject ('employees'), requiring plural verb 'were rewarded'."
+  },
+  {
+    "id": "apt_0538",
+    "category": "Verbal Ability",
+    "topic": "Para Jumbles",
+    "difficulty": "Easy",
+    "question": "Rearrange the sentences into a coherent paragraph:\nP: Artificial intelligence is advancing rapidly across global industries.\nQ: Many software firms are integrating neural models into workflows.\nR: However, ethical governance remains a vital challenge.\nS: Consequently, international regulators are establishing guidelines.",
+    "options": [
+      "P - Q - R - S",
+      "Q - P - S - R",
+      "R - S - P - Q",
+      "S - R - Q - P"
+    ],
+    "answer": 0,
+    "explanation": "Logical order: General assertion (P) -> Corporate adoption (Q) -> Complication/Challenge (R) -> Consequence/Policy (S). Order is P-Q-R-S."
+  },
+  {
+    "id": "apt_0539",
+    "category": "Verbal Ability",
+    "topic": "Para Jumbles",
+    "difficulty": "Easy",
+    "question": "Rearrange into logical sequence:\nP: He decided to pursue a master's degree abroad.\nQ: After graduating with distinction in engineering.\nR: He prepared systematically for the GRE and TOEFL.\nS: Eventually, he secured full scholarship admission.",
+    "options": [
+      "Q - P - R - S",
+      "P - Q - S - R",
+      "Q - R - P - S",
+      "R - S - Q - P"
+    ],
+    "answer": 0,
+    "explanation": "Chronological order: Completion of undergrad (Q) -> Career decision (P) -> Exam preparation (R) -> Final admission outcome (S). Order is Q-P-R-S."
+  },
+  {
+    "id": "apt_0540",
+    "category": "Verbal Ability",
+    "topic": "Para Jumbles",
+    "difficulty": "Medium",
+    "question": "Rearrange into a meaningful paragraph:\nP: Clean renewable energy is imperative to avert climate catastrophes.\nQ: Investment in solar photovoltaics and wind reached record highs.\nR: Yet, robust battery storage systems are critical for grid stability.\nS: Global energy transitions have gained unprecedented momentum.",
+    "options": [
+      "P - S - Q - R",
+      "Q - R - P - S",
+      "S - P - R - Q",
+      "P - Q - R - S"
+    ],
+    "answer": 0,
+    "explanation": "Narrative flow: Imperative need (P) -> Momentum (S) -> Specific investment evidence (Q) -> Storage caveat (R). Order is P-S-Q-R."
+  },
+  {
+    "id": "apt_0541",
+    "category": "Verbal Ability",
+    "topic": "Para Jumbles",
+    "difficulty": "Medium",
+    "question": "Rearrange into logical sequence:\nP: Software quality assurance ensures reliable user experiences.\nQ: Automated test suites catch regression defects before deployment.\nR: Continuous integration pipelines trigger these tests on every commit.\nS: As a result, software release velocity accelerates safely.",
+    "options": [
+      "P - Q - R - S",
+      "Q - P - S - R",
+      "P - R - Q - S",
+      "R - S - P - Q"
+    ],
+    "answer": 0,
+    "explanation": "Concept (P) -> Tool capability (Q) -> CI execution trigger (R) -> Velocity result (S). Order is P-Q-R-S."
+  },
+  {
+    "id": "apt_0542",
+    "category": "Verbal Ability",
+    "topic": "Para Jumbles",
+    "difficulty": "Hard",
+    "question": "Rearrange into a coherent paragraph:\nP: Active listening is the foundational cornerstone of modern engineering leadership.\nQ: By attentively hearing diverse perspectives, managers uncover latent bottlenecks.\nR: This open dialogue fosters psychological safety across sprint teams.\nS: Ultimately, collaborative problem-solving flourishes and project velocity rises.",
+    "options": [
+      "P - Q - R - S",
+      "Q - P - R - S",
+      "P - R - Q - S",
+      "S - R - Q - P"
+    ],
+    "answer": 0,
+    "explanation": "Thesis (P) -> Method (Q) -> Intermediary cultural outcome (R) -> Ultimate velocity achievement (S). Order is P-Q-R-S."
+  },
+  {
+    "id": "apt_0543",
+    "category": "Verbal Ability",
+    "topic": "Para Jumbles",
+    "difficulty": "Hard",
+    "question": "Rearrange into a meaningful sequence:\nP: The sudden surge in cloud adoption reshaped enterprise infrastructure.\nQ: Legacy monolithic codebases struggled to scale with elastic demand.\nR: Organizations consequently adopted microservices and containerization.\nS: Cloud management costs stabilized while deployment agility quadrupled.",
+    "options": [
+      "P - Q - R - S",
+      "Q - P - S - R",
+      "P - R - Q - S",
+      "S - R - Q - P"
+    ],
+    "answer": 0,
+    "explanation": "Market shift (P) -> Legacy limitation (Q) -> Architectural remedy (R) -> Measurable business outcome (S). Order is P-Q-R-S."
+  }
+]

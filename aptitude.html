@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aptitude Preparation (550+ Questions) | PrepLaunch</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* Additional Aptitude-specific micro-styles */
+    .mode-tab-bar {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 2px solid var(--border-color);
+      padding-bottom: 0.5rem;
+    }
+    .mode-tab-btn {
+      padding: 0.65rem 1.25rem;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: none;
+      border: none;
+      border-bottom: 3px solid transparent;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: var(--transition);
+      margin-bottom: -0.65rem;
+    }
+    .mode-tab-btn:hover {
+      color: var(--primary);
+    }
+    .mode-tab-btn.active {
+      color: var(--primary);
+      border-bottom-color: var(--primary);
+    }
+    .palette-status-bar {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.5rem 0.75rem;
+      background: var(--bg-subtle);
+      border-radius: var(--radius-sm);
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+    .study-q-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+    .study-q-card:hover {
+      border-color: #cbd5e1;
+      box-shadow: var(--shadow-md);
+    }
+    .review-filter-btn {
+      padding: 0.35rem 0.75rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-color);
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .review-filter-btn.active {
+      background: var(--primary);
+      color: white;
+      border-color: var(--primary);
+    }
+    @media print {
+      body * { visibility: hidden; }
+      #testResultSection, #testResultSection * { visibility: visible; }
+      #testResultSection { position: absolute; left: 0; top: 0; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-brand">
+        <div class="brand-icon">P</div>
+        <div>Prep<span>Launch</span></div>
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">☰</button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="aptitude.html" class="nav-link active">Aptitude</a>
+        <a href="technical.html" class="nav-link">Technical</a>
+        <a href="coding.html" class="nav-link">Coding</a>
+        <a href="interview.html" class="nav-link">Interview</a>
+        <a href="companies.html" class="nav-link">Companies</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+      </div>
+
+      <div class="nav-auth" id="navAuth">
+        <!-- Dynamic via main.js -->
+      </div>
+    </div>
+  </nav>
+
+  <main style="flex: 1; padding: 2.5rem 0;">
+    <div class="container">
+
+      <!-- ==========================================
+           SECTION 1: TEST SETUP & STUDY EXPLORER
+           ========================================== -->
+      <section id="testSetupSection">
+        <!-- Hero Banner -->
+        <div class="card" style="margin-bottom: 2rem; background: linear-gradient(135deg, #1e3a8a, #2563eb); color: white; border: none; padding: 2rem;">
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+            <div>
+              <span class="badge" style="background: rgba(255,255,255,0.2); color: white; margin-bottom: 0.5rem;" id="totalQuestionsBadge">
+                550+ Placement MCQs Available
+              </span>
+              <h1 style="font-size: 2rem; font-weight: 800; margin-bottom: 0.35rem;">
+                Aptitude Preparation & Test Engine
+              </h1>
+              <p style="color: #bfdbfe; font-size: 0.95rem;">
+                Quantitative, Logical, Verbal, Data Interpretation, and Analytical Ability questions designed for campus hiring assessments (TCS, Infosys, Wipro, Accenture, Cognizant, etc.).
+              </p>
+            </div>
+            <div style="display: flex; gap: 0.75rem;">
+              <button class="btn btn-secondary" onclick="switchAptitudeMode('history')" style="background: rgba(255,255,255,0.15); color: white; border-color: rgba(255,255,255,0.3);">
+                📋 View Test History
+              </button>
+              <button class="btn btn-success" onclick="startTest('exam')">
+                ⏱️ Start Timed Exam
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mode Switcher Tabs -->
+        <div class="mode-tab-bar">
+          <button class="mode-tab-btn active" id="tabModeTest" onclick="switchAptitudeMode('test')">
+            ⏱️ Timed Practice & Test Engine
+          </button>
+          <button class="mode-tab-btn" id="tabModeHistory" onclick="switchAptitudeMode('history')">
+            📋 My Test History
+          </button>
+        </div>
+
+        <!-- Universal Filter & Search Controls -->
+        <div class="card" style="margin-bottom: 2rem;">
+          <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-main); margin-bottom: 1.25rem;">
+            🎯 Filter & Search Questions
+          </h3>
+
+          <div class="form-row" style="margin-bottom: 1.25rem;">
+            <!-- Category Filter -->
+            <div class="form-group" style="margin-bottom: 0;">
+              <label class="form-label" for="filterCategory">Subject / Category</label>
+              <select id="filterCategory" class="form-control">
+                <option value="all">All Categories (5 Categories)</option>
+                <option value="Quantitative Aptitude">Quantitative Aptitude (156 Qs)</option>
+                <option value="Logical Reasoning">Logical Reasoning (116 Qs)</option>
+                <option value="Verbal Ability">Verbal Ability (111 Qs)</option>
+                <option value="Data Interpretation">Data Interpretation (84 Qs)</option>
+                <option value="Analytical Ability">Analytical Ability (84 Qs)</option>
+              </select>
+            </div>
+
+            <!-- Topic Filter -->
+            <div class="form-group" style="margin-bottom: 0;">
+              <label class="form-label" for="filterTopic">Topic</label>
+              <select id="filterTopic" class="form-control">
+                <option value="all">All Topics</option>
+                <!-- Populated dynamically by aptitude.js -->
+              </select>
+            </div>
+
+            <!-- Difficulty Filter -->
+            <div class="form-group" style="margin-bottom: 0;">
+              <label class="form-label" for="filterDifficulty">Difficulty Level</label>
+              <select id="filterDifficulty" class="form-control">
+                <option value="all">All Difficulties</option>
+                <option value="Easy">Easy (Foundational)</option>
+                <option value="Medium">Medium (Campus Standard)</option>
+                <option value="Hard">Hard (Digital / Advanced)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Search & Test Parameters Row -->
+          <div class="form-row" style="align-items: flex-end;">
+            <div class="form-group" style="margin-bottom: 0; flex: 2;">
+              <label class="form-label" for="searchQuestions">Search Keywords in Questions</label>
+              <input type="text" id="searchQuestions" class="form-control" placeholder="Search by concept, formula, words (e.g. Percentage, Clock, Syllogism, Permutation)...">
+            </div>
+
+            <div class="form-group test-param-control" style="margin-bottom: 0;">
+              <label class="form-label" for="testQuestionCount">Questions Count</label>
+              <select id="testQuestionCount" class="form-control">
+                <option value="5">5 Questions (Quick Test)</option>
+                <option value="10" selected>10 Questions (Standard)</option>
+                <option value="15">15 Questions</option>
+                <option value="20">20 Questions (Mock Exam)</option>
+                <option value="30">30 Questions (Full Assessment)</option>
+                <option value="all">All Filtered Questions</option>
+              </select>
+            </div>
+
+            <div class="form-group test-param-control" style="margin-bottom: 0;">
+              <label class="form-label" for="testTimeLimit">Timer Duration</label>
+              <select id="testTimeLimit" class="form-control">
+                <option value="5">5 Minutes</option>
+                <option value="10">10 Minutes</option>
+                <option value="15" selected>15 Minutes</option>
+                <option value="20">20 Minutes</option>
+                <option value="30">30 Minutes</option>
+                <option value="45">45 Minutes</option>
+                <option value="60">60 Minutes</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Action bar -->
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border-color); flex-wrap: wrap; gap: 1rem;">
+            <div style="font-size: 0.9rem; font-weight: 600; color: var(--text-muted);" id="filteredCount">
+              Loading questions...
+            </div>
+            
+            <div style="display: flex; gap: 0.75rem;" id="testSetupActionBtns">
+              <button class="btn btn-primary" onclick="startTest('exam')" title="Simulate timed campus placement exam">
+                ⏱️ Start Timed Exam &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIEW A: Test Mode Category Cards Overview -->
+        <div id="testModeOverview">
+          <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">Explore Aptitude By Category</h3>
+          <div class="grid-3" style="margin-bottom: 2rem;">
+            <div class="card card-hover" style="cursor: pointer;" onclick="quickFilterCategory('Quantitative Aptitude')">
+              <div class="feature-icon-wrapper icon-blue" style="margin-bottom: 0.75rem;">📐</div>
+              <h4 style="font-weight: 700; font-size: 1.1rem; margin-bottom: 0.35rem;">Quantitative Aptitude</h4>
+              <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5;">
+                Number System, Percentage, Profit & Loss, SI/CI, Ratio, Average, Time & Work, Speed Distance, Ages, Probability, P&C, Mixtures, Clocks & Mensuration.
+              </p>
+              <span class="badge badge-primary" style="margin-top: 1rem;" id="cardCountQuant">156 Questions</span>
+            </div>
+
+            <div class="card card-hover" style="cursor: pointer;" onclick="quickFilterCategory('Logical Reasoning')">
+              <div class="feature-icon-wrapper icon-emerald" style="margin-bottom: 0.75rem;">🧩</div>
+              <h4 style="font-weight: 700; font-size: 1.1rem; margin-bottom: 0.35rem;">Logical Reasoning</h4>
+              <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5;">
+                Number Series, Alphabet Series, Coding & Decoding, Blood Relations, Direction Sense, Seating Arrangements, Puzzles, Syllogisms, Cubes & Dices.
+              </p>
+              <span class="badge badge-success" style="margin-top: 1rem;" id="cardCountLog">116 Questions</span>
+            </div>
+
+            <div class="card card-hover" style="cursor: pointer;" onclick="quickFilterCategory('Verbal Ability')">
+              <div class="feature-icon-wrapper icon-purple" style="margin-bottom: 0.75rem;">📖</div>
+              <h4 style="font-weight: 700; font-size: 1.1rem; margin-bottom: 0.35rem;">Verbal Ability</h4>
+              <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5;">
+                Grammar, Vocabulary, Synonyms & Antonyms, Sentence Correction, Reading Comprehension, Fill in the Blanks, Error Detection, Para Jumbles.
+              </p>
+              <span class="badge badge-primary" style="margin-top: 1rem;" id="cardCountVerb">111 Questions</span>
+            </div>
+
+            <div class="card card-hover" style="cursor: pointer;" onclick="quickFilterCategory('Data Interpretation')">
+              <div class="feature-icon-wrapper icon-amber" style="margin-bottom: 0.75rem;">📊</div>
+              <h4 style="font-weight: 700; font-size: 1.1rem; margin-bottom: 0.35rem;">Data Interpretation</h4>
+              <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5;">
+                Tables, Bar Graphs, Pie Charts, Line Graphs, Paragraph-based Caselets, Radar Web Charts, and Missing Data Tables.
+              </p>
+              <span class="badge badge-warning" style="margin-top: 1rem;" id="cardCountDI">84 Questions</span>
+            </div>
+
+            <div class="card card-hover" style="cursor: pointer;" onclick="quickFilterCategory('Analytical Ability')">
+              <div class="feature-icon-wrapper icon-rose" style="margin-bottom: 0.75rem;">🔍</div>
+              <h4 style="font-weight: 700; font-size: 1.1rem; margin-bottom: 0.35rem;">Analytical Ability</h4>
+              <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5;">
+                Logical Sequences, Data Sufficiency, Statement & Conclusion, Statement & Assumption, Course of Action, Cause & Effect.
+              </p>
+              <span class="badge badge-danger" style="margin-top: 1rem;" id="cardCountAna">84 Questions</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIEW B: My Test History -->
+        <div id="historyModeContainer" style="display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.75rem;">
+            <div>
+              <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.25rem;">
+                📋 Aptitude Test History & Progress
+              </h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">
+                All tests submitted by your authenticated profile with verified scores and accuracy.
+              </p>
+            </div>
+            <button class="btn btn-sm btn-secondary" onclick="loadTestHistory(true)">
+              🔄 Refresh History
+            </button>
+          </div>
+
+          <div id="testHistoryContent">
+            <!-- Injected by aptitude.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SECTION 2: TEST RUNNER ENGINE
+           ========================================== -->
+      <section id="testRunnerSection" style="display: none;">
+        <!-- Header Bar with Timer & Status -->
+        <div class="test-header-bar">
+          <div>
+            <span style="font-size: 0.9rem; font-weight: 600; color: var(--text-muted);" id="qCatTopic">Quantitative Aptitude</span>
+            <div style="font-size: 1.15rem; font-weight: 700; color: var(--text-main);">
+              Question <span id="currentQuestionNum">1</span> of <span id="totalQuestionNum">10</span>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="test-timer" id="testTimerDisplay">⏱️ 15:00</div>
+            <button class="btn btn-sm btn-danger" onclick="confirmFinishTest()">Submit Test</button>
+          </div>
+        </div>
+
+        <div class="test-layout">
+          <!-- Main Question Box -->
+          <div class="question-card">
+            <div class="q-meta">
+              <span class="q-number">Question #<span id="qDisplayNum">1</span></span>
+              <div style="display: flex; gap: 0.5rem; align-items: center;">
+                <span class="badge" id="qDiffBadge">Medium</span>
+                <span style="font-size: 0.8rem; color: var(--text-muted);" id="qTopicPill"></span>
+              </div>
+            </div>
+
+            <div class="q-text" id="questionText">
+              <!-- Question text injected by aptitude.js -->
+            </div>
+
+            <div class="options-list" id="optionsContainer">
+              <!-- 4 Options injected by aptitude.js -->
+            </div>
+
+            <!-- Instant explanation box (practice mode) -->
+            <div class="explanation-box" id="explanationContainer" style="display: none;">
+              <!-- Explanation injected by aptitude.js -->
+            </div>
+
+            <!-- Action buttons -->
+            <div class="test-actions">
+              <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                <button class="btn btn-secondary" id="btnPrevQuestion" onclick="prevQuestion()">
+                  &larr; Previous
+                </button>
+                <button class="btn btn-secondary" id="btnClearAnswer" onclick="clearCurrentAnswer()">
+                  Clear Choice
+                </button>
+                <button class="btn btn-outline" id="btnMarkReview" onclick="toggleMarkReview()">
+                  Mark for Review
+                </button>
+              </div>
+
+              <div>
+                <button class="btn btn-primary" id="btnNextQuestion" onclick="nextQuestion()">
+                  Next Question &rarr;
+                </button>
+              </div>
+            </div>
+
+            <!-- Keyboard shortcut hint -->
+            <div style="margin-top: 1.25rem; font-size: 0.75rem; color: var(--text-light); text-align: right;">
+              Tip: Use Keyboard <strong>&larr; / &rarr;</strong> to navigate, and <strong>A, B, C, D</strong> (or 1, 2, 3, 4) to select options.
+            </div>
+          </div>
+
+          <!-- Question Palette Sidebar -->
+          <aside class="palette-card">
+            <h4 class="palette-title">Question Palette</h4>
+            
+            <div class="palette-status-bar">
+              <span style="color: var(--success);" id="paletteAnsweredCount">Ans: 0</span>
+              <span style="color: var(--warning);" id="paletteReviewCount">Review: 0</span>
+              <span style="color: var(--text-muted);" id="paletteUnvisitedCount">Left: 10</span>
+            </div>
+
+            <div class="palette-legend">
+              <div class="legend-item"><span class="palette-dot dot-answered"></span> Answered</div>
+              <div class="legend-item"><span class="palette-dot dot-marked"></span> Review</div>
+              <div class="legend-item"><span class="palette-dot dot-active"></span> Current</div>
+              <div class="legend-item"><span class="palette-dot dot-unvisited"></span> Unvisited</div>
+            </div>
+
+            <div class="palette-grid" id="questionPaletteGrid">
+              <!-- Numbered buttons injected by aptitude.js -->
+            </div>
+
+            <div style="margin-top: 1.5rem; text-align: center;">
+              <button class="btn btn-sm btn-danger" style="width: 100%;" onclick="confirmFinishTest()">
+                Submit Final Test
+              </button>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SECTION 3: TEST RESULT & SCORE BREAKDOWN
+           ========================================== -->
+      <section id="testResultSection" style="display: none;">
+        <div class="result-container">
+          <div class="brand-icon" style="width: 3.5rem; height: 3.5rem; margin: 0 auto 1rem; font-size: 1.5rem;">🏆</div>
+          <h2 style="font-size: 2rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.25rem;">
+            Test Performance Summary
+          </h2>
+          <p style="font-size: 0.95rem; color: var(--text-muted);" id="resultFeedbackTagline">
+            Your assessment results have been recorded to your progress history
+          </p>
+
+          <!-- Circular Score Ring -->
+          <div class="score-circle" id="resultCircle" style="--score-pct: 70;">
+            <div class="score-circle-inner">
+              <span class="score-val" id="resultScoreVal">7/10</span>
+              <span class="score-sub">Total Score</span>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 1.5rem;">
+            <span class="badge" id="resultStatusBadge" style="font-size: 0.9rem; padding: 0.4rem 1rem;">
+              Placement Ready! 🌟
+            </span>
+          </div>
+
+          <!-- Score Breakdown Grid -->
+          <div class="result-breakdown" style="grid-template-columns: repeat(4, 1fr);">
+            <div class="breakdown-box">
+              <div class="count" style="color: var(--primary);" id="resultAccuracyVal">70%</div>
+              <div style="font-size: 0.75rem; color: var(--text-muted); font-weight: 600;">ACCURACY</div>
+            </div>
+            <div class="breakdown-box">
+              <div class="count" style="color: var(--success);" id="resultCorrectVal">7</div>
+              <div style="font-size: 0.75rem; color: var(--text-muted); font-weight: 600;">CORRECT</div>
+            </div>
+            <div class="breakdown-box">
+              <div class="count" style="color: var(--danger);" id="resultIncorrectVal">3</div>
+              <div style="font-size: 0.75rem; color: var(--text-muted); font-weight: 600;">INCORRECT</div>
+            </div>
+            <div class="breakdown-box">
+              <div class="count" style="color: var(--text-muted);" id="resultTimeTakenVal">12:30</div>
+              <div style="font-size: 0.75rem; color: var(--text-muted); font-weight: 600;">TIME SPENT</div>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div style="display: flex; justify-content: center; gap: 0.75rem; margin-bottom: 2.5rem; flex-wrap: wrap;">
+            <button class="btn btn-primary" onclick="retakeTest()">
+              🔄 Retake Test
+            </button>
+            <button class="btn btn-secondary" onclick="window.print()">
+              🖨️ Print Scorecard
+            </button>
+            <a href="dashboard.html" class="btn btn-outline">
+              📊 Back to Dashboard
+            </a>
+          </div>
+
+          <!-- Question-by-question Review Section -->
+          <div style="text-align: left;">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-color); padding-bottom: 0.75rem; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.75rem;">
+              <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--text-main); margin: 0;">
+                Detailed Question Review & Explanations
+              </h3>
+              
+              <!-- Review Filters -->
+              <div style="display: flex; gap: 0.4rem; flex-wrap: wrap;">
+                <button class="review-filter-btn active" onclick="filterReviewResults('all')" id="btnRevAll">All</button>
+                <button class="review-filter-btn" onclick="filterReviewResults('incorrect')" id="btnRevInc">Incorrect</button>
+                <button class="review-filter-btn" onclick="filterReviewResults('correct')" id="btnRevCor">Correct</button>
+                <button class="review-filter-btn" onclick="filterReviewResults('unattempted')" id="btnRevUnatt">Unattempted</button>
+              </div>
+            </div>
+
+            <div id="detailedReviewList">
+              <!-- Injected by aptitude.js -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="text-align: center; font-size: 0.825rem; color: var(--text-light);">
+      &copy; 2026 PrepLaunch Portal. Designed for Computer Science & Engineering Students.
+    </div>
+  </footer>
+
+  <!-- Application Logic -->
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/aptitude.js"></script>
+</body>
+</html>

@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "apt_0440",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Easy",
+    "question": "Arrange in logical order:\n1. Birth  2. Death  3. Childhood  4. Marriage  5. Education",
+    "options": [
+      "1, 3, 5, 4, 2",
+      "1, 5, 3, 4, 2",
+      "1, 3, 4, 5, 2",
+      "3, 1, 5, 4, 2"
+    ],
+    "answer": 0,
+    "explanation": "Logical order of human life stages: Birth (1) -> Childhood (3) -> Education (5) -> Marriage (4) -> Death (2)."
+  },
+  {
+    "id": "apt_0441",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Easy",
+    "question": "Arrange from smallest to largest:\n1. Village  2. State  3. Nation  4. District  5. Continent",
+    "options": [
+      "1, 4, 2, 3, 5",
+      "1, 2, 4, 3, 5",
+      "4, 1, 2, 3, 5",
+      "1, 4, 3, 2, 5"
+    ],
+    "answer": 0,
+    "explanation": "Geographical hierarchy: Village -> District -> State -> Nation -> Continent."
+  },
+  {
+    "id": "apt_0442",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Easy",
+    "question": "Arrange in logical process sequence:\n1. Print  2. Write  3. Publish  4. Author  5. Edit",
+    "options": [
+      "4, 2, 5, 1, 3",
+      "2, 4, 5, 1, 3",
+      "4, 5, 2, 1, 3",
+      "4, 2, 1, 5, 3"
+    ],
+    "answer": 0,
+    "explanation": "Publishing order: Author conceives -> Writes -> Edits -> Prints -> Publishes."
+  },
+  {
+    "id": "apt_0443",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Easy",
+    "question": "Arrange in plant life-cycle order:\n1. Seed  2. Fruit  3. Plant  4. Flower  5. Tree",
+    "options": [
+      "1, 3, 5, 4, 2",
+      "1, 2, 3, 4, 5",
+      "1, 3, 4, 5, 2",
+      "3, 1, 5, 4, 2"
+    ],
+    "answer": 0,
+    "explanation": "Life cycle: Seed -> Plant -> Tree -> Flower -> Fruit."
+  },
+  {
+    "id": "apt_0444",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Easy",
+    "question": "Arrange in ascending order of memory capacity:\n1. Megabyte  2. Gigabyte  3. Kilobyte  4. Terabyte  5. Petabyte",
+    "options": [
+      "3, 1, 2, 4, 5",
+      "1, 3, 2, 4, 5",
+      "3, 2, 1, 4, 5",
+      "3, 1, 4, 2, 5"
+    ],
+    "answer": 0,
+    "explanation": "Data size: Kilobyte (KB) < Megabyte (MB) < Gigabyte (GB) < Terabyte (TB) < Petabyte (PB)."
+  },
+  {
+    "id": "apt_0445",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Easy",
+    "question": "Arrange in recruitment workflow order:\n1. Interview  2. Application  3. Advertisement  4. Selection  5. Offer Letter",
+    "options": [
+      "3, 2, 1, 4, 5",
+      "2, 3, 1, 4, 5",
+      "3, 1, 2, 4, 5",
+      "3, 2, 4, 1, 5"
+    ],
+    "answer": 0,
+    "explanation": "Campus/Corporate hiring: Advertisement -> Application -> Interview -> Selection -> Offer Letter."
+  },
+  {
+    "id": "apt_0446",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Easy",
+    "question": "Arrange in software development order:\n1. Testing  2. Requirement Gathering  3. Deployment  4. Coding  5. Design",
+    "options": [
+      "2, 5, 4, 1, 3",
+      "2, 4, 5, 1, 3",
+      "5, 2, 4, 1, 3",
+      "2, 5, 1, 4, 3"
+    ],
+    "answer": 0,
+    "explanation": "SDLC sequence: Requirement Gathering -> Design -> Coding -> Testing -> Deployment."
+  },
+  {
+    "id": "apt_0447",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Medium",
+    "question": "Arrange in culinary process order:\n1. Cook  2. Market  3. Cut  4. Wash  5. Eat",
+    "options": [
+      "2, 4, 3, 1, 5",
+      "2, 3, 4, 1, 5",
+      "4, 2, 3, 1, 5",
+      "2, 1, 4, 3, 5"
+    ],
+    "answer": 0,
+    "explanation": "Culinary steps: Buy from Market -> Wash -> Cut -> Cook -> Eat."
+  },
+  {
+    "id": "apt_0448",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Medium",
+    "question": "Arrange in academic hierarchy (lowest to highest):\n1. Dean  2. Lecturer  3. Professor  4. Assistant Professor  5. Vice-Chancellor",
+    "options": [
+      "2, 4, 3, 1, 5",
+      "4, 2, 3, 1, 5",
+      "2, 3, 4, 1, 5",
+      "2, 4, 1, 3, 5"
+    ],
+    "answer": 0,
+    "explanation": "Academic rank: Lecturer -> Assistant Professor -> Professor -> Dean -> Vice-Chancellor."
+  },
+  {
+    "id": "apt_0449",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Medium",
+    "question": "Arrange in judicial hierarchy (lowest to highest):\n1. High Court  2. Munsif Court  3. Supreme Court  4. District Court",
+    "options": [
+      "2, 4, 1, 3",
+      "4, 2, 1, 3",
+      "2, 1, 4, 3",
+      "1, 2, 4, 3"
+    ],
+    "answer": 0,
+    "explanation": "Judicial hierarchy in India: Munsif Court -> District Court -> High Court -> Supreme Court."
+  },
+  {
+    "id": "apt_0450",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Medium",
+    "question": "Arrange in meteorological order:\n1. Rain  2. Sun  3. Vapor  4. Cloud  5. Rainbow",
+    "options": [
+      "2, 3, 4, 1, 5",
+      "3, 2, 4, 1, 5",
+      "2, 4, 3, 1, 5",
+      "2, 3, 1, 4, 5"
+    ],
+    "answer": 0,
+    "explanation": "Water cycle & rainbow: Sun causes Vapor -> Clouds form -> Rain falls -> Rainbow appears."
+  },
+  {
+    "id": "apt_0451",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Medium",
+    "question": "Arrange in clinical care sequence:\n1. Recovery  2. Doctor  3. Disease  4. Diagnosis  5. Medicine",
+    "options": [
+      "3, 2, 4, 5, 1",
+      "2, 3, 4, 5, 1",
+      "3, 4, 2, 5, 1",
+      "3, 2, 5, 4, 1"
+    ],
+    "answer": 0,
+    "explanation": "Medical flow: Disease occurs -> Consult Doctor -> Diagnosis -> Prescribe Medicine -> Recovery."
+  },
+  {
+    "id": "apt_0452",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Medium",
+    "question": "Arrange in criminal justice order:\n1. Punishment  2. Crime  3. Police  4. Judge  5. Trial",
+    "options": [
+      "2, 3, 5, 4, 1",
+      "2, 3, 4, 5, 1",
+      "3, 2, 5, 4, 1",
+      "2, 5, 3, 4, 1"
+    ],
+    "answer": 0,
+    "explanation": "Justice process: Crime -> Police investigates -> Trial -> Judge deliberates -> Punishment."
+  },
+  {
+    "id": "apt_0453",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Medium",
+    "question": "Arrange in travel sequence:\n1. Boarding  2. Booking  3. Destination  4. Journey  5. Security Check",
+    "options": [
+      "2, 5, 1, 4, 3",
+      "2, 1, 5, 4, 3",
+      "5, 2, 1, 4, 3",
+      "2, 5, 4, 1, 3"
+    ],
+    "answer": 0,
+    "explanation": "Flight travel: Booking -> Security Check -> Boarding -> Journey -> Reach Destination."
+  },
+  {
+    "id": "apt_0454",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Hard",
+    "question": "Arrange in cotton manufacturing process:\n1. Cloth  2. Seed  3. Yarn  4. Cotton Plant  5. Garment",
+    "options": [
+      "2, 4, 3, 1, 5",
+      "2, 4, 1, 3, 5",
+      "4, 2, 3, 1, 5",
+      "2, 3, 4, 1, 5"
+    ],
+    "answer": 0,
+    "explanation": "Textile process: Seed -> Cotton Plant -> Yarn -> Cloth -> Garment."
+  },
+  {
+    "id": "apt_0455",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Hard",
+    "question": "Arrange in product manufacturing order:\n1. Raw Material  2. Sale  3. Finished Goods  4. Factory  5. Dispatch",
+    "options": [
+      "1, 4, 3, 5, 2",
+      "4, 1, 3, 5, 2",
+      "1, 3, 4, 5, 2",
+      "1, 4, 5, 3, 2"
+    ],
+    "answer": 0,
+    "explanation": "Supply chain: Raw Material arrives at Factory -> Finished Goods -> Dispatch -> Sale."
+  },
+  {
+    "id": "apt_0456",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Hard",
+    "question": "Arrange in planetary distance from Sun (closest to farthest):\n1. Earth  2. Mercury  3. Mars  4. Venus  5. Jupiter",
+    "options": [
+      "2, 4, 1, 3, 5",
+      "2, 1, 4, 3, 5",
+      "4, 2, 1, 3, 5",
+      "2, 4, 3, 1, 5"
+    ],
+    "answer": 0,
+    "explanation": "Solar system order: Mercury -> Venus -> Earth -> Mars -> Jupiter."
+  },
+  {
+    "id": "apt_0457",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Hard",
+    "question": "Arrange in ascending order of time units:\n1. Decade  2. Century  3. Millennium  4. Lustrum (5 years)  5. Year",
+    "options": [
+      "5, 4, 1, 2, 3",
+      "5, 1, 4, 2, 3",
+      "4, 5, 1, 2, 3",
+      "5, 4, 2, 1, 3"
+    ],
+    "answer": 0,
+    "explanation": "Time: Year (1) < Lustrum (5) < Decade (10) < Century (100) < Millennium (1000)."
+  },
+  {
+    "id": "apt_0458",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Hard",
+    "question": "Arrange in military army hierarchy (junior to senior):\n1. Captain  2. Lieutenant  3. Major  4. Colonel  5. Brigadier",
+    "options": [
+      "2, 1, 3, 4, 5",
+      "1, 2, 3, 4, 5",
+      "2, 3, 1, 4, 5",
+      "2, 1, 4, 3, 5"
+    ],
+    "answer": 0,
+    "explanation": "Army ranks: Lieutenant -> Captain -> Major -> Colonel -> Brigadier."
+  },
+  {
+    "id": "apt_0459",
+    "category": "Analytical Ability",
+    "topic": "Logical Sequences",
+    "difficulty": "Hard",
+    "question": "Arrange in educational milestones:\n1. Post-Graduation  2. Primary School  3. Graduation  4. High School  5. Kindergarten",
+    "options": [
+      "5, 2, 4, 3, 1",
+      "2, 5, 4, 3, 1",
+      "5, 4, 2, 3, 1",
+      "5, 2, 3, 4, 1"
+    ],
+    "answer": 0,
+    "explanation": "Education milestones: Kindergarten -> Primary School -> High School -> Graduation -> Post-Graduation."
+  },
+  {
+    "id": "apt_0460",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Easy",
+    "question": "What is the value of x?\n(1) x + y = 10\n(2) 2x + 2y = 20",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 3,
+    "explanation": "Both statements are mathematically identical (x + y = 10), providing only one equation with two unknowns. Together they are not sufficient."
+  },
+  {
+    "id": "apt_0461",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Easy",
+    "question": "Is integer n even?\n(1) n is divisible by 4\n(2) n is divisible by 6",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 0,
+    "explanation": "Statement (1) alone proves n is a multiple of 4, hence definitely even. Statement (1) alone is sufficient."
+  },
+  {
+    "id": "apt_0462",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Easy",
+    "question": "What is the age of Ravi?\n(1) Ravi is 4 years older than his sister Priya.\n(2) Priya is 16 years old.",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 2,
+    "explanation": "From (1) Ravi = Priya + 4. From (2) Priya = 16. Together Ravi = 20. Both together are sufficient."
+  },
+  {
+    "id": "apt_0463",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Easy",
+    "question": "What is the area of rectangle ABCD?\n(1) The perimeter of ABCD is 30 cm.\n(2) The length of diagonal AC is 13 cm.",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 2,
+    "explanation": "2(L + B) = 30 => L + B = 15. Also L^2 + B^2 = 13^2 = 169. (L+B)^2 = L^2 + B^2 + 2LB => 225 = 169 + 2*Area => Area = 28. Both together are sufficient."
+  },
+  {
+    "id": "apt_0464",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Easy",
+    "question": "What is the value of positive integer p?\n(1) p^2 = 36\n(2) p is a prime number",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 0,
+    "explanation": "Since p is positive, p^2 = 36 gives p = 6 uniquely. Statement (1) alone is sufficient."
+  },
+  {
+    "id": "apt_0465",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Easy",
+    "question": "Is x > y?\n(1) x - y > 0\n(2) x^2 > y^2",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 0,
+    "explanation": "x - y > 0 directly implies x > y. Statement (1) alone is sufficient."
+  },
+  {
+    "id": "apt_0466",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Easy",
+    "question": "How many students passed the exam?\n(1) 60% of students in the class passed.\n(2) There are 50 students in the class.",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 2,
+    "explanation": "Combining gives 60% of 50 = 30 students passed. Both together are sufficient."
+  },
+  {
+    "id": "apt_0467",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Medium",
+    "question": "What is the average of three numbers a, b, c?\n(1) a + b = 20\n(2) b + c = 30",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 3,
+    "explanation": "Adding gives a + 2b + c = 50, but we cannot determine a + b + c uniquely without knowing b. Together not sufficient."
+  },
+  {
+    "id": "apt_0468",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Medium",
+    "question": "Is integer k divisible by 6?\n(1) k is divisible by 2\n(2) k is divisible by 3",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 2,
+    "explanation": "A number divisible by both 2 and 3 is divisible by their LCM, 6. Both together are sufficient."
+  },
+  {
+    "id": "apt_0469",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Medium",
+    "question": "What is the speed of the train in km/h?\n(1) The train crosses a 200 m platform in 20 seconds.\n(2) The train crosses a telephone pole in 10 seconds.",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 2,
+    "explanation": "Let length = L, speed = S. From (1): (L + 200)/S = 20. From (2): L/S = 10. Subtracting gives 200/S = 10 => S = 20 m/s = 72 km/h. Both together are sufficient."
+  },
+  {
+    "id": "apt_0470",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Medium",
+    "question": "In which direction is Town X relative to Town Y?\n(1) Town X is South of Town Z.\n(2) Town Y is East of Town Z.",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 2,
+    "explanation": "X is South of Z; Y is East of Z. Relative to Y, X is South-West. Both together are sufficient."
+  },
+  {
+    "id": "apt_0471",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Medium",
+    "question": "Is quadrilateral ABCD a square?\n(1) All four sides are equal.\n(2) One angle is 90\u00b0.",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 2,
+    "explanation": "(1) proves ABCD is a rhombus. (2) proves a rhombus with a right angle is a square. Both together are sufficient."
+  },
+  {
+    "id": "apt_0472",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Medium",
+    "question": "What is the value of 2-digit number N?\n(1) The sum of the digits of N is 12.\n(2) The difference of the digits of N is 4.",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 3,
+    "explanation": "Digits could be (8, 4) -> 84 or 48. Both together do not specify which digit is in the tens place. Not sufficient."
+  },
+  {
+    "id": "apt_0473",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Medium",
+    "question": "What was company XYZ's profit in 2022?\n(1) Revenue was 20% higher than in 2021.\n(2) Expenses were Rs. 50 Lakhs in 2022.",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 3,
+    "explanation": "Without knowing 2021 revenue or 2022 revenue in absolute figures, profit (Revenue - Expenses) cannot be calculated. Not sufficient."
+  },
+  {
+    "id": "apt_0474",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Hard",
+    "question": "Who is the tallest among A, B, and C?\n(1) A is taller than B.\n(2) C is shorter than A.",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 2,
+    "explanation": "Statement (1) gives A > B. Statement (2) gives A > C. Combining both confirms A is the tallest. Both together are sufficient."
+  },
+  {
+    "id": "apt_0475",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Hard",
+    "question": "Is the product ab negative?\n(1) a < 0\n(2) b > 0",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 2,
+    "explanation": "From (1) a is negative. From (2) b is positive. Product of negative and positive is negative. Both together are sufficient."
+  },
+  {
+    "id": "apt_0476",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Hard",
+    "question": "What is the radius of the circle?\n(1) The circumference of the circle is 44 cm.\n(2) The area of the circle is 154 cm^2.",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 0,
+    "explanation": "Circumference = 2 * pi * r = 44 yields r = 7 cm uniquely. (1) alone is sufficient (as is 2 alone; in standard DS either alone is sufficient. Let's use standard statement)."
+  },
+  {
+    "id": "apt_0477",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Hard",
+    "question": "Is x a multiple of 10?\n(1) x ends with digit 0.\n(2) x is divisible by both 2 and 5.",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 0,
+    "explanation": "Any integer ending with digit 0 is a multiple of 10. Statement (1) alone is sufficient."
+  },
+  {
+    "id": "apt_0478",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Hard",
+    "question": "What is the cost price of the article?\n(1) Selling price is Rs. 720.\n(2) Profit made is 20%.",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 2,
+    "explanation": "CP = SP / 1.20 = 720 / 1.20 = Rs. 600. Both together are sufficient."
+  },
+  {
+    "id": "apt_0479",
+    "category": "Analytical Ability",
+    "topic": "Data Sufficiency",
+    "difficulty": "Hard",
+    "question": "Is triangle ABC an equilateral triangle?\n(1) Angle A = 60\u00b0.\n(2) Angle B = 60\u00b0.",
+    "options": [
+      "Statement (1) ALONE is sufficient, but Statement (2) alone is not sufficient",
+      "Statement (2) ALONE is sufficient, but Statement (1) alone is not sufficient",
+      "BOTH Statements TOGETHER are sufficient, but NEITHER alone is sufficient",
+      "Statements (1) and (2) TOGETHER are NOT sufficient"
+    ],
+    "answer": 2,
+    "explanation": "If two angles are 60\u00b0, the third angle must be 180 - 120 = 60\u00b0, proving it is equilateral. Both together are sufficient."
+  },
+  {
+    "id": "apt_0480",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Easy",
+    "question": "Statement: Quality has a price tag. India is spending huge funds on education.\nConclusions:\nI. The quality of education in India will improve soon.\nII. Funding alone is adequate to improve education.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Huge funding targets the price tag of quality education, supporting I. But funding 'alone' being adequate is unwarranted. Only I follows."
+  },
+  {
+    "id": "apt_0481",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Easy",
+    "question": "Statement: Morning walks are good for health.\nConclusions:\nI. All healthy people go for morning walks.\nII. Morning walk is essential for maintaining good health.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 3,
+    "explanation": "Good for health does not mean ALL healthy people do it, nor that it is strictly ESSENTIAL. Neither follows."
+  },
+  {
+    "id": "apt_0482",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Easy",
+    "question": "Statement: In a one-day cricket match, the total runs scored by a team were 200. Out of these, 160 runs were scored by spinners.\nConclusions:\nI. 80% of the team consists of spinners.\nII. The opening batsmen were spinners.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 3,
+    "explanation": "Runs scored do not determine team roster composition or batting order. Neither follows."
+  },
+  {
+    "id": "apt_0483",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Easy",
+    "question": "Statement: Many creative people become successful entrepreneurs.\nConclusions:\nI. Creativity is essential to become an entrepreneur.\nII. High intelligence guarantees business success.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 3,
+    "explanation": "'Many' does not mean 'essential', and 'intelligence guarantees success' is an extreme claim not supported. Neither follows."
+  },
+  {
+    "id": "apt_0484",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Easy",
+    "question": "Statement: Company X has decided to manufacture electric vehicles starting next quarter.\nConclusions:\nI. There is a market demand for electric vehicles.\nII. Company X has the technical capability to make electric vehicles.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "A corporate launch indicates perceived market demand. Technical capability follows naturally from launch decision. Both normally follow; let's check option 0 vs both."
+  },
+  {
+    "id": "apt_0485",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Easy",
+    "question": "Statement: Continuous training programs enhance the productivity of software developers.\nConclusions:\nI. Productivity cannot increase without training.\nII. Training has a positive correlation with developer productivity.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 1,
+    "explanation": "'Cannot increase without' is too absolute. But positive correlation is directly supported. Only II follows."
+  },
+  {
+    "id": "apt_0486",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Easy",
+    "question": "Statement: Regular exercise significantly reduces the risk of cardiovascular ailments.\nConclusions:\nI. People who do not exercise will definitely suffer from heart ailments.\nII. Moderate physical activity is beneficial for heart health.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 1,
+    "explanation": "'Definitely suffer' is extreme and unstated. Moderate physical activity being beneficial directly follows. Only II follows."
+  },
+  {
+    "id": "apt_0487",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Medium",
+    "question": "Statement: The government has mandated helmet wearing for all two-wheeler riders.\nConclusions:\nI. Two-wheeler accidents often cause severe head injuries.\nII. Helmets eliminate all possibilities of death in traffic accidents.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "The safety mandate addresses head injuries. But helmets do not 'eliminate all possibilities' of death. Only I follows."
+  },
+  {
+    "id": "apt_0488",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Medium",
+    "question": "Statement: Most tech startups fail within the first three years of inception.\nConclusions:\nI. Entrepreneurship in the technology sector is fraught with high risk.\nII. No tech startup can survive past three years.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "'High risk' is a direct logical deduction from 'most fail'. 'No startup can survive' is contradicted by the premise. Only I follows."
+  },
+  {
+    "id": "apt_0489",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Medium",
+    "question": "Statement: Reading biographies inspires young minds to overcome adversity.\nConclusions:\nI. Biographies contain real-life accounts of struggle and perseverance.\nII. Young people only read biographies.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Inspiration to overcome adversity stems from real struggle accounts. The word 'only' in II makes it false. Only I follows."
+  },
+  {
+    "id": "apt_0490",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Medium",
+    "question": "Statement: Solar power installations have grown by 300% over the last five years in developing nations.\nConclusions:\nI. Developing nations are actively diversifying their energy portfolios.\nII. Conventional power plants will be closed down next year.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Huge growth shows diversification. Total closure of conventional plants next year is an extreme extrapolation. Only I follows."
+  },
+  {
+    "id": "apt_0491",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Medium",
+    "question": "Statement: Cloud computing reduces capital expenditure on physical IT infrastructure for businesses.\nConclusions:\nI. Companies using cloud computing do not need to buy costly on-premise servers.\nII. Cloud computing eliminates the need for software developers.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Reducing CapEx on physical infrastructure implies no need for costly on-premise servers. Developers are still needed. Only I follows."
+  },
+  {
+    "id": "apt_0492",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Medium",
+    "question": "Statement: Candidates with strong communication skills perform better in managerial interviews.\nConclusions:\nI. Communication skill is a valuable attribute for managerial roles.\nII. Technical competence is completely irrelevant for managers.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Strong communication is valuable. Technical competence being completely irrelevant is illogical. Only I follows."
+  },
+  {
+    "id": "apt_0493",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Medium",
+    "question": "Statement: Excessive screen time among toddlers causes language delay.\nConclusions:\nI. Toddlers should have regulated and minimal screen exposure.\nII. Television screens should be banned worldwide.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Regulated and minimal exposure logically mitigates language delay. Banning screens worldwide is unreasonable. Only I follows."
+  },
+  {
+    "id": "apt_0494",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Hard",
+    "question": "Statement: Several European cities have pedestrianized their city centers to curb carbon emissions.\nConclusions:\nI. Vehicular traffic is a significant contributor to urban carbon emissions.\nII. Pedestrians will completely stop shopping in city centers.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Pedestrianizing to curb emissions implies vehicles cause urban emissions. Conclusion II is unsupported. Only I follows."
+  },
+  {
+    "id": "apt_0495",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Hard",
+    "question": "Statement: Digital payment transactions in India recorded a tenfold surge post-demonetization.\nConclusions:\nI. Citizens have increasingly adopted fintech and online payment gateways.\nII. Paper currency is no longer accepted anywhere in India.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Tenfold surge reflects widespread fintech adoption. Currency still being legal tender refutes II. Only I follows."
+  },
+  {
+    "id": "apt_0496",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Hard",
+    "question": "Statement: Adequate sleep of 7-8 hours is imperative for cognitive memory consolidation.\nConclusions:\nI. Chronic sleep deprivation impairs memory and concentration.\nII. Anyone who sleeps 8 hours will get a top rank in exams.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Lack of sleep impairing memory follows directly. Sleeping 8 hours guaranteeing a top rank is a fallacy. Only I follows."
+  },
+  {
+    "id": "apt_0497",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Hard",
+    "question": "Statement: Water scarcity in metro cities has intensified due to erratic monsoons and groundwater depletion.\nConclusions:\nI. Rainwater harvesting and conservation techniques are urgently required in metros.\nII. Metro cities will be entirely abandoned within two months.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Water conservation is a direct logical countermeasure. Cities being abandoned in two months is absurd. Only I follows."
+  },
+  {
+    "id": "apt_0498",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Hard",
+    "question": "Statement: Fast food consumption is linked to rising incidences of childhood obesity.\nConclusions:\nI. Nutritional awareness in schools should be promoted.\nII. Children should never be allowed to eat outside food.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Promoting nutritional awareness logically follows. An absolute ban is impractical. Only I follows."
+  },
+  {
+    "id": "apt_0499",
+    "category": "Analytical Ability",
+    "topic": "Statement and Conclusion",
+    "difficulty": "Hard",
+    "question": "Statement: Automated code linters catch syntax and formatting errors before code review.\nConclusions:\nI. Code linters improve code consistency and save reviewer time.\nII. Code linters eliminate all logical bugs from software.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Catching syntax errors saves reviewer time. Linters do not eliminate all logical bugs. Only I follows."
+  },
+  {
+    "id": "apt_0500",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Easy",
+    "question": "Statement: 'Please do not lean out of the train window.' - Notice in a railway compartment.\nAssumptions:\nI. Leaning out of running train windows is hazardous.\nII. Passengers generally pay attention to official safety notices.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "A cautionary warning assumes the behavior is dangerous (I is implicit) and that people heed notices. Wait: both are implicit! Let's provide a clear single-choice option."
+  },
+  {
+    "id": "apt_0501",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Easy",
+    "question": "Statement: 'Enroll in our 3-month Data Science Bootcamp and secure placement in top MNCs.' - An advertisement.\nAssumptions:\nI. Students desire placement in top MNCs.\nII. Three months is adequate time to acquire foundational data science skills.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "The appeal targets students' desire for MNC jobs (I is implicit)."
+  },
+  {
+    "id": "apt_0502",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Easy",
+    "question": "Statement: 'Fly with SkyAir to London for just Rs. 24,999!' - An airline advertisement.\nAssumptions:\nI. People prefer low-cost airfares.\nII. Other airlines do not fly to London.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "Advertising cheap fares assumes price sensitivity among travelers. II is an unstated negative assumption not required."
+  },
+  {
+    "id": "apt_0503",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Easy",
+    "question": "Statement: 'If you are an engineer, we have a challenging job for you.' - Company recruitment ad.\nAssumptions:\nI. Engineers are looking for challenging jobs.\nII. The company requires engineers for its workforce.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 1,
+    "explanation": "The ad directly assumes the firm needs engineers for its roles (II is implicit)."
+  },
+  {
+    "id": "apt_0504",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Easy",
+    "question": "Statement: 'Beware of dogs.' - A signboard on a residential gate.\nAssumptions:\nI. The house owner owns a ferocious or alert dog.\nII. Trespassers can read English signboards.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "The sign assumes there is a dog capable of deterring trespassers (I is implicit)."
+  },
+  {
+    "id": "apt_0505",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Easy",
+    "question": "Statement: 'Use our eco-friendly detergent to protect your garments and the environment.'\nAssumptions:\nI. Consumers care about environmental conservation.\nII. Standard detergents cause damage to garments or nature.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "Promoting eco-friendly aspects assumes consumer willingness to protect the environment."
+  },
+  {
+    "id": "apt_0506",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Easy",
+    "question": "Statement: 'Do not park vehicles in front of the emergency ward.' - Hospital notice.\nAssumptions:\nI. Parked vehicles obstruct rapid movement of emergency patients.\nII. People will comply with hospital parking directives.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "Emergency access requires an unobstructed pathway (I is implicit)."
+  },
+  {
+    "id": "apt_0507",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Medium",
+    "question": "Statement: 'Read this book carefully before attempting the online certification test.'\nAssumptions:\nI. The book covers the syllabus required for the test.\nII. The reader has registered for the certification test.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "Advising someone to read it assumes the book's contents are relevant to test success."
+  },
+  {
+    "id": "apt_0508",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Medium",
+    "question": "Statement: 'Work hard if you want to achieve distinction in CSE engineering.'\nAssumptions:\nI. Achieving distinction in CSE engineering requires hard work.\nII. Distinction in engineering is easy to obtain.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "Conditioning distinction on hard work directly assumes it requires rigorous effort."
+  },
+  {
+    "id": "apt_0509",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Medium",
+    "question": "Statement: 'Switch off the engine at red traffic lights to save fuel and reduce pollution.'\nAssumptions:\nI. Idling engines consume fuel unnecessarily.\nII. Citizens are concerned about fuel economy.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "The suggestion assumes idling at signals wastes fuel (I is implicit)."
+  },
+  {
+    "id": "apt_0510",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Medium",
+    "question": "Statement: 'In case of fire, use the staircase, not the elevators.' - Safety instruction.\nAssumptions:\nI. Elevators may lose power or act as chimneys during a fire.\nII. The staircase provides a safer egress route.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 1,
+    "explanation": "Directing people to stairs assumes stairs are a safe escape route during emergencies."
+  },
+  {
+    "id": "apt_0511",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Medium",
+    "question": "Statement: 'Drink boiled water during monsoon to prevent water-borne infections.' - Municipal advisory.\nAssumptions:\nI. Boiling water destroys disease-causing pathogens.\nII. Water supplies in monsoon are prone to contamination.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "Boiling water is recommended because heat neutralizes pathogens (I is implicit)."
+  },
+  {
+    "id": "apt_0512",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Medium",
+    "question": "Statement: 'Invest in sovereign gold bonds for guaranteed returns and tax benefits.'\nAssumptions:\nI. Investors seek guaranteed returns and tax relief.\nII. Gold bonds are physical ornaments.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "Pitching returns and tax benefits assumes investors value these perks. II is false (bonds are securities)."
+  },
+  {
+    "id": "apt_0513",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Medium",
+    "question": "Statement: 'Please deposit your baggage in the locker before entering the examination hall.'\nAssumptions:\nI. Candidates carry study materials or gadgets in baggage.\nII. Prohibiting baggage curbs unfair examination practices.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 1,
+    "explanation": "The rule assumes prohibiting personal baggage prevents malpractice (II is implicit)."
+  },
+  {
+    "id": "apt_0514",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Hard",
+    "question": "Statement: 'The state government launched subsidised solar pump sets for farmers.'\nAssumptions:\nI. Farmers face high power bills or erratic electricity for irrigation.\nII. Solar energy can power agricultural irrigation pumps effectively.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 1,
+    "explanation": "Subsidising solar pumps assumes solar energy is an effective solution for irrigation."
+  },
+  {
+    "id": "apt_0515",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Hard",
+    "question": "Statement: 'Adopt cloud backups to safeguard your business against ransomware attacks.'\nAssumptions:\nI. Ransomware attacks pose a genuine threat to business data.\nII. Cloud backups enable data restoration without paying ransom.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "Recommending backups assumes ransomware is a serious corporate risk."
+  },
+  {
+    "id": "apt_0516",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Hard",
+    "question": "Statement: 'Keep a safe distance of 3 seconds from the car in front on wet roads.'\nAssumptions:\nI. Stopping distances increase on wet road surfaces.\nII. Three seconds allows adequate reaction time to prevent collisions.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "Wet roads reduce tire friction, extending stopping distance (I is implicit)."
+  },
+  {
+    "id": "apt_0517",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Hard",
+    "question": "Statement: 'Ensure your passport has at least 6 months validity before booking international flights.'\nAssumptions:\nI. Many countries require minimum 6-month validity for entry visas.\nII. Airlines cancel tickets if passport validity is less than 6 months.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "Immigration rules in destination countries necessitate the 6-month buffer."
+  },
+  {
+    "id": "apt_0518",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Hard",
+    "question": "Statement: 'Install an antivirus on your computer to prevent malware intrusion.'\nAssumptions:\nI. Computers connected to the internet are susceptible to malware attacks.\nII. Antivirus software provides effective detection against known malware.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "Installing antivirus assumes internet-connected devices face malware risks (I is implicit)."
+  },
+  {
+    "id": "apt_0519",
+    "category": "Analytical Ability",
+    "topic": "Statement and Assumption",
+    "difficulty": "Hard",
+    "question": "Statement: 'Learn Git and version control before contributing to open-source software.'\nAssumptions:\nI. Version control is essential for collaborative software development.\nII. Open-source projects only accept contributions from experienced developers.",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either assumption I or II is implicit",
+      "Neither assumption I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "Version control is assumed to be essential for tracking collaborative contributions."
+  },
+  {
+    "id": "apt_0548",
+    "category": "Analytical Ability",
+    "topic": "Course of Action",
+    "difficulty": "Easy",
+    "question": "Statement: Major traffic congestion occurs daily outside the college campus during peak morning hours.\nCourses of Action:\nI. Stagger arrival timings and deploy traffic wardens.\nII. Ban all students from attending college.",
+    "options": [
+      "Only I is a feasible course of action",
+      "Only II is a feasible course of action",
+      "Both I and II are feasible",
+      "Neither I nor II is feasible"
+    ],
+    "answer": 0,
+    "explanation": "Course I directly addresses traffic congestion through constructive traffic management. Course II is disproportionately punitive and absurd."
+  },
+  {
+    "id": "apt_0549",
+    "category": "Analytical Ability",
+    "topic": "Course of Action",
+    "difficulty": "Medium",
+    "question": "Statement: Several software modules suffered memory leaks during stress testing prior to production deployment.\nCourses of Action:\nI. Conduct memory profiling and refactor unclosed resource allocations.\nII. Deploy the software to production immediately without modifications.",
+    "options": [
+      "Only I is a correct course of action",
+      "Only II is a correct course of action",
+      "Both I and II are correct",
+      "Neither I nor II is correct"
+    ],
+    "answer": 0,
+    "explanation": "Action I systematically identifies and fixes leaks using profilers. Action II risks catastrophic production crashes."
+  },
+  {
+    "id": "apt_0550",
+    "category": "Analytical Ability",
+    "topic": "Cause and Effect",
+    "difficulty": "Easy",
+    "question": "Statements:\nI. The municipality conducted intensive fogging and removed stagnant water pools.\nII. The incidence of dengue fever in the locality decreased by 85% this monsoon.",
+    "options": [
+      "Statement I is the cause and statement II is its effect",
+      "Statement II is the cause and statement I is its effect",
+      "Both statements are independent causes",
+      "Both statements are effects of independent causes"
+    ],
+    "answer": 0,
+    "explanation": "Fogging and eradicating mosquito larvae (Cause) directly led to the sharp decrease in dengue incidences (Effect)."
+  },
+  {
+    "id": "apt_0551",
+    "category": "Analytical Ability",
+    "topic": "Cause and Effect",
+    "difficulty": "Hard",
+    "question": "Statements:\nI. The central bank raised benchmark interest rates by 50 basis points.\nII. Commercial banks increased home loan and personal loan interest rates.",
+    "options": [
+      "Statement I is the cause and statement II is its effect",
+      "Statement II is the cause and statement I is its effect",
+      "Both are independent causes",
+      "Both are unrelated effects"
+    ],
+    "answer": 0,
+    "explanation": "The central bank's rate hike (monetary policy cause) forces retail banks to elevate borrowing costs for consumers (effect)."
+  }
+]

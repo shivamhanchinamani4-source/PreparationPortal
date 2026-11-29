@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interview Preparation | PrepLaunch Portal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-brand">
+        <div class="brand-icon">P</div>
+        <div>Prep<span>Launch</span></div>
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">☰</button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="aptitude.html" class="nav-link">Aptitude</a>
+        <a href="technical.html" class="nav-link">Technical</a>
+        <a href="coding.html" class="nav-link">Coding</a>
+        <a href="interview.html" class="nav-link active">Interview</a>
+        <a href="companies.html" class="nav-link">Companies</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+      </div>
+
+      <div class="nav-auth" id="navAuth">
+        <!-- Dynamic -->
+      </div>
+    </div>
+  </nav>
+
+  <main style="flex: 1; padding: 2.5rem 0;">
+    <div class="container">
+
+      <!-- Header Banner -->
+      <div class="card" style="margin-bottom: 2rem; background: linear-gradient(135deg, #312e81, #4338ca); color: white; border: none; padding: 2rem;">
+        <span class="badge" style="background: rgba(255,255,255,0.15); color: #c7d2fe; margin-bottom: 0.5rem;">
+          HR, Behavioral & Technical Interview Mastery
+        </span>
+        <h1 style="font-size: 2rem; font-weight: 800; margin-bottom: 0.35rem;">
+          Campus Interview Question Archive
+        </h1>
+        <p style="color: #e0e7ff; font-size: 0.95rem;">
+          Curated answers using the STAR technique for HR rounds, paired with high-frequency technical questions across C, C++, Java, Python, DBMS, OS, Networks, and DSA.
+        </p>
+      </div>
+
+      <!-- Controls: Category Tabs, Search Bar, Bookmark Filter -->
+      <div class="card" style="margin-bottom: 2rem;">
+        <!-- Category Filters -->
+        <div class="tabs-header" style="margin-bottom: 1rem;">
+          <button class="tab-btn interview-tab-btn active" data-category="all">All Questions</button>
+          <button class="tab-btn interview-tab-btn" data-category="hr">🤝 HR & Behavioral</button>
+          <button class="tab-btn interview-tab-btn" data-category="technical">💡 Core Tech (OOP/Web)</button>
+          <button class="tab-btn interview-tab-btn" data-category="c_interview">⚡ C Programming</button>
+          <button class="tab-btn interview-tab-btn" data-category="cpp_interview">🧱 C++ & OOP</button>
+          <button class="tab-btn interview-tab-btn" data-category="java_interview">☕ Java</button>
+          <button class="tab-btn interview-tab-btn" data-category="python_interview">🐍 Python</button>
+          <button class="tab-btn interview-tab-btn" data-category="dbms_sql_interview">🗄️ DBMS & SQL</button>
+          <button class="tab-btn interview-tab-btn" data-category="os_cn_interview">🖥️ OS & Networks</button>
+          <button class="tab-btn interview-tab-btn" data-category="dsa_interview">🌳 DSA</button>
+        </div>
+
+        <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
+          <div style="flex: 1; min-width: 250px;">
+            <input type="text" id="searchInterview" class="form-control" placeholder="Search questions, keywords, concepts (e.g. STAR, ACID, vtable, deadlock)...">
+          </div>
+          <div>
+            <button class="btn btn-outline" id="btnFilterBookmarks">
+              ★ View Bookmarked Only
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Status Bar -->
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+        <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-main);">Interview Questions</h2>
+        <span class="badge badge-primary" id="interviewCountBadge">Loading...</span>
+      </div>
+
+      <!-- Accordion List -->
+      <div class="accordion" id="interviewQuestionsList">
+        <!-- Injected dynamically by interview.js -->
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="text-align: center; font-size: 0.825rem; color: var(--text-light);">
+      &copy; 2026 PrepLaunch Portal. Designed for Computer Science & Engineering Students.
+    </div>
+  </footer>
+
+  <script src="data/interview/interview_data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/interview.js"></script>
+</body>
+</html>

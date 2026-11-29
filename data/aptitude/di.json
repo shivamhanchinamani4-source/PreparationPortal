@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "apt_0360",
+    "category": "Data Interpretation",
+    "topic": "Tables",
+    "difficulty": "Easy",
+    "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhat was the total revenue of all four companies in 2021?",
+    "options": [
+      "500 Lakhs",
+      "550 Lakhs",
+      "580 Lakhs",
+      "600 Lakhs"
+    ],
+    "answer": 1,
+    "explanation": "Sum = 120 + 80 + 200 + 150 = 550 Lakhs."
+  },
+  {
+    "id": "apt_0361",
+    "category": "Data Interpretation",
+    "topic": "Tables",
+    "difficulty": "Easy",
+    "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhat was the percentage growth in Beta's revenue from 2021 to 2022?",
+    "options": [
+      "20%",
+      "25%",
+      "30%",
+      "35%"
+    ],
+    "answer": 1,
+    "explanation": "Growth = (100 - 80) / 80 * 100 = 20 / 80 * 100 = 25%."
+  },
+  {
+    "id": "apt_0362",
+    "category": "Data Interpretation",
+    "topic": "Tables",
+    "difficulty": "Easy",
+    "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhich company generated the highest total revenue over the three years?",
+    "options": [
+      "Alpha",
+      "Beta",
+      "Gamma",
+      "Delta"
+    ],
+    "answer": 2,
+    "explanation": "Gamma = 200 + 220 + 250 = 670 Lakhs, which is the highest."
+  },
+  {
+    "id": "apt_0363",
+    "category": "Data Interpretation",
+    "topic": "Tables",
+    "difficulty": "Easy",
+    "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhat is the average revenue of Delta over the three years?",
+    "options": [
+      "170 Lakhs",
+      "180 Lakhs",
+      "190 Lakhs",
+      "200 Lakhs"
+    ],
+    "answer": 1,
+    "explanation": "Average = (150 + 180 + 210) / 3 = 540 / 3 = 180 Lakhs."
+  },
+  {
+    "id": "apt_0364",
+    "category": "Data Interpretation",
+    "topic": "Tables",
+    "difficulty": "Easy",
+    "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhat is the ratio of Alpha's revenue in 2021 to Gamma's revenue in 2023?",
+    "options": [
+      "12:25",
+      "3:5",
+      "2:3",
+      "4:5"
+    ],
+    "answer": 0,
+    "explanation": "Ratio = 120 / 250 = 12 : 25."
+  },
+  {
+    "id": "apt_0365",
+    "category": "Data Interpretation",
+    "topic": "Tables",
+    "difficulty": "Easy",
+    "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhat is the difference between total revenue of Gamma and total revenue of Beta over 3 years?",
+    "options": [
+      "320 Lakhs",
+      "340 Lakhs",
+      "350 Lakhs",
+      "360 Lakhs"
+    ],
+    "answer": 2,
+    "explanation": "Gamma total = 670. Beta total = 80 + 100 + 140 = 320. Difference = 670 - 320 = 350 Lakhs."
+  },
+  {
+    "id": "apt_0366",
+    "category": "Data Interpretation",
+    "topic": "Tables",
+    "difficulty": "Medium",
+    "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhat was the percentage increase in total revenue of all four companies from 2021 to 2023?",
+    "options": [
+      "35.5%",
+      "41.8%",
+      "45.0%",
+      "50.0%"
+    ],
+    "answer": 1,
+    "explanation": "2021 total = 550. 2023 total = 180 + 140 + 250 + 210 = 780. Growth = (780 - 550)/550 * 100 = 230/550 * 100 \u2248 41.82%."
+  },
+  {
+    "id": "apt_0367",
+    "category": "Data Interpretation",
+    "topic": "Tables",
+    "difficulty": "Medium",
+    "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhich company had the highest percentage growth from 2021 to 2023?",
+    "options": [
+      "Alpha",
+      "Beta",
+      "Gamma",
+      "Delta"
+    ],
+    "answer": 1,
+    "explanation": "Alpha: 60/120 = 50%. Beta: (140-80)/80 = 75%. Gamma: 50/200 = 25%. Delta: 60/150 = 40%. Beta is highest at 75%."
+  },
+  {
+    "id": "apt_0368",
+    "category": "Data Interpretation",
+    "topic": "Tables",
+    "difficulty": "Medium",
+    "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nIn 2022, what percentage of total revenue was contributed by Gamma?",
+    "options": [
+      "30.5%",
+      "33.8%",
+      "35.2%",
+      "38.0%"
+    ],
+    "answer": 1,
+    "explanation": "2022 Total = 150 + 100 + 220 + 180 = 650. Gamma = 220. Share = (220/650) * 100 \u2248 33.85%."
+  },
+  {
+    "id": "apt_0369",
+    "category": "Data Interpretation",
+    "topic": "Tables",
+    "difficulty": "Medium",
+    "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nIf Alpha's revenue grows by the same percentage in 2024 as it did from 2022 to 2023, what will be its 2024 revenue?",
+    "options": [
+      "210 Lakhs",
+      "216 Lakhs",
+      "220 Lakhs",
+      "225 Lakhs"
+    ],
+    "answer": 1,
+    "explanation": "Growth 2022 to 2023 = (180 - 150)/150 = 20%. In 2024: 180 * 1.20 = 216 Lakhs."
+  },
+  {
+    "id": "apt_0370",
+    "category": "Data Interpretation",
+    "topic": "Tables",
+    "difficulty": "Medium",
+    "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhat is the ratio of average revenue of Beta to that of Gamma over the 3 years?",
+    "options": [
+      "32:67",
+      "16:33",
+      "35:68",
+      "1:2"
+    ],
+    "answer": 0,
+    "explanation": "Beta avg = 320/3. Gamma avg = 670/3. Ratio = 320:670 = 32:67."
+  },
+  {
+    "id": "apt_0371",
+    "category": "Data Interpretation",
+    "topic": "Tables",
+    "difficulty": "Medium",
+    "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nBy what percent is Delta's 2023 revenue higher than Beta's 2022 revenue?",
+    "options": [
+      "90%",
+      "100%",
+      "110%",
+      "120%"
+    ],
+    "answer": 2,
+    "explanation": "Delta 2023 = 210, Beta 2022 = 100. Percentage higher = (210 - 100) / 100 * 100 = 110%."
+  },
+  {
+    "id": "apt_0372",
+    "category": "Data Interpretation",
+    "topic": "Tables",
+    "difficulty": "Hard",
+    "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nIf expenses for Alpha, Beta, Gamma, Delta in 2023 were 60%, 70%, 50%, and 65% of revenue respectively, which company earned the highest profit in 2023?",
+    "options": [
+      "Alpha",
+      "Beta",
+      "Gamma",
+      "Delta"
+    ],
+    "answer": 2,
+    "explanation": "Profits: Alpha = 180*0.4 = 72; Beta = 140*0.3 = 42; Gamma = 250*0.5 = 125; Delta = 210*0.35 = 73.5. Gamma is highest."
+  },
+  {
+    "id": "apt_0373",
+    "category": "Data Interpretation",
+    "topic": "Tables",
+    "difficulty": "Hard",
+    "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhat was the overall compounded annual growth rate (CAGR approx) of Beta from 2021 (80 Lakhs) to 2023 (140 Lakhs)?",
+    "options": [
+      "28%",
+      "32.3%",
+      "35.5%",
+      "40%"
+    ],
+    "answer": 1,
+    "explanation": "CAGR = sqrt(140/80) - 1 = sqrt(1.75) - 1 \u2248 1.3228 - 1 = 32.3%."
+  },
+  {
+    "id": "apt_0374",
+    "category": "Data Interpretation",
+    "topic": "Tables",
+    "difficulty": "Hard",
+    "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nIf each company paid 25% corporate tax on profit (profit = 40% of revenue in 2023), find total tax paid by all four companies in 2023.",
+    "options": [
+      "78 Lakhs",
+      "80 Lakhs",
+      "82 Lakhs",
+      "85 Lakhs"
+    ],
+    "answer": 0,
+    "explanation": "Total 2023 revenue = 780. Total profit = 40% of 780 = 312. Tax = 25% of 312 = 78 Lakhs."
+  },
+  {
+    "id": "apt_0375",
+    "category": "Data Interpretation",
+    "topic": "Tables",
+    "difficulty": "Hard",
+    "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nSuppose Gamma's 2021 revenue was misreported as 200 Lakhs instead of 240 Lakhs. By how much would the 3-year average revenue of Gamma increase?",
+    "options": [
+      "10.00 Lakhs",
+      "13.33 Lakhs",
+      "15.00 Lakhs",
+      "16.67 Lakhs"
+    ],
+    "answer": 1,
+    "explanation": "Difference = 240 - 200 = 40 Lakhs. Increase in 3-year average = 40 / 3 \u2248 13.33 Lakhs."
+  },
+  {
+    "id": "apt_0376",
+    "category": "Data Interpretation",
+    "topic": "Bar Graphs",
+    "difficulty": "Easy",
+    "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nWhat was the total production of smartphones across all 5 years?",
+    "options": [
+      "300 thousand",
+      "330 thousand",
+      "350 thousand",
+      "360 thousand"
+    ],
+    "answer": 1,
+    "explanation": "Total = 40 + 60 + 50 + 80 + 100 = 330 thousand."
+  },
+  {
+    "id": "apt_0377",
+    "category": "Data Interpretation",
+    "topic": "Bar Graphs",
+    "difficulty": "Easy",
+    "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nWhat was the percentage increase in production from 2018 to 2019?",
+    "options": [
+      "40%",
+      "45%",
+      "50%",
+      "60%"
+    ],
+    "answer": 2,
+    "explanation": "Increase = (60 - 40)/40 * 100 = 50%."
+  },
+  {
+    "id": "apt_0378",
+    "category": "Data Interpretation",
+    "topic": "Bar Graphs",
+    "difficulty": "Easy",
+    "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nIn which year did production show a decline compared to previous year?",
+    "options": [
+      "2019",
+      "2020",
+      "2021",
+      "2022"
+    ],
+    "answer": 1,
+    "explanation": "Production dropped from 60 in 2019 to 50 in 2020."
+  },
+  {
+    "id": "apt_0379",
+    "category": "Data Interpretation",
+    "topic": "Bar Graphs",
+    "difficulty": "Easy",
+    "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nWhat is the average annual production from 2018 to 2022?",
+    "options": [
+      "62 thousand",
+      "66 thousand",
+      "70 thousand",
+      "72 thousand"
+    ],
+    "answer": 1,
+    "explanation": "Average = 330 / 5 = 66 thousand."
+  },
+  {
+    "id": "apt_0380",
+    "category": "Data Interpretation",
+    "topic": "Bar Graphs",
+    "difficulty": "Easy",
+    "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nWhat is the ratio of production in 2020 to production in 2022?",
+    "options": [
+      "1:2",
+      "2:3",
+      "3:5",
+      "4:5"
+    ],
+    "answer": 0,
+    "explanation": "Ratio = 50 / 100 = 1 : 2."
+  },
+  {
+    "id": "apt_0381",
+    "category": "Data Interpretation",
+    "topic": "Bar Graphs",
+    "difficulty": "Easy",
+    "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nProduction in 2021 was what percentage of the total 5-year production?",
+    "options": [
+      "22.5%",
+      "24.2%",
+      "26.0%",
+      "28.5%"
+    ],
+    "answer": 1,
+    "explanation": "Percentage = (80 / 330) * 100 \u2248 24.24%."
+  },
+  {
+    "id": "apt_0382",
+    "category": "Data Interpretation",
+    "topic": "Bar Graphs",
+    "difficulty": "Medium",
+    "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nWhat was the percentage increase in production from 2020 to 2021?",
+    "options": [
+      "50%",
+      "55%",
+      "60%",
+      "65%"
+    ],
+    "answer": 2,
+    "explanation": "Growth = (80 - 50)/50 * 100 = 30/50 * 100 = 60%."
+  },
+  {
+    "id": "apt_0383",
+    "category": "Data Interpretation",
+    "topic": "Bar Graphs",
+    "difficulty": "Medium",
+    "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nHow many years had production above the 5-year average?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Average is 66 thousand. Years with production > 66 are 2021 (80) and 2022 (100) -> 2 years."
+  },
+  {
+    "id": "apt_0384",
+    "category": "Data Interpretation",
+    "topic": "Bar Graphs",
+    "difficulty": "Medium",
+    "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nIf production cost per unit was Rs. 8000 in 2022, what was the total production cost in 2022?",
+    "options": [
+      "Rs. 60 Crores",
+      "Rs. 80 Crores",
+      "Rs. 100 Crores",
+      "Rs. 120 Crores"
+    ],
+    "answer": 1,
+    "explanation": "100,000 units * Rs. 8,000 = Rs. 80,00,00,000 = Rs. 80 Crores."
+  },
+  {
+    "id": "apt_0385",
+    "category": "Data Interpretation",
+    "topic": "Bar Graphs",
+    "difficulty": "Medium",
+    "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nWhat is the absolute difference in production between the peak year and the lowest year?",
+    "options": [
+      "40 thousand",
+      "50 thousand",
+      "60 thousand",
+      "70 thousand"
+    ],
+    "answer": 2,
+    "explanation": "Peak = 100 (2022), Lowest = 40 (2018). Difference = 100 - 40 = 60 thousand."
+  },
+  {
+    "id": "apt_0386",
+    "category": "Data Interpretation",
+    "topic": "Bar Graphs",
+    "difficulty": "Medium",
+    "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nIf the company exported 30% of its smartphones in 2021 and 40% in 2022, what was the total number of smartphones exported in these two years?",
+    "options": [
+      "56 thousand",
+      "60 thousand",
+      "64 thousand",
+      "68 thousand"
+    ],
+    "answer": 2,
+    "explanation": "2021: 30% of 80 = 24 thousand. 2022: 40% of 100 = 40 thousand. Total = 24 + 40 = 64 thousand."
+  },
+  {
+    "id": "apt_0387",
+    "category": "Data Interpretation",
+    "topic": "Bar Graphs",
+    "difficulty": "Medium",
+    "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nWhat was the ratio of total production in even years (2018, 2020, 2022) to odd years (2019, 2021)?",
+    "options": [
+      "19:14",
+      "10:7",
+      "18:13",
+      "15:11"
+    ],
+    "answer": 0,
+    "explanation": "Even years = 40 + 50 + 100 = 190. Odd years = 60 + 80 = 140. Ratio = 190:140 = 19:14."
+  },
+  {
+    "id": "apt_0388",
+    "category": "Data Interpretation",
+    "topic": "Bar Graphs",
+    "difficulty": "Hard",
+    "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nIf production in 2023 increases by 25% over 2022, but 5% of units are defective, how many non-defective units are produced in 2023?",
+    "options": [
+      "115.50 thousand",
+      "118.75 thousand",
+      "120.00 thousand",
+      "122.50 thousand"
+    ],
+    "answer": 1,
+    "explanation": "Total 2023 = 100 * 1.25 = 125 thousand. Non-defective = 125 * 0.95 = 118.75 thousand."
+  },
+  {
+    "id": "apt_0389",
+    "category": "Data Interpretation",
+    "topic": "Bar Graphs",
+    "difficulty": "Hard",
+    "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nIf the sale price per phone in 2018 was Rs. 12,000 and increased by 10% each year consecutively, what was the approximate sale price in 2020?",
+    "options": [
+      "Rs. 13,200",
+      "Rs. 14,520",
+      "Rs. 15,000",
+      "Rs. 15,972"
+    ],
+    "answer": 1,
+    "explanation": "2018 = 12,000. 2019 = 12,000 * 1.1 = 13,200. 2020 = 13,200 * 1.1 = 14,520."
+  },
+  {
+    "id": "apt_0390",
+    "category": "Data Interpretation",
+    "topic": "Bar Graphs",
+    "difficulty": "Hard",
+    "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nWhat was the compound annual growth rate (CAGR) of production from 2018 (40k) to 2022 (100k) over the 4-year period?",
+    "options": [
+      "22.5%",
+      "25.7%",
+      "28.0%",
+      "30.0%"
+    ],
+    "answer": 1,
+    "explanation": "CAGR = (100/40)^(1/4) - 1 = (2.5)^0.25 - 1 \u2248 1.2574 - 1 = 25.74%."
+  },
+  {
+    "id": "apt_0391",
+    "category": "Data Interpretation",
+    "topic": "Bar Graphs",
+    "difficulty": "Hard",
+    "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nIf in 2019 15% were model Pro, in 2020 20% were model Pro, and in 2021 25% were model Pro, what was total Pro production in those 3 years?",
+    "options": [
+      "35 thousand",
+      "37 thousand",
+      "39 thousand",
+      "42 thousand"
+    ],
+    "answer": 2,
+    "explanation": "2019: 0.15*60 = 9k; 2020: 0.20*50 = 10k; 2021: 0.25*80 = 20k. Total = 9 + 10 + 20 = 39 thousand."
+  },
+  {
+    "id": "apt_0392",
+    "category": "Data Interpretation",
+    "topic": "Pie Charts",
+    "difficulty": "Easy",
+    "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nHow much money does the family spend on Food each month?",
+    "options": [
+      "Rs. 15,000",
+      "Rs. 18,000",
+      "Rs. 20,000",
+      "Rs. 22,000"
+    ],
+    "answer": 1,
+    "explanation": "Food = 30% of 60,000 = Rs. 18,000."
+  },
+  {
+    "id": "apt_0393",
+    "category": "Data Interpretation",
+    "topic": "Pie Charts",
+    "difficulty": "Easy",
+    "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nWhat is the central angle corresponding to Education in the pie chart?",
+    "options": [
+      "45\u00b0",
+      "54\u00b0",
+      "60\u00b0",
+      "72\u00b0"
+    ],
+    "answer": 1,
+    "explanation": "Angle = (15 / 100) * 360\u00b0 = 54\u00b0."
+  },
+  {
+    "id": "apt_0394",
+    "category": "Data Interpretation",
+    "topic": "Pie Charts",
+    "difficulty": "Easy",
+    "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nWhat is the total amount saved by the family in one year?",
+    "options": [
+      "Rs. 1,20,000",
+      "Rs. 1,44,000",
+      "Rs. 1,50,000",
+      "Rs. 1,60,000"
+    ],
+    "answer": 1,
+    "explanation": "Monthly savings = 20% of 60,000 = Rs. 12,000. Annual savings = 12,000 * 12 = Rs. 1,44,000."
+  },
+  {
+    "id": "apt_0395",
+    "category": "Data Interpretation",
+    "topic": "Pie Charts",
+    "difficulty": "Easy",
+    "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nWhat is the ratio of expenditure on Rent to expenditure on Miscellaneous?",
+    "options": [
+      "5:2",
+      "3:1",
+      "2:1",
+      "4:1"
+    ],
+    "answer": 0,
+    "explanation": "Ratio = 25% : 10% = 5 : 2."
+  },
+  {
+    "id": "apt_0396",
+    "category": "Data Interpretation",
+    "topic": "Pie Charts",
+    "difficulty": "Easy",
+    "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nHow much more is spent on Food than on Rent per month?",
+    "options": [
+      "Rs. 2,000",
+      "Rs. 3,000",
+      "Rs. 4,000",
+      "Rs. 5,000"
+    ],
+    "answer": 1,
+    "explanation": "Food - Rent = (30% - 25%) = 5% of 60,000 = Rs. 3,000."
+  },
+  {
+    "id": "apt_0397",
+    "category": "Data Interpretation",
+    "topic": "Pie Charts",
+    "difficulty": "Easy",
+    "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nWhat is the central angle for Rent and Food combined?",
+    "options": [
+      "180\u00b0",
+      "198\u00b0",
+      "200\u00b0",
+      "210\u00b0"
+    ],
+    "answer": 1,
+    "explanation": "Combined % = 25% + 30% = 55%. Angle = 0.55 * 360\u00b0 = 198\u00b0."
+  },
+  {
+    "id": "apt_0398",
+    "category": "Data Interpretation",
+    "topic": "Pie Charts",
+    "difficulty": "Medium",
+    "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nBy what percent is the expenditure on Food greater than that on Education?",
+    "options": [
+      "50%",
+      "75%",
+      "100%",
+      "120%"
+    ],
+    "answer": 2,
+    "explanation": "Food = 30%, Education = 15%. Percent greater = (30 - 15) / 15 * 100 = 100%."
+  },
+  {
+    "id": "apt_0399",
+    "category": "Data Interpretation",
+    "topic": "Pie Charts",
+    "difficulty": "Medium",
+    "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nIf the family income increases by 20% and the savings percentage increases to 25%, what will be the new monthly savings?",
+    "options": [
+      "Rs. 16,000",
+      "Rs. 18,000",
+      "Rs. 20,000",
+      "Rs. 22,000"
+    ],
+    "answer": 1,
+    "explanation": "New income = 60,000 * 1.20 = Rs. 72,000. New savings = 25% of 72,000 = Rs. 18,000."
+  },
+  {
+    "id": "apt_0400",
+    "category": "Data Interpretation",
+    "topic": "Pie Charts",
+    "difficulty": "Medium",
+    "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nWhat fraction of total expenditure (excluding savings) is spent on Rent?",
+    "options": [
+      "5/16",
+      "5/12",
+      "1/4",
+      "3/8"
+    ],
+    "answer": 0,
+    "explanation": "Total expenditure excluding savings = 100% - 20% = 80%. Fraction for rent = 25 / 80 = 5 / 16."
+  },
+  {
+    "id": "apt_0401",
+    "category": "Data Interpretation",
+    "topic": "Pie Charts",
+    "difficulty": "Medium",
+    "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nIf Rs. 3,000 from Miscellaneous is shifted to Education, what will be the new central angle for Education?",
+    "options": [
+      "65\u00b0",
+      "70\u00b0",
+      "72\u00b0",
+      "75\u00b0"
+    ],
+    "answer": 2,
+    "explanation": "Original education = 15% of 60,000 = Rs. 9,000. New education = 9,000 + 3,000 = Rs. 12,000. New share = 12,000 / 60,000 = 20%. Angle = 20% of 360\u00b0 = 72\u00b0."
+  },
+  {
+    "id": "apt_0402",
+    "category": "Data Interpretation",
+    "topic": "Pie Charts",
+    "difficulty": "Medium",
+    "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nIf the family invests 60% of their savings in mutual funds, how much do they invest in mutual funds each month?",
+    "options": [
+      "Rs. 6,000",
+      "Rs. 7,200",
+      "Rs. 8,000",
+      "Rs. 8,400"
+    ],
+    "answer": 1,
+    "explanation": "Savings = Rs. 12,000. Mutual funds = 60% of 12,000 = Rs. 7,200."
+  },
+  {
+    "id": "apt_0403",
+    "category": "Data Interpretation",
+    "topic": "Pie Charts",
+    "difficulty": "Medium",
+    "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nWhat is the difference in central angles between Food and Miscellaneous?",
+    "options": [
+      "60\u00b0",
+      "72\u00b0",
+      "80\u00b0",
+      "90\u00b0"
+    ],
+    "answer": 1,
+    "explanation": "Difference in percentage = 30% - 10% = 20%. Angle = 20% of 360\u00b0 = 72\u00b0."
+  },
+  {
+    "id": "apt_0404",
+    "category": "Data Interpretation",
+    "topic": "Pie Charts",
+    "difficulty": "Hard",
+    "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nIf inflation causes Food cost to rise by 20% and Rent to rise by 10% without change in income, what percentage of income remains for other categories?",
+    "options": [
+      "35.0%",
+      "36.5%",
+      "38.0%",
+      "40.0%"
+    ],
+    "answer": 1,
+    "explanation": "New Food = 30% * 1.2 = 36%. New Rent = 25% * 1.1 = 27.5%. Combined = 63.5%. Remaining = 100% - 63.5% = 36.5%."
+  },
+  {
+    "id": "apt_0405",
+    "category": "Data Interpretation",
+    "topic": "Pie Charts",
+    "difficulty": "Hard",
+    "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nIf the family's annual savings earn 8% compound interest annually, what will the first year's savings of Rs. 1,44,000 grow to after 2 years?",
+    "options": [
+      "Rs. 1,65,542",
+      "Rs. 1,67,962",
+      "Rs. 1,70,000",
+      "Rs. 1,72,500"
+    ],
+    "answer": 1,
+    "explanation": "Amount = 144,000 * (1.08)^2 = 144,000 * 1.1664 = Rs. 1,67,961.60 \u2248 Rs. 1,67,962."
+  },
+  {
+    "id": "apt_0406",
+    "category": "Data Interpretation",
+    "topic": "Pie Charts",
+    "difficulty": "Hard",
+    "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nWhat is the ratio of total necessary expenses (Rent + Food) to discretionary/future allocations (Education + Savings)?",
+    "options": [
+      "11:7",
+      "10:7",
+      "12:7",
+      "11:8"
+    ],
+    "answer": 0,
+    "explanation": "Rent + Food = 25 + 30 = 55%. Education + Savings = 15 + 20 = 35%. Ratio = 55 : 35 = 11 : 7."
+  },
+  {
+    "id": "apt_0407",
+    "category": "Data Interpretation",
+    "topic": "Pie Charts",
+    "difficulty": "Hard",
+    "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nSuppose a special medical emergency takes 50% of monthly savings and 50% of miscellaneous for 3 months. How much emergency expense occurred in total?",
+    "options": [
+      "Rs. 24,000",
+      "Rs. 27,000",
+      "Rs. 30,000",
+      "Rs. 33,000"
+    ],
+    "answer": 1,
+    "explanation": "Per month: 50% of 12,000 = 6,000 (savings); 50% of 6,000 = 3,000 (misc). Monthly total = 9,000. Over 3 months = 9,000 * 3 = Rs. 27,000."
+  },
+  {
+    "id": "apt_0408",
+    "category": "Data Interpretation",
+    "topic": "Line Graphs",
+    "difficulty": "Easy",
+    "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nIn which month was the stock price the highest?",
+    "options": [
+      "Mar",
+      "Apr",
+      "May",
+      "Jun"
+    ],
+    "answer": 3,
+    "explanation": "June recorded the highest price at Rs. 600."
+  },
+  {
+    "id": "apt_0409",
+    "category": "Data Interpretation",
+    "topic": "Line Graphs",
+    "difficulty": "Easy",
+    "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nWhat was the absolute increase in stock price from Jan to Jun?",
+    "options": [
+      "Rs. 100",
+      "Rs. 120",
+      "Rs. 150",
+      "Rs. 180"
+    ],
+    "answer": 2,
+    "explanation": "Increase = 600 - 450 = Rs. 150."
+  },
+  {
+    "id": "apt_0410",
+    "category": "Data Interpretation",
+    "topic": "Line Graphs",
+    "difficulty": "Easy",
+    "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nIn which month did the stock price register a decrease compared to previous month?",
+    "options": [
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "answer": 2,
+    "explanation": "In April, stock price dropped from 520 to 500."
+  },
+  {
+    "id": "apt_0411",
+    "category": "Data Interpretation",
+    "topic": "Line Graphs",
+    "difficulty": "Easy",
+    "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nWhat was the percentage increase from Jan to Mar?",
+    "options": [
+      "12.5%",
+      "15.56%",
+      "18.2%",
+      "20.0%"
+    ],
+    "answer": 1,
+    "explanation": "Increase = (520 - 450) / 450 * 100 = 70 / 450 * 100 \u2248 15.56%."
+  },
+  {
+    "id": "apt_0412",
+    "category": "Data Interpretation",
+    "topic": "Line Graphs",
+    "difficulty": "Easy",
+    "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nWhat was the average stock price over the 6-month period?",
+    "options": [
+      "510 INR",
+      "516.67 INR",
+      "525 INR",
+      "530 INR"
+    ],
+    "answer": 1,
+    "explanation": "Sum = 450 + 480 + 520 + 500 + 550 + 600 = 3100. Average = 3100 / 6 \u2248 516.67 INR."
+  },
+  {
+    "id": "apt_0413",
+    "category": "Data Interpretation",
+    "topic": "Line Graphs",
+    "difficulty": "Easy",
+    "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nWhat is the ratio of the stock price in Feb to that in Jun?",
+    "options": [
+      "4:5",
+      "3:4",
+      "2:3",
+      "5:6"
+    ],
+    "answer": 0,
+    "explanation": "Ratio = 480 / 600 = 4 / 5."
+  },
+  {
+    "id": "apt_0414",
+    "category": "Data Interpretation",
+    "topic": "Line Graphs",
+    "difficulty": "Medium",
+    "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nWhat was the percentage decline in stock price from Mar to Apr?",
+    "options": [
+      "3.85%",
+      "4.00%",
+      "4.25%",
+      "5.00%"
+    ],
+    "answer": 0,
+    "explanation": "Decline = (520 - 500)/520 * 100 = 20 / 520 * 100 \u2248 3.85%."
+  },
+  {
+    "id": "apt_0415",
+    "category": "Data Interpretation",
+    "topic": "Line Graphs",
+    "difficulty": "Medium",
+    "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nWhat was the overall percentage return from Jan to Jun?",
+    "options": [
+      "25.0%",
+      "30.0%",
+      "33.33%",
+      "36.5%"
+    ],
+    "answer": 2,
+    "explanation": "Return = (600 - 450)/450 * 100 = 150/450 * 100 = 33.33%."
+  },
+  {
+    "id": "apt_0416",
+    "category": "Data Interpretation",
+    "topic": "Line Graphs",
+    "difficulty": "Medium",
+    "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nHow many months had a stock price above the 6-month average (516.67 INR)?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Months > 516.67 are Mar (520), May (550), Jun (600) -> 3 months."
+  },
+  {
+    "id": "apt_0417",
+    "category": "Data Interpretation",
+    "topic": "Line Graphs",
+    "difficulty": "Medium",
+    "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nAn investor bought 100 shares in Jan and sold them in Jun. What was his gross profit?",
+    "options": [
+      "Rs. 12,000",
+      "Rs. 15,000",
+      "Rs. 18,000",
+      "Rs. 20,000"
+    ],
+    "answer": 1,
+    "explanation": "Profit = 100 * (600 - 450) = 100 * 150 = Rs. 15,000."
+  },
+  {
+    "id": "apt_0418",
+    "category": "Data Interpretation",
+    "topic": "Line Graphs",
+    "difficulty": "Medium",
+    "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nIn which month-to-month interval was the maximum percentage growth recorded?",
+    "options": [
+      "Jan-Feb",
+      "Feb-Mar",
+      "Apr-May",
+      "May-Jun"
+    ],
+    "answer": 2,
+    "explanation": "Jan-Feb: 30/450=6.67%. Feb-Mar: 40/480=8.33%. Apr-May: 50/500=10.0%. May-Jun: 50/550=9.09%. Apr-May is highest at 10.0%."
+  },
+  {
+    "id": "apt_0419",
+    "category": "Data Interpretation",
+    "topic": "Line Graphs",
+    "difficulty": "Medium",
+    "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nWhat was the median stock price over the 6 months?",
+    "options": [
+      "505 INR",
+      "510 INR",
+      "515 INR",
+      "520 INR"
+    ],
+    "answer": 1,
+    "explanation": "Sorted prices: 450, 480, 500, 520, 550, 600. Median = (500 + 520) / 2 = 510 INR."
+  },
+  {
+    "id": "apt_0420",
+    "category": "Data Interpretation",
+    "topic": "Line Graphs",
+    "difficulty": "Hard",
+    "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nIf an investor invested Rs. 45,000 in Jan and sold at the end of May, what was his percentage profit?",
+    "options": [
+      "18.5%",
+      "20.0%",
+      "22.22%",
+      "25.0%"
+    ],
+    "answer": 2,
+    "explanation": "Shares bought = 45,000 / 450 = 100 shares. Value in May = 100 * 550 = Rs. 55,000. Profit % = (55,000 - 45,000) / 45,000 * 100 = 22.22%."
+  },
+  {
+    "id": "apt_0421",
+    "category": "Data Interpretation",
+    "topic": "Line Graphs",
+    "difficulty": "Hard",
+    "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nWhat was the average monthly rate of price increase from Jan to Jun?",
+    "options": [
+      "Rs. 25/month",
+      "Rs. 30/month",
+      "Rs. 35/month",
+      "Rs. 40/month"
+    ],
+    "answer": 1,
+    "explanation": "Total change over 5 monthly intervals = 600 - 450 = 150 INR. Average increase per month = 150 / 5 = Rs. 30/month."
+  },
+  {
+    "id": "apt_0422",
+    "category": "Data Interpretation",
+    "topic": "Line Graphs",
+    "difficulty": "Hard",
+    "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nIf broker charges 0.5% brokerage on buying in Jan and 0.5% on selling in Jun for 200 shares, find the net profit.",
+    "options": [
+      "Rs. 28,950",
+      "Rs. 29,200",
+      "Rs. 29,500",
+      "Rs. 29,750"
+    ],
+    "answer": 0,
+    "explanation": "Buy cost = 200 * 450 = 90,000; Brokerage = 450; Total buy = 90,450. Sell value = 200 * 600 = 120,000; Brokerage = 600; Net sell = 119,400. Net profit = 119,400 - 90,450 = Rs. 28,950."
+  },
+  {
+    "id": "apt_0423",
+    "category": "Data Interpretation",
+    "topic": "Line Graphs",
+    "difficulty": "Hard",
+    "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nAssuming linear projection from May to Jun (+50 INR) continues, what would be the projected price in Aug?",
+    "options": [
+      "650 INR",
+      "680 INR",
+      "700 INR",
+      "720 INR"
+    ],
+    "answer": 2,
+    "explanation": "Jun = 600. Jul = 600 + 50 = 650. Aug = 650 + 50 = 700 INR."
+  },
+  {
+    "id": "apt_0424",
+    "category": "Data Interpretation",
+    "topic": "Caselets",
+    "difficulty": "Easy",
+    "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nHow many students play only Cricket?",
+    "options": [
+      "350",
+      "400",
+      "450",
+      "500"
+    ],
+    "answer": 1,
+    "explanation": "Only Cricket = Total Cricket - Both = 600 - 200 = 400."
+  },
+  {
+    "id": "apt_0425",
+    "category": "Data Interpretation",
+    "topic": "Caselets",
+    "difficulty": "Easy",
+    "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nHow many students play only Football?",
+    "options": [
+      "150",
+      "200",
+      "250",
+      "300"
+    ],
+    "answer": 1,
+    "explanation": "Only Football = Total Football - Both = 400 - 200 = 200."
+  },
+  {
+    "id": "apt_0426",
+    "category": "Data Interpretation",
+    "topic": "Caselets",
+    "difficulty": "Easy",
+    "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nHow many students play at least one of the two sports?",
+    "options": [
+      "700",
+      "750",
+      "800",
+      "850"
+    ],
+    "answer": 2,
+    "explanation": "n(C \u222a F) = n(C) + n(F) - n(C \u2229 F) = 600 + 400 - 200 = 800."
+  },
+  {
+    "id": "apt_0427",
+    "category": "Data Interpretation",
+    "topic": "Caselets",
+    "difficulty": "Easy",
+    "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nHow many students play neither Cricket nor Football?",
+    "options": [
+      "100",
+      "150",
+      "200",
+      "250"
+    ],
+    "answer": 2,
+    "explanation": "Neither = Total students - n(C \u222a F) = 1000 - 800 = 200."
+  },
+  {
+    "id": "apt_0428",
+    "category": "Data Interpretation",
+    "topic": "Caselets",
+    "difficulty": "Easy",
+    "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nWhat is the ratio of students who play only Cricket to students who play only Football?",
+    "options": [
+      "2:1",
+      "3:2",
+      "4:3",
+      "5:3"
+    ],
+    "answer": 0,
+    "explanation": "Ratio = 400 : 200 = 2 : 1."
+  },
+  {
+    "id": "apt_0429",
+    "category": "Data Interpretation",
+    "topic": "Caselets",
+    "difficulty": "Easy",
+    "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nWhat percentage of the total student body plays both sports?",
+    "options": [
+      "15%",
+      "20%",
+      "25%",
+      "30%"
+    ],
+    "answer": 1,
+    "explanation": "Both = 200 / 1000 * 100 = 20%."
+  },
+  {
+    "id": "apt_0430",
+    "category": "Data Interpretation",
+    "topic": "Caselets",
+    "difficulty": "Medium",
+    "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nWhat percentage of Cricket players also play Football?",
+    "options": [
+      "25%",
+      "33.33%",
+      "40%",
+      "50%"
+    ],
+    "answer": 1,
+    "explanation": "Percentage = (200 / 600) * 100 = 33.33%."
+  },
+  {
+    "id": "apt_0431",
+    "category": "Data Interpretation",
+    "topic": "Caselets",
+    "difficulty": "Medium",
+    "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nWhat percentage of Football players also play Cricket?",
+    "options": [
+      "35%",
+      "40%",
+      "45%",
+      "50%"
+    ],
+    "answer": 3,
+    "explanation": "Percentage = (200 / 400) * 100 = 50%."
+  },
+  {
+    "id": "apt_0432",
+    "category": "Data Interpretation",
+    "topic": "Caselets",
+    "difficulty": "Medium",
+    "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nIf a student is chosen at random, what is the probability that he/she plays exactly one sport?",
+    "options": [
+      "0.4",
+      "0.5",
+      "0.6",
+      "0.7"
+    ],
+    "answer": 2,
+    "explanation": "Exactly one sport = Only Cricket (400) + Only Football (200) = 600. P = 600 / 1000 = 0.6."
+  },
+  {
+    "id": "apt_0433",
+    "category": "Data Interpretation",
+    "topic": "Caselets",
+    "difficulty": "Medium",
+    "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nWhat is the ratio of students playing at least one sport to those playing neither?",
+    "options": [
+      "3:1",
+      "4:1",
+      "5:2",
+      "7:2"
+    ],
+    "answer": 1,
+    "explanation": "At least one = 800, Neither = 200. Ratio = 800 : 200 = 4 : 1."
+  },
+  {
+    "id": "apt_0434",
+    "category": "Data Interpretation",
+    "topic": "Caselets",
+    "difficulty": "Medium",
+    "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nIf 60% of students who play neither sport are female, how many male students play neither sport?",
+    "options": [
+      "60",
+      "80",
+      "100",
+      "120"
+    ],
+    "answer": 1,
+    "explanation": "Neither = 200. Male = (100 - 60)% of 200 = 40% of 200 = 80."
+  },
+  {
+    "id": "apt_0435",
+    "category": "Data Interpretation",
+    "topic": "Caselets",
+    "difficulty": "Medium",
+    "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nIf 50 new students join the college and all of them play only Cricket, what is the new percentage of students playing only Cricket?",
+    "options": [
+      "40.5%",
+      "42.86%",
+      "45.0%",
+      "46.2%"
+    ],
+    "answer": 1,
+    "explanation": "New total students = 1050. Only cricket = 400 + 50 = 450. Percentage = (450 / 1050) * 100 \u2248 42.86%."
+  },
+  {
+    "id": "apt_0436",
+    "category": "Data Interpretation",
+    "topic": "Caselets",
+    "difficulty": "Hard",
+    "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nIf each Cricket player pays Rs. 500 sports fee and each Football player pays Rs. 600 sports fee (students playing both pay both), find total fees collected.",
+    "options": [
+      "Rs. 4,80,000",
+      "Rs. 5,00,000",
+      "Rs. 5,40,000",
+      "Rs. 5,60,000"
+    ],
+    "answer": 2,
+    "explanation": "Cricket fees = 600 * 500 = Rs. 300,000. Football fees = 400 * 600 = Rs. 240,000. Total = 300,000 + 240,000 = Rs. 5,40,000."
+  },
+  {
+    "id": "apt_0437",
+    "category": "Data Interpretation",
+    "topic": "Caselets",
+    "difficulty": "Hard",
+    "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nAmong students playing only Cricket, the ratio of boys to girls is 3:1. How many girls play only Cricket?",
+    "options": [
+      "80",
+      "100",
+      "120",
+      "150"
+    ],
+    "answer": 1,
+    "explanation": "Only Cricket = 400. Girls = (1/4) * 400 = 100."
+  },
+  {
+    "id": "apt_0438",
+    "category": "Data Interpretation",
+    "topic": "Caselets",
+    "difficulty": "Hard",
+    "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nIf 25% of students playing only Football drop the sport, how many students now play only Football?",
+    "options": [
+      "130",
+      "140",
+      "150",
+      "160"
+    ],
+    "answer": 2,
+    "explanation": "Only Football = 200. After 25% drop: 200 * 0.75 = 150."
+  },
+  {
+    "id": "apt_0439",
+    "category": "Data Interpretation",
+    "topic": "Caselets",
+    "difficulty": "Hard",
+    "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nIf college introduces Basketball and all 200 students who played neither sport start playing Basketball, what fraction of the college plays Basketball?",
+    "options": [
+      "1/6",
+      "1/5",
+      "1/4",
+      "1/3"
+    ],
+    "answer": 1,
+    "explanation": "Fraction = 200 / 1000 = 1 / 5."
+  },
+  {
+    "id": "apt_0544",
+    "category": "Data Interpretation",
+    "topic": "Radar and Web Charts",
+    "difficulty": "Easy",
+    "question": "Data Table: Employee Skill Ratings (out of 10) in 4 technical competencies:\nCandidate | Coding | System Design | Problem Solving | Communication\nAman      |    9   |       7       |        8        |       6\nBhavna    |    7   |       9       |        8        |       8\nChetan    |    8   |       6       |        9        |       7\n\nWhich candidate achieved the highest aggregate score across all four competencies?",
+    "options": [
+      "Aman",
+      "Bhavna",
+      "Chetan",
+      "Aman and Bhavna tied"
+    ],
+    "answer": 1,
+    "explanation": "Aman = 9+7+8+6 = 30. Bhavna = 7+9+8+8 = 32. Chetan = 8+6+9+7 = 30. Bhavna is highest with 32."
+  },
+  {
+    "id": "apt_0545",
+    "category": "Data Interpretation",
+    "topic": "Radar and Web Charts",
+    "difficulty": "Medium",
+    "question": "Data Table: Employee Skill Ratings (out of 10) in 4 technical competencies:\nCandidate | Coding | System Design | Problem Solving | Communication\nAman      |    9   |       7       |        8        |       6\nBhavna    |    7   |       9       |        8        |       8\nChetan    |    8   |       6       |        9        |       7\n\nWhat is Bhavna's average rating percentage across all four competencies (out of 10)?",
+    "options": [
+      "75%",
+      "80%",
+      "82.5%",
+      "85%"
+    ],
+    "answer": 1,
+    "explanation": "Bhavna's total = 32 out of 40. Average % = (32 / 40) * 100 = 80%."
+  },
+  {
+    "id": "apt_0546",
+    "category": "Data Interpretation",
+    "topic": "Missing Data Tables",
+    "difficulty": "Medium",
+    "question": "Missing Data Context: Sales of laptops (in units) across 3 quarters:\nBrand | Q1  | Q2  | Q3  | Total\nDell  | 120 | [X] | 150 | 410\nHP    | 140 | 160 | [Y] | 480\n\nFind the missing value [X] for Dell's Q2 sales.",
+    "options": [
+      "130",
+      "140",
+      "150",
+      "160"
+    ],
+    "answer": 1,
+    "explanation": "120 + X + 150 = 410 => X = 410 - 270 = 140 units."
+  },
+  {
+    "id": "apt_0547",
+    "category": "Data Interpretation",
+    "topic": "Missing Data Tables",
+    "difficulty": "Hard",
+    "question": "Missing Data Context: Sales of laptops (in units) across 3 quarters:\nBrand | Q1  | Q2  | Q3  | Total\nDell  | 120 | [X] | 150 | 410\nHP    | 140 | 160 | [Y] | 480\n\nWhat is the ratio of Dell's Q2 sales [X] to HP's Q3 sales [Y]?",
+    "options": [
+      "7:9",
+      "1:1",
+      "9:7",
+      "4:5"
+    ],
+    "answer": 0,
+    "explanation": "X = 140. For HP: 140 + 160 + Y = 480 => Y = 480 - 300 = 180. Ratio X:Y = 140:180 = 7:9."
+  }
+]

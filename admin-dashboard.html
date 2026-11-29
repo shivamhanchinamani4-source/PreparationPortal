@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Management Console | PrepLaunch Portal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    .admin-header-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: rgba(37, 99, 235, 0.1);
+      color: var(--primary);
+      padding: 0.25rem 0.65rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .stat-card-admin {
+      background: var(--bg-card);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+    .stat-card-admin .stat-title {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .stat-card-admin .stat-value {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .stat-card-admin .stat-sub {
+      font-size: 0.75rem;
+      color: var(--text-light);
+    }
+
+    /* Modal styles */
+    .admin-modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 1rem;
+    }
+    .admin-modal-overlay.active {
+      display: flex;
+    }
+    .admin-modal {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      max-width: 720px;
+      width: 100%;
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border-color);
+      overflow: hidden;
+      animation: modalFadeIn 0.2s ease-out;
+    }
+    @keyframes modalFadeIn {
+      from { opacity: 0; transform: scale(0.96); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .admin-modal-header {
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #f8fafc;
+    }
+    .admin-modal-body {
+      padding: 1.5rem;
+      overflow-y: auto;
+    }
+    .admin-modal-footer {
+      padding: 1rem 1.5rem;
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      justify-content: flex-end;
+      background: #f8fafc;
+    }
+  </style>
+</head>
+<body style="min-height: 100vh; display: flex; flex-direction: column; background: var(--bg-main);">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="admin-dashboard.html" class="nav-brand">
+        <div class="brand-icon" style="background: var(--primary);">👑</div>
+        <div>PrepLaunch <span>Admin</span></div>
+      </a>
+      <div class="nav-auth" id="navAuth">
+        <button class="btn btn-sm btn-secondary" onclick="logoutAdmin()">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Container -->
+  <main class="container" style="flex: 1; padding: 2rem 1.25rem;">
+
+    <!-- Top Banner -->
+    <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+          <span class="admin-header-badge">Management Console</span>
+          <span id="adminNameDisplay" style="font-size: 0.85rem; color: var(--text-muted);">Signed in as Administrator</span>
+        </div>
+        <h1 style="font-size: 1.75rem; font-weight: 800; color: var(--text-main); margin: 0;">Portal Overview & Student Management</h1>
+      </div>
+      <div>
+        <button class="btn btn-sm btn-outline" onclick="loadDashboardData()" id="refreshBtn">
+          🔄 Refresh Metrics
+        </button>
+      </div>
+    </div>
+
+    <!-- Alert / Status Banner -->
+    <div id="adminStatusAlert" class="alert" style="display: none; margin-bottom: 1.5rem;"></div>
+
+    <!-- Overview Stats Grid -->
+    <div style="margin-bottom: 2.5rem;">
+      <h2 style="font-size: 1.15rem; font-weight: 700; color: var(--text-main); margin-bottom: 1rem;">
+        📊 Platform Overview Metrics
+      </h2>
+      <div id="statsLoading" style="text-align: center; padding: 2rem; color: var(--text-muted);">
+        <div class="spinner" style="margin: 0 auto 0.75rem;"></div>
+        <p>Loading platform metrics from database...</p>
+      </div>
+      <div id="statsGrid" style="display: none; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem;">
+        <!-- Registered Students -->
+        <div class="stat-card-admin">
+          <div class="stat-title">Registered Students</div>
+          <div class="stat-value" id="statStudents">-</div>
+          <div class="stat-sub">Active placement candidates</div>
+        </div>
+        <!-- Aptitude Questions -->
+        <div class="stat-card-admin">
+          <div class="stat-title">Aptitude Questions</div>
+          <div class="stat-value" id="statAptitudeQuestions">-</div>
+          <div class="stat-sub">Across 5 standard categories</div>
+        </div>
+        <!-- Technical Questions -->
+        <div class="stat-card-admin">
+          <div class="stat-title">Technical Questions</div>
+          <div class="stat-value" id="statTechnicalQuestions">-</div>
+          <div class="stat-sub">Across 13 engineering branches</div>
+        </div>
+        <!-- Coding Problems -->
+        <div class="stat-card-admin">
+          <div class="stat-title">Coding Problems</div>
+          <div class="stat-value" id="statCodingProblems">-</div>
+          <div class="stat-sub">Curated DSA challenges</div>
+        </div>
+        <!-- Total Tests Completed -->
+        <div class="stat-card-admin">
+          <div class="stat-title">Total Tests & Submissions</div>
+          <div class="stat-value" id="statTotalTests">-</div>
+          <div class="stat-sub">Aptitude, Tech & Coding</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Students Directory & Search -->
+    <div class="card" style="padding: 1.5rem; margin-bottom: 2.5rem;">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem;">
+        <div>
+          <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-main); margin: 0 0 0.25rem 0;">
+            🎓 Registered Students Directory
+          </h2>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">
+            Search and view performance metrics for registered student candidates
+          </p>
+        </div>
+        <!-- Search and Filter Controls -->
+        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; max-width: 480px; width: 100%;">
+          <input type="text" id="studentSearchInput" class="form-control" placeholder="Search by name or email..." style="flex: 1; min-width: 180px;" onkeydown="if(event.key === 'Enter') handleSearch()">
+          <button class="btn btn-primary btn-sm" onclick="handleSearch()">Search</button>
+          <button class="btn btn-secondary btn-sm" onclick="resetSearch()">Reset</button>
+        </div>
+      </div>
+
+      <!-- Students Table State: Loading -->
+      <div id="studentsLoading" style="text-align: center; padding: 3rem 1rem; color: var(--text-muted);">
+        <div class="spinner" style="margin: 0 auto 0.75rem;"></div>
+        <p>Fetching registered students...</p>
+      </div>
+
+      <!-- Students Table State: Empty -->
+      <div id="studentsEmpty" style="display: none; text-align: center; padding: 3rem 1rem;">
+        <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">🔍</div>
+        <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.25rem;">No Students Found</h3>
+        <p style="font-size: 0.85rem; color: var(--text-muted);">No student records matched your search query or filter.</p>
+      </div>
+
+      <!-- Students Table Container -->
+      <div id="studentsTableContainer" style="display: none; overflow-x: auto;">
+        <table class="table" style="width: 100%; text-align: left; border-collapse: collapse;">
+          <thead>
+            <tr style="border-bottom: 2px solid var(--border-color); color: var(--text-muted); font-size: 0.8rem; text-transform: uppercase;">
+              <th style="padding: 0.75rem 1rem;">Student</th>
+              <th style="padding: 0.75rem 1rem;">Branch</th>
+              <th style="padding: 0.75rem 1rem;">Graduation</th>
+              <th style="padding: 0.75rem 1rem;">College</th>
+              <th style="padding: 0.75rem 1rem;">Registered</th>
+              <th style="padding: 0.75rem 1rem; text-align: right;">Action</th>
+            </tr>
+          </thead>
+          <tbody id="studentsTableBody">
+            <!-- Populated dynamically -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Pagination Controls -->
+      <div id="paginationContainer" style="display: none; justify-content: space-between; align-items: center; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border-color); flex-wrap: wrap; gap: 0.75rem;">
+        <div id="paginationInfo" style="font-size: 0.85rem; color: var(--text-muted);">
+          Showing 1 - 10 of 25 students
+        </div>
+        <div style="display: flex; gap: 0.5rem;">
+          <button id="prevPageBtn" class="btn btn-sm btn-secondary" onclick="changePage(-1)" disabled>
+            &larr; Previous
+          </button>
+          <button id="nextPageBtn" class="btn btn-sm btn-secondary" onclick="changePage(1)" disabled>
+            Next &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Student Details Modal -->
+  <div class="admin-modal-overlay" id="studentDetailModal">
+    <div class="admin-modal">
+      <div class="admin-modal-header">
+        <div>
+          <h3 id="modalStudentName" style="font-size: 1.25rem; font-weight: 700; color: var(--text-main); margin: 0;">
+            Student Profile
+          </h3>
+          <span id="modalStudentEmail" style="font-size: 0.85rem; color: var(--text-muted);"></span>
+        </div>
+        <button class="btn btn-sm btn-outline" onclick="closeStudentModal()" style="border: none; font-size: 1.25rem; line-height: 1; padding: 0.25rem 0.5rem;">&times;</button>
+      </div>
+
+      <div class="admin-modal-body" id="modalStudentBody">
+        <!-- Dynamic content will load here -->
+      </div>
+
+      <div class="admin-modal-footer">
+        <button class="btn btn-secondary btn-sm" onclick="closeStudentModal()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer" style="padding: 1.5rem 0; margin-top: auto;">
+    <div class="container" style="text-align: center; font-size: 0.825rem; color: var(--text-light);">
+      &copy; 2026 PrepLaunch Portal. Protected Management Console.
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/admin-dashboard.js"></script>
+</body>
+</html>

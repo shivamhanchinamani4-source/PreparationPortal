@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coding Practice | PrepLaunch Portal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-brand">
+        <div class="brand-icon">P</div>
+        <div>Prep<span>Launch</span></div>
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">☰</button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="aptitude.html" class="nav-link">Aptitude</a>
+        <a href="technical.html" class="nav-link">Technical</a>
+        <a href="coding.html" class="nav-link active">Coding</a>
+        <a href="interview.html" class="nav-link">Interview</a>
+        <a href="companies.html" class="nav-link">Companies</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+      </div>
+
+      <div class="nav-auth" id="navAuth">
+        <!-- Dynamic -->
+      </div>
+    </div>
+  </nav>
+
+  <main style="flex: 1; padding: 2.5rem 0;">
+    <div class="container">
+
+      <!-- Header Banner -->
+      <div class="card" style="margin-bottom: 2rem; background: linear-gradient(135deg, #0f172a, #1e293b); color: white; border: none; padding: 2rem;">
+        <span class="badge" style="background: rgba(255,255,255,0.15); color: #38bdf8; margin-bottom: 0.5rem;">
+          Live Coding Problem Explorer & Technical Practice
+        </span>
+        <h1 style="font-size: 2rem; font-weight: 800; margin-bottom: 0.35rem;">
+          Campus Placement Coding Challenges
+        </h1>
+        <p style="color: #cbd5e1; font-size: 0.95rem;">
+          Solve algorithmic and data structure problems with multi-language execution in C, C++, Java, and Python.
+        </p>
+      </div>
+
+      <!-- Top-Level Navigation Tabs -->
+      <div style="display: flex; gap: 1rem; margin-bottom: 2rem;">
+        <button class="btn btn-primary" id="tabLiveProblems" onclick="switchCodingMode('live')">
+          💻 Live Coding Problems
+        </button>
+        <button class="btn btn-secondary" id="tabSubjectMcqs" onclick="switchCodingMode('mcqs')">
+          📝 Core Language MCQs
+        </button>
+      </div>
+
+      <!-- ============================================================== -->
+      <!-- VIEW 1: LIVE CODING PROBLEM EXPLORER (PRIMARY)                 -->
+      <!-- ============================================================== -->
+      <section id="liveCodingSection">
+        <!-- Search and Filter Control Panel -->
+        <div class="card" style="margin-bottom: 1.5rem; background: var(--bg-card);">
+          <div style="margin-bottom: 1.25rem;">
+            <label for="codingSearchInput" class="form-label" style="font-weight: 600; color: var(--text-main); margin-bottom: 0.5rem; display: block;">
+              Search Problems
+            </label>
+            <input
+              type="text"
+              id="codingSearchInput"
+              class="form-control"
+              placeholder="🔍 Search problems by title, topic, or keyword (e.g. Two Sum, Subarray, Palindrome)..."
+              oninput="handleSearchInput()"
+            >
+          </div>
+
+          <div class="form-row" style="align-items: flex-end; gap: 1rem;">
+            <div class="form-group" style="flex: 1; margin-bottom: 0;">
+              <label for="filterDifficulty" class="form-label" style="font-size: 0.85rem; font-weight: 600;">Difficulty</label>
+              <select id="filterDifficulty" class="form-control" onchange="handleFilterChange()">
+                <option value="all">All Difficulties</option>
+                <option value="Easy">Easy</option>
+                <option value="Medium">Medium</option>
+                <option value="Hard">Hard</option>
+              </select>
+            </div>
+
+            <div class="form-group" style="flex: 1; margin-bottom: 0;">
+              <label for="filterTopic" class="form-label" style="font-size: 0.85rem; font-weight: 600;">Topic</label>
+              <select id="filterTopic" class="form-control" onchange="handleFilterChange()">
+                <option value="all">All Topics</option>
+              </select>
+            </div>
+
+            <div class="form-group" style="flex: 1; margin-bottom: 0;">
+              <label for="filterLanguage" class="form-label" style="font-size: 0.85rem; font-weight: 600;">Language</label>
+              <select id="filterLanguage" class="form-control" onchange="handleFilterChange()">
+                <option value="all">All Languages</option>
+                <option value="c">C</option>
+                <option value="cpp">C++</option>
+                <option value="java">Java</option>
+                <option value="python">Python</option>
+              </select>
+            </div>
+
+            <div>
+              <button class="btn btn-outline" id="btnResetFilters" onclick="resetFilters()" style="white-space: nowrap;">
+                🔄 Reset Filters
+              </button>
+            </div>
+          </div>
+
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 1.25rem; padding-top: 0.75rem; border-top: 1px solid var(--border-color); font-size: 0.85rem; flex-wrap: wrap; gap: 0.5rem;">
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+              <span id="problemCountBadge" class="badge badge-primary">Loading problems...</span>
+              <span id="activeFiltersSummary" style="color: var(--text-muted);"></span>
+            </div>
+            <div style="color: var(--text-muted); font-size: 0.8rem;">
+              🔒 Backed by Isolated Execution Sandbox
+            </div>
+          </div>
+        </div>
+
+        <!-- Problems Cards Container -->
+        <div id="problemsListContainer">
+          <!-- Dynamically populated by js/coding.js -->
+        </div>
+      </section>
+
+      <!-- ============================================================== -->
+      <!-- VIEW 3: LIVE CODING WORKSPACE & EDITOR                         -->
+      <!-- ============================================================== -->
+      <section id="codingWorkspaceSection" style="display: none;">
+        <!-- Top bar with Back Button & Breadcrumbs -->
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 0.75rem;">
+          <button class="btn btn-sm btn-outline" onclick="exitWorkspace()" style="display: flex; align-items: center; gap: 0.4rem;">
+            <span>&larr;</span> <span>Back to Problems</span>
+          </button>
+
+          <div style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+            <span class="badge" id="workspaceHeaderDifficulty">Easy</span>
+            <span style="font-weight: 700; color: var(--text-main); font-size: 1.15rem;" id="workspaceHeaderTitle">Problem Title</span>
+          </div>
+        </div>
+
+        <!-- Dynamic Workspace Content (Loaded via GET /api/coding/problems/:id) -->
+        <div id="workspaceContent">
+          <!-- Populated by js/coding.js -->
+        </div>
+      </section>
+
+      <!-- ============================================================== -->
+      <!-- VIEW 2: CORE LANGUAGE MCQS (PRESERVED)                        -->
+      <!-- ============================================================== -->
+      <section id="subjectMcqsSection" style="display: none;">
+        <!-- Subject Selection Tabs -->
+        <div class="tabs-header" id="codingSubjectTabs">
+          <button class="tab-btn coding-subject-tab active" data-subject="c_programming">⚡ C Programming</button>
+          <button class="tab-btn coding-subject-tab" data-subject="cpp">🧱 C++ & OOP</button>
+          <button class="tab-btn coding-subject-tab" data-subject="java">☕ Java</button>
+          <button class="tab-btn coding-subject-tab" data-subject="python">🐍 Python</button>
+          <button class="tab-btn coding-subject-tab" data-subject="dbms">🗄️ DBMS</button>
+          <button class="tab-btn coding-subject-tab" data-subject="cse_subjects">💻 Core CSE (OS/CN/DSA)</button>
+          <button class="tab-btn coding-subject-tab" data-subject="sql_practice">📊 SQL Practice</button>
+        </div>
+
+        <!-- Active Subject Info Bar -->
+        <div class="card" style="margin-bottom: 2rem; background: var(--bg-subtle);">
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+            <div>
+              <h2 style="font-size: 1.5rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.25rem;" id="subjectTitle">
+                C Programming
+              </h2>
+              <p style="font-size: 0.9rem; color: var(--text-muted);" id="subjectDescription">
+                Foundational procedural programming, memory management, pointers, and structs.
+              </p>
+            </div>
+            <div style="display: flex; gap: 0.75rem;">
+              <span class="badge badge-primary" id="subjectMcqCount">15 MCQs</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subject MCQs List -->
+        <div id="codingMcqsList">
+          <!-- Injected dynamically by coding.js -->
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Problem Selected Modal / Phase 2.3 Bridge -->
+  <div class="modal-overlay" id="problemSelectedModal">
+    <div class="modal-box" style="max-width: 600px;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
+        <div>
+          <span class="badge" id="modalProblemDifficulty">Easy</span>
+          <span class="badge" style="background: var(--bg-subtle); color: var(--text-muted); margin-left: 0.35rem;" id="modalProblemCategory">Algorithms</span>
+          <h2 style="font-size: 1.45rem; font-weight: 800; color: var(--text-main); margin-top: 0.5rem;" id="modalProblemTitle">
+            Two Sum
+          </h2>
+        </div>
+        <button class="btn btn-sm btn-outline" onclick="closeProblemModal()" style="border: none; font-size: 1.2rem; cursor: pointer;">✕</button>
+      </div>
+
+      <div style="background: var(--bg-subtle); padding: 1rem; border-radius: var(--radius-md); margin-bottom: 1.25rem; font-size: 0.9rem; line-height: 1.6;">
+        <strong style="color: var(--text-main); display: block; margin-bottom: 0.25rem;">Problem Overview:</strong>
+        <p id="modalProblemDesc" style="color: var(--text-muted); margin: 0;"></p>
+      </div>
+
+      <div style="margin-bottom: 1.25rem; font-size: 0.85rem;">
+        <div style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.5rem;">
+          <strong style="color: var(--text-main);">Topic:</strong>
+          <span id="modalProblemTopic" style="color: var(--primary); font-weight: 600;"></span>
+        </div>
+        <div style="display: flex; gap: 0.5rem; align-items: center;">
+          <strong style="color: var(--text-main);">Supported Languages:</strong>
+          <span id="modalProblemLanguages"></span>
+        </div>
+      </div>
+
+      <div style="background: #ecfdf5; border-left: 4px solid var(--success); padding: 0.85rem 1rem; border-radius: var(--radius-sm); margin-bottom: 1.5rem; font-size: 0.85rem; color: #065f46;">
+        <strong>✅ Problem Selected:</strong> Problem ID stored in session. Ready for Phase 2.3 problem-solving workspace and remote code execution.
+      </div>
+
+      <div style="display: flex; justify-content: flex-end; gap: 0.75rem;">
+        <button class="btn btn-secondary" onclick="closeProblemModal()">Close</button>
+        <button class="btn btn-primary" onclick="proceedToWorkspace()">Select & Proceed &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container" style="text-align: center; font-size: 0.825rem; color: var(--text-light);">
+      &copy; 2026 PrepLaunch Portal. Designed for Computer Science & Engineering Students.
+    </div>
+  </footer>
+
+  <!-- Coding Subject Data Scripts -->
+  <script src="data/coding/c_programming.js"></script>
+  <script src="data/coding/cpp.js"></script>
+  <script src="data/coding/java.js"></script>
+  <script src="data/coding/python.js"></script>
+  <script src="data/coding/dbms.js"></script>
+  <script src="data/coding/cse_subjects.js"></script>
+  <script src="data/coding/sql_practice.js"></script>
+  <script src="data/coding/index.js"></script>
+
+  <!-- Application Logic -->
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/coding.js"></script>
+</body>
+</html>

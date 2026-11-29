@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Login | PrepLaunch Portal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-brand">
+        <div class="brand-icon">P</div>
+        <div>Prep<span>Launch</span></div>
+      </a>
+      <div class="nav-auth" id="navAuth">
+        <a href="register.html" class="btn btn-sm btn-primary">Sign Up</a>
+      </div>
+    </div>
+  </nav>
+
+  <main style="flex: 1; display: flex; align-items: center; justify-content: center; padding: 3rem 1.25rem;">
+    <div class="card" style="max-width: 440px; width: 100%; box-shadow: var(--shadow-lg);">
+      <div style="text-align: center; margin-bottom: 2rem;">
+        <div class="brand-icon" style="width: 3rem; height: 3rem; margin: 0 auto 1rem; font-size: 1.35rem;">P</div>
+        <h2 style="font-size: 1.65rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.35rem;">Student Login</h2>
+        <p style="font-size: 0.875rem; color: var(--text-muted);">Access your placement practice, tests, and resume</p>
+      </div>
+
+      <form id="loginForm" onsubmit="handleLogin(event)">
+        <div class="form-group">
+          <label class="form-label" for="loginEmail">Student Email Address</label>
+          <input type="email" id="loginEmail" class="form-control" placeholder="name@college.edu" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" class="form-control" placeholder="••••••••" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem; padding: 0.75rem;">
+          Sign In to Portal &rarr;
+        </button>
+
+        <div style="text-align: center; margin: 1.25rem 0; position: relative;">
+          <hr style="border: none; border-top: 1px solid var(--border-color);">
+          <span style="position: absolute; top: -10px; left: 50%; transform: translateX(-50%); background: white; padding: 0 0.75rem; font-size: 0.8rem; color: var(--text-light);">OR</span>
+        </div>
+
+        <button type="button" class="btn btn-secondary" onclick="fillDemoAccount()" style="width: 100%;">
+          ⚡ 1-Click Demo Account (Rahul Sharma)
+        </button>
+      </form>
+
+      <div style="text-align: center; margin-top: 1.5rem; font-size: 0.875rem; color: var(--text-muted);">
+        Don't have an account yet? <a href="register.html" style="font-weight: 600;">Sign up here</a>
+      </div>
+
+      <div style="text-align: center; margin-top: 1.25rem; padding-top: 1rem; border-top: 1px dashed var(--border-color); font-size: 0.8rem; color: var(--text-light);">
+        Portal Administrator or Staff? <a href="admin-login.html" style="font-weight: 500; color: var(--text-muted);">Admin Portal &rarr;</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" style="padding: 1.5rem 0;">
+    <div class="container" style="text-align: center; font-size: 0.825rem; color: var(--text-light);">
+      &copy; 2026 PrepLaunch Portal. Designed for Computer Science & Engineering Students.
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

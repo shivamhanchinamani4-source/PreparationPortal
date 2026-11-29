@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Branch Technical Preparation | PrepLaunch</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* Technical Assessment Specific Styles */
+    .tech-option-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      padding: 1rem 1.15rem;
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-md);
+      background: var(--bg-card);
+      cursor: pointer;
+      transition: var(--transition);
+      margin-bottom: 0.75rem;
+      user-select: none;
+    }
+    .tech-option-label:hover {
+      border-color: var(--primary);
+      background: var(--primary-light);
+    }
+    .tech-option-label.selected {
+      border-color: var(--primary);
+      background: #eff6ff;
+      box-shadow: 0 0 0 1px var(--primary);
+    }
+    .tech-option-radio {
+      margin-top: 0.2rem;
+      accent-color: var(--primary);
+      width: 1.15rem;
+      height: 1.15rem;
+      cursor: pointer;
+    }
+    .tech-opt-key {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.6rem;
+      height: 1.6rem;
+      border-radius: var(--radius-sm);
+      background: var(--bg-subtle);
+      font-weight: 700;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+    .tech-option-label.selected .tech-opt-key {
+      background: var(--primary);
+      color: white;
+    }
+    .tech-q-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+    .tech-q-card.answered {
+      border-left: 4px solid var(--primary);
+    }
+    .tech-review-correct {
+      border-color: #10b981 !important;
+      background: #ecfdf5 !important;
+    }
+    .tech-review-wrong {
+      border-color: #ef4444 !important;
+      background: #fef2f2 !important;
+    }
+    .tech-explanation-box {
+      background: #f8fafc;
+      border-left: 4px solid var(--primary);
+      padding: 1rem 1.25rem;
+      border-radius: var(--radius-sm);
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+    .sticky-submit-bar {
+      position: sticky;
+      bottom: 1.5rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 1rem 1.5rem;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      z-index: 50;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-brand">
+        <div class="brand-icon">P</div>
+        <div>Prep<span>Launch</span></div>
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">☰</button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="aptitude.html" class="nav-link">Aptitude</a>
+        <a href="technical.html" class="nav-link active">Technical</a>
+        <a href="coding.html" class="nav-link">Coding</a>
+        <a href="interview.html" class="nav-link">Interview</a>
+        <a href="companies.html" class="nav-link">Companies</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+      </div>
+
+      <div class="nav-auth" id="navAuth">
+        <!-- Dynamic via main.js -->
+      </div>
+    </div>
+  </nav>
+
+  <main style="flex: 1; padding: 2.5rem 0;">
+    <div class="container">
+
+      <!-- Hero Header Banner -->
+      <div class="card" style="margin-bottom: 2rem; background: linear-gradient(135deg, #0f172a, #1e3a8a); color: white; border: none; padding: 2rem;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem;">
+          <div>
+            <span class="badge" style="background: rgba(255,255,255,0.18); color: #bfdbfe; margin-bottom: 0.5rem;" id="heroBranchBadge">
+              Branch-Specific Assessment
+            </span>
+            <h1 style="font-size: 2rem; font-weight: 800; margin-bottom: 0.35rem;" id="heroTitle">
+              Technical Assessment & Mastery
+            </h1>
+            <p style="color: #93c5fd; font-size: 0.95rem; max-width: 750px; margin: 0;" id="heroSubtitle">
+              Curated branch-specific technical test based on your engineering discipline. Verified questions across core domains with authoritative server-side scoring.
+            </p>
+          </div>
+          <div id="heroActionSlot">
+            <button class="btn btn-secondary" onclick="switchTechnicalView('history')" style="background: rgba(255,255,255,0.15); color: white; border-color: rgba(255,255,255,0.3);">
+              📜 View Test History
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mode Navigation Tabs: Take Assessment vs Past History -->
+      <div style="display: flex; gap: 0.75rem; margin-bottom: 1.75rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.5rem;" id="technicalTabNav">
+        <button class="tab-btn active" id="tabTakeTest" onclick="switchTechnicalView('assessment')" style="padding: 0.65rem 1.25rem; font-weight: 700; border-radius: var(--radius-md);">
+          📝 Live Assessment (10 Qs)
+        </button>
+        <button class="tab-btn" id="tabViewHistory" onclick="switchTechnicalView('history')" style="padding: 0.65rem 1.25rem; font-weight: 700; border-radius: var(--radius-md);">
+          📜 Assessment History & Scores
+        </button>
+      </div>
+
+      <!-- ============================================================== -->
+      <!-- VIEW 1: AUTHENTICATION REQUIRED STATE                          -->
+      <!-- ============================================================== -->
+      <section id="authRequiredSection" style="display: none;">
+        <div class="card" style="text-align: center; padding: 3rem 1.5rem; max-width: 600px; margin: 0 auto;">
+          <div class="feature-icon-wrapper icon-blue" style="width: 3.5rem; height: 3.5rem; font-size: 1.75rem; margin: 0 auto 1.25rem;">🔒</div>
+          <h2 style="font-size: 1.5rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.5rem;">
+            Sign In to Access Your Technical Test
+          </h2>
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.75rem;">
+            Technical assessments are personalized strictly to your registered engineering branch. Please sign in or register to load your branch questions.
+          </p>
+          <div style="display: flex; justify-content: center; gap: 1rem;">
+            <a href="login.html" class="btn btn-primary">Sign In to Account</a>
+            <a href="register.html" class="btn btn-outline">Register New Student</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================== -->
+      <!-- VIEW 2: LOADING STATE                                          -->
+      <!-- ============================================================== -->
+      <section id="loadingSection" style="display: none;">
+        <div class="card" style="text-align: center; padding: 4rem 1.5rem;">
+          <div class="spinner" style="margin-bottom: 1.25rem;"></div>
+          <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.35rem;">
+            Loading Technical Assessment...
+          </h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem;" id="loadingStatusText">
+            Fetching 10 branch-specific technical questions from authoritative question bank...
+          </p>
+        </div>
+      </section>
+
+      <!-- ============================================================== -->
+      <!-- VIEW 3: ERROR STATE                                            -->
+      <!-- ============================================================== -->
+      <section id="errorSection" style="display: none;">
+        <div class="card" style="text-align: center; padding: 3rem 1.5rem; max-width: 650px; margin: 0 auto;">
+          <div class="feature-icon-wrapper icon-red" style="width: 3.5rem; height: 3.5rem; font-size: 1.75rem; margin: 0 auto 1.25rem; background: #fee2e2; color: #ef4444;">⚠️</div>
+          <h2 style="font-size: 1.4rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.5rem;">
+            Unable to Load Assessment
+          </h2>
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;" id="errorMessageText">
+            An error occurred while connecting to the technical question service.
+          </p>
+          <button class="btn btn-primary" onclick="loadTechnicalAssessment()">Try Again</button>
+        </div>
+      </section>
+
+      <!-- ============================================================== -->
+      <!-- VIEW 4: ASSESSMENT ACTIVE STATE                                -->
+      <!-- ============================================================== -->
+      <section id="assessmentSection" style="display: none;">
+        <!-- Assessment Meta Bar -->
+        <div class="card" style="margin-bottom: 1.5rem; padding: 1rem 1.5rem;">
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+            <div style="display: flex; align-items: center; gap: 1rem;">
+              <span class="badge badge-primary" id="metaBranchBadge" style="font-size: 0.85rem; padding: 0.4rem 0.8rem;">Branch: CSE</span>
+              <span style="font-size: 0.9rem; font-weight: 600; color: var(--text-main);" id="metaSubjectCoverage">Core Engineering Syllabus</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 1rem;">
+              <span style="font-size: 0.9rem; color: var(--text-muted);">
+                Progress: <strong id="progressAnsweredCount" style="color: var(--primary);">0</strong> / <span id="progressTotalCount">10</span> Answered
+              </span>
+              <div style="width: 120px; height: 8px; background: var(--bg-subtle); border-radius: var(--radius-full); overflow: hidden;">
+                <div id="progressBarFill" style="width: 0%; height: 100%; background: var(--primary); transition: width 0.3s ease;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Questions Container (10 Questions Injected Dynamically) -->
+        <div id="questionsContainer">
+          <!-- Injected by js/technical.js -->
+        </div>
+
+        <!-- Sticky Submit Bar -->
+        <div class="sticky-submit-bar" id="stickySubmitBar">
+          <div>
+            <div style="font-size: 0.85rem; color: var(--text-muted);">Assessment Status</div>
+            <div style="font-weight: 700; color: var(--text-main);" id="submitBarStatus">
+              0 of 10 questions answered
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.75rem;">
+            <button class="btn btn-outline" onclick="resetActiveAnswers()">Clear All</button>
+            <button class="btn btn-primary" id="btnSubmitTest" onclick="submitAssessment()">
+              Submit Assessment &rarr;
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================== -->
+      <!-- VIEW 5: RESULT & DETAILED REVIEW STATE                         -->
+      <!-- ============================================================== -->
+      <section id="resultSection" style="display: none;">
+        <!-- Score Overview Card -->
+        <div class="card" style="margin-bottom: 2rem; border-top: 5px solid var(--primary);">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 1.5rem;">
+            <div>
+              <span class="badge badge-success" id="resultStatusBadge">Assessment Completed</span>
+              <h2 style="font-size: 1.75rem; font-weight: 800; color: var(--text-main); margin-top: 0.35rem;">
+                Technical Evaluation Report
+              </h2>
+              <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;" id="resultBranchSub">
+                Branch: Computer Science & Engineering
+              </p>
+            </div>
+            <div>
+              <button class="btn btn-primary" onclick="retakeAssessment()">
+                🔄 Retake Assessment
+              </button>
+            </div>
+          </div>
+
+          <!-- Score Metrics Grid -->
+          <div class="grid-4" style="margin-bottom: 1.5rem;">
+            <!-- Metric 1: Final Score -->
+            <div class="card" style="background: var(--bg-subtle); border: 1px solid var(--border-color); text-align: center; padding: 1.25rem;">
+              <div style="font-size: 0.8rem; font-weight: 600; color: var(--text-muted); margin-bottom: 0.25rem;">FINAL SCORE</div>
+              <div style="font-size: 2.25rem; font-weight: 800; color: var(--primary);" id="resScoreText">0 / 10</div>
+              <div style="font-size: 0.75rem; color: var(--text-muted);">Authoritative Score</div>
+            </div>
+
+            <!-- Metric 2: Percentage -->
+            <div class="card" style="background: var(--bg-subtle); border: 1px solid var(--border-color); text-align: center; padding: 1.25rem;">
+              <div style="font-size: 0.8rem; font-weight: 600; color: var(--text-muted); margin-bottom: 0.25rem;">ACCURACY</div>
+              <div style="font-size: 2.25rem; font-weight: 800; color: #10b981;" id="resAccuracyText">0%</div>
+              <div style="font-size: 0.75rem; color: var(--text-muted);">Performance Tier</div>
+            </div>
+
+            <!-- Metric 3: Correct -->
+            <div class="card" style="background: var(--bg-subtle); border: 1px solid var(--border-color); text-align: center; padding: 1.25rem;">
+              <div style="font-size: 0.8rem; font-weight: 600; color: var(--text-muted); margin-bottom: 0.25rem;">CORRECT</div>
+              <div style="font-size: 2.25rem; font-weight: 800; color: #10b981;" id="resCorrectText">0</div>
+              <div style="font-size: 0.75rem; color: var(--text-muted);">Questions Mastered</div>
+            </div>
+
+            <!-- Metric 4: Incorrect / Missed -->
+            <div class="card" style="background: var(--bg-subtle); border: 1px solid var(--border-color); text-align: center; padding: 1.25rem;">
+              <div style="font-size: 0.8rem; font-weight: 600; color: var(--text-muted); margin-bottom: 0.25rem;">INCORRECT</div>
+              <div style="font-size: 2.25rem; font-weight: 800; color: #ef4444;" id="resIncorrectText">0</div>
+              <div style="font-size: 0.75rem; color: var(--text-muted);">Areas for Review</div>
+            </div>
+          </div>
+
+          <div style="background: #eff6ff; border-left: 4px solid var(--primary); padding: 0.85rem 1rem; border-radius: var(--radius-sm); font-size: 0.875rem; color: #1e3a8a;">
+            <strong>ℹ️ Authoritative Review:</strong> The questions below show your selected answers alongside correct solutions and step-by-step technical explanations evaluated directly by the server.
+          </div>
+        </div>
+
+        <!-- Section Title -->
+        <h3 style="font-size: 1.35rem; font-weight: 800; color: var(--text-main); margin-bottom: 1rem;">
+          Detailed Question-by-Question Review
+        </h3>
+
+        <!-- Detailed Review Items Container -->
+        <div id="reviewDetailsContainer">
+          <!-- Injected dynamically by js/technical.js -->
+        </div>
+
+        <!-- Bottom Actions -->
+        <div style="text-align: center; margin-top: 2rem;">
+          <button class="btn btn-primary" onclick="retakeAssessment()">
+            🔄 Practice Again (Fresh 10 Questions)
+          </button>
+          <button class="btn btn-secondary" onclick="switchTechnicalView('history')" style="margin-left: 0.75rem;">
+            📜 View All Past Attempts
+          </button>
+          <a href="dashboard.html" class="btn btn-outline" style="margin-left: 0.75rem;">
+            Go to Student Dashboard &rarr;
+          </a>
+        </div>
+      </section>
+
+      <!-- ============================================================== -->
+      <!-- VIEW 6: TEST HISTORY SECTION                                  -->
+      <!-- ============================================================== -->
+      <section id="historySection" style="display: none;">
+        <div class="card" style="margin-bottom: 1.5rem;">
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.25rem;">
+            <div>
+              <h3 style="font-size: 1.2rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.2rem;">
+                📜 Past Technical Assessment History
+              </h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">
+                All verified assessment attempts and evaluations recorded for your account
+              </p>
+            </div>
+            <button class="btn btn-sm btn-primary" onclick="switchTechnicalView('assessment')">
+              + Take New Assessment &rarr;
+            </button>
+          </div>
+
+          <div id="techHistoryContainer">
+            <!-- Dynamically populated by js/technical.js -->
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="text-align: center; font-size: 0.825rem; color: var(--text-light);">
+      &copy; 2026 PrepLaunch Portal. Branch Technical Preparation Engine.
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/technical.js"></script>
+</body>
+</html>

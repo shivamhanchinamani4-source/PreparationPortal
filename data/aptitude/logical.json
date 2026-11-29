@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "apt_0145",
+    "category": "Logical Reasoning",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Find the next number in the series: 3, 7, 15, 31, 63, ?",
+    "options": [
+      "124",
+      "127",
+      "128",
+      "131"
+    ],
+    "answer": 1,
+    "explanation": "Pattern: Multiply by 2 and add 1. 63 * 2 + 1 = 127."
+  },
+  {
+    "id": "apt_0146",
+    "category": "Logical Reasoning",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Complete the series: 4, 9, 16, 25, 36, ?",
+    "options": [
+      "45",
+      "47",
+      "49",
+      "51"
+    ],
+    "answer": 2,
+    "explanation": "Series of squares: 2^2, 3^2, 4^2, 5^2, 6^2, 7^2 = 49."
+  },
+  {
+    "id": "apt_0147",
+    "category": "Logical Reasoning",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "What comes next: 2, 3, 5, 7, 11, 13, ?",
+    "options": [
+      "15",
+      "17",
+      "19",
+      "21"
+    ],
+    "answer": 1,
+    "explanation": "Series of consecutive prime numbers. Next prime is 17."
+  },
+  {
+    "id": "apt_0148",
+    "category": "Logical Reasoning",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Find missing term: 10, 18, 28, 40, 54, 70, ?",
+    "options": [
+      "85",
+      "88",
+      "90",
+      "92"
+    ],
+    "answer": 1,
+    "explanation": "Differences: +8, +10, +12, +14, +16, +18. 70 + 18 = 88."
+  },
+  {
+    "id": "apt_0149",
+    "category": "Logical Reasoning",
+    "topic": "Number Series",
+    "difficulty": "Medium",
+    "question": "Find the wrong number in the series: 1, 8, 27, 64, 124, 216",
+    "options": [
+      "27",
+      "64",
+      "124",
+      "216"
+    ],
+    "answer": 2,
+    "explanation": "Series of cubes: 1^3, 2^3, 3^3, 4^3, 5^3=125, 6^3=216. 124 is wrong; it should be 125."
+  },
+  {
+    "id": "apt_0150",
+    "category": "Logical Reasoning",
+    "topic": "Number Series",
+    "difficulty": "Medium",
+    "question": "Identify the next number: 2, 6, 12, 20, 30, 42, ?",
+    "options": [
+      "52",
+      "54",
+      "56",
+      "60"
+    ],
+    "answer": 2,
+    "explanation": "Pattern: 1*2, 2*3, 3*4, 4*5, 5*6, 6*7, 7*8 = 56."
+  },
+  {
+    "id": "apt_0151",
+    "category": "Logical Reasoning",
+    "topic": "Number Series",
+    "difficulty": "Medium",
+    "question": "What comes next in: 6, 11, 21, 36, 56, ?",
+    "options": [
+      "79",
+      "81",
+      "84",
+      "86"
+    ],
+    "answer": 1,
+    "explanation": "Differences: +5, +10, +15, +20, +25. 56 + 25 = 81."
+  },
+  {
+    "id": "apt_0152",
+    "category": "Logical Reasoning",
+    "topic": "Number Series",
+    "difficulty": "Medium",
+    "question": "Find the next term: 1, 2, 6, 24, 120, ?",
+    "options": [
+      "600",
+      "720",
+      "840",
+      "960"
+    ],
+    "answer": 1,
+    "explanation": "Factorial series: 1!, 2!, 3!, 4!, 5!, 6! = 720."
+  },
+  {
+    "id": "apt_0153",
+    "category": "Logical Reasoning",
+    "topic": "Number Series",
+    "difficulty": "Hard",
+    "question": "Find the next number: 8, 14, 26, 50, 98, ?",
+    "options": [
+      "190",
+      "194",
+      "196",
+      "202"
+    ],
+    "answer": 1,
+    "explanation": "Pattern: *2 - 2. 8*2-2=14, 14*2-2=26, 26*2-2=50, 50*2-2=98, 98*2-2 = 194."
+  },
+  {
+    "id": "apt_0154",
+    "category": "Logical Reasoning",
+    "topic": "Number Series",
+    "difficulty": "Hard",
+    "question": "Complete the series: 7, 26, 63, 124, 215, ?",
+    "options": [
+      "340",
+      "342",
+      "343",
+      "344"
+    ],
+    "answer": 1,
+    "explanation": "Pattern: n^3 - 1. 2^3-1=7, 3^3-1=26, 4^3-1=63, 5^3-1=124, 6^3-1=215, 7^3-1 = 343 - 1 = 342."
+  },
+  {
+    "id": "apt_0155",
+    "category": "Logical Reasoning",
+    "topic": "Number Series",
+    "difficulty": "Hard",
+    "question": "What comes next: 0, 6, 24, 60, 120, 210, ?",
+    "options": [
+      "290",
+      "336",
+      "340",
+      "350"
+    ],
+    "answer": 1,
+    "explanation": "Pattern: n^3 - n. 1^3-1=0, 2^3-2=6, 3^3-3=24, 4^3-4=60, 5^3-5=120, 6^3-6=210, 7^3-7 = 343 - 7 = 336."
+  },
+  {
+    "id": "apt_0156",
+    "category": "Logical Reasoning",
+    "topic": "Alphabet Series",
+    "difficulty": "Easy",
+    "question": "Find the next letter in the series: A, C, E, G, I, ?",
+    "options": [
+      "J",
+      "K",
+      "L",
+      "M"
+    ],
+    "answer": 1,
+    "explanation": "Skipping one letter (+2): A(1), C(3), E(5), G(7), I(9), K(11)."
+  },
+  {
+    "id": "apt_0157",
+    "category": "Logical Reasoning",
+    "topic": "Alphabet Series",
+    "difficulty": "Easy",
+    "question": "What comes next: Z, X, V, T, R, ?",
+    "options": [
+      "N",
+      "O",
+      "P",
+      "Q"
+    ],
+    "answer": 2,
+    "explanation": "Decreasing by 2 letters: Z(26), X(24), V(22), T(20), R(18), P(16)."
+  },
+  {
+    "id": "apt_0158",
+    "category": "Logical Reasoning",
+    "topic": "Alphabet Series",
+    "difficulty": "Easy",
+    "question": "Complete the series: B, E, H, K, N, ?",
+    "options": [
+      "P",
+      "Q",
+      "R",
+      "S"
+    ],
+    "answer": 1,
+    "explanation": "Pattern: +3 letters. B(2) + 3 = E(5), +3 = H(8), +3 = K(11), +3 = N(14), +3 = Q(17)."
+  },
+  {
+    "id": "apt_0159",
+    "category": "Logical Reasoning",
+    "topic": "Alphabet Series",
+    "difficulty": "Easy",
+    "question": "Find missing term: AZ, BY, CX, DW, ?",
+    "options": [
+      "ET",
+      "EV",
+      "EU",
+      "ES"
+    ],
+    "answer": 1,
+    "explanation": "Pairs of opposite letters: A-Z, B-Y, C-X, D-W, E-V."
+  },
+  {
+    "id": "apt_0160",
+    "category": "Logical Reasoning",
+    "topic": "Alphabet Series",
+    "difficulty": "Medium",
+    "question": "Find the next group: SCD, TEF, UGH, ?",
+    "options": [
+      "VIJ",
+      "VJI",
+      "WKL",
+      "WJK"
+    ],
+    "answer": 0,
+    "explanation": "First letters: S, T, U, V. Second letters: C, E, G, I (+2). Third letters: D, F, H, J (+2). Result = VIJ."
+  },
+  {
+    "id": "apt_0161",
+    "category": "Logical Reasoning",
+    "topic": "Alphabet Series",
+    "difficulty": "Medium",
+    "question": "Complete the series: FAG, GAF, HAI, IAH, ?",
+    "options": [
+      "JAK",
+      "KAJ",
+      "JAI",
+      "HAL"
+    ],
+    "answer": 0,
+    "explanation": "Alternating pattern where middle letter is A, and first and third letters interchange and increase: F-G, G-F, H-I, I-H, J-K (JAK)."
+  },
+  {
+    "id": "apt_0162",
+    "category": "Logical Reasoning",
+    "topic": "Alphabet Series",
+    "difficulty": "Medium",
+    "question": "Find the missing term: QAR, RAS, SAT, TAU, ?",
+    "options": [
+      "UAV",
+      "UAT",
+      "VAS",
+      "VAU"
+    ],
+    "answer": 0,
+    "explanation": "First letters: Q, R, S, T, U. Middle: A throughout. Last: R, S, T, U, V. Result = UAV."
+  },
+  {
+    "id": "apt_0163",
+    "category": "Logical Reasoning",
+    "topic": "Alphabet Series",
+    "difficulty": "Medium",
+    "question": "What comes next: C, F, J, O, U, ?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "Differences: C(3) to F(6) = +3; F(6) to J(10) = +4; J(10) to O(15) = +5; O(15) to U(21) = +6; U(21) + 7 = 28 -> B(2)."
+  },
+  {
+    "id": "apt_0164",
+    "category": "Logical Reasoning",
+    "topic": "Alphabet Series",
+    "difficulty": "Hard",
+    "question": "Complete the letter repeating series: a _ b a _ b _ b _ a _ b",
+    "options": [
+      "b b a a b",
+      "b a a b a",
+      "a b b a b",
+      "b a b a b"
+    ],
+    "answer": 1,
+    "explanation": "Substituting 'b a a b a' yields: a b b a / a b b a / a b b a (repeated block abba)."
+  },
+  {
+    "id": "apt_0165",
+    "category": "Logical Reasoning",
+    "topic": "Alphabet Series",
+    "difficulty": "Hard",
+    "question": "Find the next term: PMT, OOS, NQR, MSQ, ?",
+    "options": [
+      "LUP",
+      "LTO",
+      "LVQ",
+      "KUP"
+    ],
+    "answer": 0,
+    "explanation": "First letters: P(-1)->O(-1)->N(-1)->M(-1)->L. Second letters: M(+2)->O(+2)->Q(+2)->S(+2)->U. Third letters: T(-1)->S(-1)->R(-1)->Q(-1)->P. Term is LUP."
+  },
+  {
+    "id": "apt_0166",
+    "category": "Logical Reasoning",
+    "topic": "Alphabet Series",
+    "difficulty": "Hard",
+    "question": "Complete the pattern: DHL, PTX, BFJ, ?",
+    "options": [
+      "NRV",
+      "CGK",
+      "KOS",
+      "RVZ"
+    ],
+    "answer": 0,
+    "explanation": "D(4), H(8), L(12) [+4]. P(16), T(20), X(24) [+4]. B(2), F(6), J(10) [+4]. Next starts at J+4 = N(14), R(18), V(22). Result = NRV."
+  },
+  {
+    "id": "apt_0167",
+    "category": "Logical Reasoning",
+    "topic": "Coding and Decoding",
+    "difficulty": "Easy",
+    "question": "If CAT is coded as 3120, how is DOG coded?",
+    "options": [
+      "4157",
+      "4158",
+      "4147",
+      "5168"
+    ],
+    "answer": 0,
+    "explanation": "Letters are replaced by their alphabetical positions: D=4, O=15, G=7 -> 4157."
+  },
+  {
+    "id": "apt_0168",
+    "category": "Logical Reasoning",
+    "topic": "Coding and Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code, TEACHER is written as VGCEJGT. How is CHILDREN written?",
+    "options": [
+      "EJKNFTGP",
+      "EJKNFGTO",
+      "EJKNEGTP",
+      "EKJNFGTP"
+    ],
+    "answer": 0,
+    "explanation": "Each letter is shifted by +2: C->E, H->J, I->K, L->N, D->F, R->T, E->G, N->P. Result = EJKNFTGP."
+  },
+  {
+    "id": "apt_0169",
+    "category": "Logical Reasoning",
+    "topic": "Coding and Decoding",
+    "difficulty": "Easy",
+    "question": "If BOOK is coded as 43, what is the code for PEN?",
+    "options": [
+      "32",
+      "35",
+      "37",
+      "40"
+    ],
+    "answer": 1,
+    "explanation": "Sum of letters: B(2) + O(15) + O(15) + K(11) = 43. PEN = P(16) + E(5) + N(14) = 35."
+  },
+  {
+    "id": "apt_0170",
+    "category": "Logical Reasoning",
+    "topic": "Coding and Decoding",
+    "difficulty": "Easy",
+    "question": "If 'white' is called 'blue', 'blue' is called 'red', 'red' is called 'yellow', what is the color of blood?",
+    "options": [
+      "blue",
+      "red",
+      "yellow",
+      "white"
+    ],
+    "answer": 2,
+    "explanation": "Blood is red, and in the given code 'red' is called 'yellow'."
+  },
+  {
+    "id": "apt_0171",
+    "category": "Logical Reasoning",
+    "topic": "Coding and Decoding",
+    "difficulty": "Medium",
+    "question": "In a code, 'pit dar na' means 'you are good'; 'dar tok pa' means 'good and bad'. Which word represents 'good'?",
+    "options": [
+      "pit",
+      "na",
+      "dar",
+      "tok"
+    ],
+    "answer": 2,
+    "explanation": "'dar' is common to both phrases and 'good' is the only common word."
+  },
+  {
+    "id": "apt_0172",
+    "category": "Logical Reasoning",
+    "topic": "Coding and Decoding",
+    "difficulty": "Medium",
+    "question": "If DELHI is coded as 73541 and CALCUTTA as 82589662, how is CALICUT coded?",
+    "options": [
+      "8251896",
+      "8254896",
+      "8251966",
+      "8251869"
+    ],
+    "answer": 0,
+    "explanation": "Direct letter-digit mapping: C=8, A=2, L=5, I=1, C=8, U=9, T=6 -> 8251896."
+  },
+  {
+    "id": "apt_0173",
+    "category": "Logical Reasoning",
+    "topic": "Coding and Decoding",
+    "difficulty": "Medium",
+    "question": "If MADRAS is coded as NBESBT, how is BOMBAY coded?",
+    "options": [
+      "CPNCBX",
+      "CPNCBZ",
+      "CPOCBZ",
+      "CQOCBZ"
+    ],
+    "answer": 1,
+    "explanation": "Each letter shifted +1: B->C, O->P, M->N, B->C, A->B, Y->Z -> CPNCBZ."
+  },
+  {
+    "id": "apt_0174",
+    "category": "Logical Reasoning",
+    "topic": "Coding and Decoding",
+    "difficulty": "Medium",
+    "question": "If ROAD is written as URDG, what will be the code for SWAN?",
+    "options": [
+      "VXDQ",
+      "VZDQ",
+      "UXDQ",
+      "VZEQ"
+    ],
+    "answer": 1,
+    "explanation": "Each letter shifted +3: S(+3)->V, W(+3)->Z, A(+3)->D, N(+3)->Q -> VZDQ."
+  },
+  {
+    "id": "apt_0175",
+    "category": "Logical Reasoning",
+    "topic": "Coding and Decoding",
+    "difficulty": "Hard",
+    "question": "If CERTAIN is coded as XVIGZRM, how is REQUIRED coded?",
+    "options": [
+      "IVJFRIVW",
+      "IVJFQIVW",
+      "IVJFRIVX",
+      "JVJFQIVW"
+    ],
+    "answer": 1,
+    "explanation": "Opposite letter coding: R<->I, E<->V, Q<->J, U<->F, I<->R, R<->I, E<->V, D<->W -> IVJFQIVW (since Q opposite is J, wait: Q is 17, 27-17=10 which is J)."
+  },
+  {
+    "id": "apt_0176",
+    "category": "Logical Reasoning",
+    "topic": "Coding and Decoding",
+    "difficulty": "Hard",
+    "question": "In a certain language, '3a, 2b, 7c' means 'truth is eternal'; '7c, 9a, 8b' means 'enmity is not'; '4m, 3a, 8b' means 'truth does not'. Which code means 'eternal'?",
+    "options": [
+      "3a",
+      "2b",
+      "7c",
+      "8b"
+    ],
+    "answer": 1,
+    "explanation": "From first two: 'is' = 7c. From 1st and 3rd: 'truth' = 3a. Thus 'eternal' = 2b."
+  },
+  {
+    "id": "apt_0177",
+    "category": "Logical Reasoning",
+    "topic": "Coding and Decoding",
+    "difficulty": "Hard",
+    "question": "If MACHINE is coded as 19-7-9-14-15-20-11, how will DANGER be coded?",
+    "options": [
+      "10-7-20-13-11-24",
+      "11-7-20-16-11-24",
+      "10-7-20-16-11-24",
+      "13-7-20-16-11-24"
+    ],
+    "answer": 0,
+    "explanation": "Rule: Alphabet position + 6. M(13+6=19), A(1+6=7), C(3+6=9)... For DANGER: D(4+6=10), A(1+6=7), N(14+6=20), G(7+6=13), E(5+6=11), R(18+6=24) -> 10-7-20-13-11-24."
+  },
+  {
+    "id": "apt_0178",
+    "category": "Logical Reasoning",
+    "topic": "Blood Relations",
+    "difficulty": "Easy",
+    "question": "Pointing to a photograph, a man said, 'I have no brother or sister but that man's father is my father's son.' Whose photograph was it?",
+    "options": [
+      "His own",
+      "His son's",
+      "His father's",
+      "His nephew's"
+    ],
+    "answer": 1,
+    "explanation": "'My father's son' = himself. So 'that man's father is myself'. Hence the photograph was of his son."
+  },
+  {
+    "id": "apt_0179",
+    "category": "Logical Reasoning",
+    "topic": "Blood Relations",
+    "difficulty": "Easy",
+    "question": "A's mother is sister of B and daughter of C. D is the daughter of B and sister of E. How is C related to E?",
+    "options": [
+      "Grandmother/Grandfather",
+      "Aunt",
+      "Mother",
+      "Father"
+    ],
+    "answer": 0,
+    "explanation": "B and E are parent-child. C is the parent of B. Therefore C is grandparent to E."
+  },
+  {
+    "id": "apt_0180",
+    "category": "Logical Reasoning",
+    "topic": "Blood Relations",
+    "difficulty": "Easy",
+    "question": "Introducing a boy, a girl said, 'He is the son of the daughter of the father of my uncle.' Who is the boy to the girl?",
+    "options": [
+      "Brother",
+      "Uncle",
+      "Nephew",
+      "Son"
+    ],
+    "answer": 0,
+    "explanation": "Father of uncle = grandfather. Daughter of grandfather = mother or aunt. Son of mother = brother."
+  },
+  {
+    "id": "apt_0181",
+    "category": "Logical Reasoning",
+    "topic": "Blood Relations",
+    "difficulty": "Easy",
+    "question": "If A is the brother of B, B is the sister of C, and C is the father of D, how is D related to A?",
+    "options": [
+      "Brother",
+      "Sister",
+      "Nephew/Niece",
+      "Cannot be determined"
+    ],
+    "answer": 2,
+    "explanation": "A and B are siblings of C. D is child of C. So D is niece or nephew to A."
+  },
+  {
+    "id": "apt_0182",
+    "category": "Logical Reasoning",
+    "topic": "Blood Relations",
+    "difficulty": "Medium",
+    "question": "Pointing to a lady on stage, Dev said, 'She is the sister of the son of the wife of my husband.' How is the lady related to Dev (assuming Dev is female)?",
+    "options": [
+      "Sister",
+      "Daughter",
+      "Mother",
+      "Niece"
+    ],
+    "answer": 1,
+    "explanation": "Wife of my husband = Dev herself. Son of Dev = Dev's son. Sister of Dev's son = Dev's daughter."
+  },
+  {
+    "id": "apt_0183",
+    "category": "Logical Reasoning",
+    "topic": "Blood Relations",
+    "difficulty": "Medium",
+    "question": "If P + Q means P is mother of Q; P - Q means P is sister of Q; P * Q means P is father of Q. Which shows M is aunt of R?",
+    "options": [
+      "M - N + R",
+      "M + N * R",
+      "M - N * R",
+      "M * N - R"
+    ],
+    "answer": 2,
+    "explanation": "M - N means M is sister of N. N * R means N is father of R. Sister of father is paternal aunt. So M - N * R shows M is aunt of R."
+  },
+  {
+    "id": "apt_0184",
+    "category": "Logical Reasoning",
+    "topic": "Blood Relations",
+    "difficulty": "Medium",
+    "question": "A and B are brothers. C and D are sisters. A's son is D's brother. How is B related to C?",
+    "options": [
+      "Father",
+      "Brother",
+      "Uncle",
+      "Grandfather"
+    ],
+    "answer": 2,
+    "explanation": "A's son is brother of D, so A is father of D and C. B is A's brother, so B is uncle to C."
+  },
+  {
+    "id": "apt_0185",
+    "category": "Logical Reasoning",
+    "topic": "Blood Relations",
+    "difficulty": "Medium",
+    "question": "Pointing to a man, a woman says, 'His mother is the only daughter of my mother.' How is the woman related to the man?",
+    "options": [
+      "Mother",
+      "Grandmother",
+      "Sister",
+      "Aunt"
+    ],
+    "answer": 0,
+    "explanation": "Only daughter of my mother = the woman herself. So woman is the mother of the man."
+  },
+  {
+    "id": "apt_0186",
+    "category": "Logical Reasoning",
+    "topic": "Blood Relations",
+    "difficulty": "Hard",
+    "question": "A family consists of 6 members P, Q, R, X, Y, Z. Q is the son of R but R is not the mother of Q. P and R are married couple. Y is brother of R. X is daughter of P. Z is brother of P. How many female members are there?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "P is female (wife of R). X is female (daughter). R, Q, Y, Z are males. Hence there are exactly 2 female members."
+  },
+  {
+    "id": "apt_0187",
+    "category": "Logical Reasoning",
+    "topic": "Blood Relations",
+    "difficulty": "Hard",
+    "question": "If 'A $ B' means A is father of B, 'A # B' means A is daughter of B, 'A @ B' means A is sister of B. In 'K $ M @ N # T', how is T related to K?",
+    "options": [
+      "Wife",
+      "Sister",
+      "Daughter",
+      "Mother"
+    ],
+    "answer": 0,
+    "explanation": "K is father of M. M is sister of N. N is daughter of T. Since K is father of M and N, and T is mother of N, T is wife of K."
+  },
+  {
+    "id": "apt_0188",
+    "category": "Logical Reasoning",
+    "topic": "Blood Relations",
+    "difficulty": "Hard",
+    "question": "Rahul told Anand, 'Yesterday I defeated the only brother of the daughter of my grandmother.' Whom did Rahul defeat?",
+    "options": [
+      "Father",
+      "Son",
+      "Brother",
+      "Cousin"
+    ],
+    "answer": 0,
+    "explanation": "Daughter of grandmother = paternal aunt (or mother). Her only brother = Rahul's father. Rahul defeated his father."
+  },
+  {
+    "id": "apt_0189",
+    "category": "Logical Reasoning",
+    "topic": "Direction Sense",
+    "difficulty": "Easy",
+    "question": "A man walks 5 km East, then turns right and walks 4 km, then turns left and walks 5 km. Which direction is he facing now?",
+    "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "answer": 2,
+    "explanation": "Initially East -> Right turn faces South -> Left turn faces East."
+  },
+  {
+    "id": "apt_0190",
+    "category": "Logical Reasoning",
+    "topic": "Direction Sense",
+    "difficulty": "Easy",
+    "question": "Ravi walks 8 km towards North, turns right and walks 6 km. What is the shortest distance from his starting point?",
+    "options": [
+      "10 km",
+      "12 km",
+      "14 km",
+      "16 km"
+    ],
+    "answer": 0,
+    "explanation": "Pythagoras theorem: sqrt(8^2 + 6^2) = sqrt(64 + 36) = sqrt(100) = 10 km."
+  },
+  {
+    "id": "apt_0191",
+    "category": "Logical Reasoning",
+    "topic": "Direction Sense",
+    "difficulty": "Easy",
+    "question": "If South-East becomes North, North-East becomes West and so on, what will West become?",
+    "options": [
+      "North-East",
+      "South-East",
+      "North-West",
+      "South-West"
+    ],
+    "answer": 1,
+    "explanation": "A rotation of 135\u00b0 anti-clockwise. Rotating West 135\u00b0 anti-clockwise gives South-East."
+  },
+  {
+    "id": "apt_0192",
+    "category": "Logical Reasoning",
+    "topic": "Direction Sense",
+    "difficulty": "Easy",
+    "question": "One morning after sunrise, Suresh was facing a pole. The shadow of the pole fell exactly to his right. Which direction was he facing?",
+    "options": [
+      "East",
+      "West",
+      "North",
+      "South"
+    ],
+    "answer": 3,
+    "explanation": "Morning sun is in the East; shadows fall towards West. For the shadow (West) to be on his right, he must be facing South."
+  },
+  {
+    "id": "apt_0193",
+    "category": "Logical Reasoning",
+    "topic": "Direction Sense",
+    "difficulty": "Medium",
+    "question": "Starting from point X, Joy walked 15 m towards West. He turned left and walked 20 m. He then turned left and walked 15 m. After this he turned to his right and walked 12 m. How far and in which direction is he from X?",
+    "options": [
+      "32 m, South",
+      "47 m, East",
+      "42 m, North",
+      "27 m, South"
+    ],
+    "answer": 0,
+    "explanation": "Displacement in X: -15 + 15 = 0. Displacement in Y: -20 - 12 = -32 m (South). Distance = 32 m South."
+  },
+  {
+    "id": "apt_0194",
+    "category": "Logical Reasoning",
+    "topic": "Direction Sense",
+    "difficulty": "Medium",
+    "question": "A person walks 4 km South, turns left and walks 3 km, turns left and walks 8 km. How far is he from starting point?",
+    "options": [
+      "5 km",
+      "6 km",
+      "7 km",
+      "8 km"
+    ],
+    "answer": 0,
+    "explanation": "North-South net = 8 - 4 = 4 km North. East-West net = 3 km East. Distance = sqrt(4^2 + 3^2) = 5 km."
+  },
+  {
+    "id": "apt_0195",
+    "category": "Logical Reasoning",
+    "topic": "Direction Sense",
+    "difficulty": "Medium",
+    "question": "A clock shows 4:30. If the minute hand points to East, in which direction will the hour hand point?",
+    "options": [
+      "North",
+      "North-East",
+      "South-East",
+      "North-West"
+    ],
+    "answer": 1,
+    "explanation": "At 4:30, minute hand is at 6 (South normally). Since it points East (90\u00b0 anti-clockwise rotation), the hour hand between 4 and 5 (normally South-East) rotates 90\u00b0 anti-clockwise to North-East."
+  },
+  {
+    "id": "apt_0196",
+    "category": "Logical Reasoning",
+    "topic": "Direction Sense",
+    "difficulty": "Medium",
+    "question": "Kunal walks 10 km North. From there he walks 6 km South. Then he walks 3 km East. How far and in which direction is he with reference to his starting point?",
+    "options": [
+      "5 km West",
+      "5 km North-East",
+      "7 km East",
+      "7 km North-West"
+    ],
+    "answer": 1,
+    "explanation": "Net North = 10 - 6 = 4 km North. East = 3 km. Distance = sqrt(4^2 + 3^2) = 5 km North-East."
+  },
+  {
+    "id": "apt_0197",
+    "category": "Logical Reasoning",
+    "topic": "Direction Sense",
+    "difficulty": "Hard",
+    "question": "One evening before sunset Rekha and Hema were talking to each other face to face. If Hema's shadow was exactly to the right of Hema, which direction was Rekha facing?",
+    "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "answer": 1,
+    "explanation": "Evening sun is in West, shadows fall in East. Hema's shadow is to her right => Hema faces North. Since Rekha is talking face to face with Hema, Rekha faces South."
+  },
+  {
+    "id": "apt_0198",
+    "category": "Logical Reasoning",
+    "topic": "Direction Sense",
+    "difficulty": "Hard",
+    "question": "Town D is to the West of Town M. Town R is to the South of Town D. Town K is to the East of Town R. In which direction is Town K with respect to Town D?",
+    "options": [
+      "South-East",
+      "South-West",
+      "North-East",
+      "Cannot be determined"
+    ],
+    "answer": 0,
+    "explanation": "From D: R is South, and K is East of R. So K is to the South-East of D."
+  },
+  {
+    "id": "apt_0199",
+    "category": "Logical Reasoning",
+    "topic": "Direction Sense",
+    "difficulty": "Hard",
+    "question": "A man is facing North-West. He turns 90\u00b0 in the clockwise direction, then 180\u00b0 in the anti-clockwise direction and then another 90\u00b0 in the same direction. Which direction is he facing now?",
+    "options": [
+      "South",
+      "South-West",
+      "South-East",
+      "East"
+    ],
+    "answer": 2,
+    "explanation": "Net rotation = +90\u00b0 - 180\u00b0 - 90\u00b0 = -180\u00b0 (anti-clockwise). Opposite of North-West is South-East."
+  },
+  {
+    "id": "apt_0200",
+    "category": "Logical Reasoning",
+    "topic": "Seating Arrangements",
+    "difficulty": "Easy",
+    "question": "Five boys are sitting in a row facing North. A is to the immediate right of B, E is to the left of B but to the right of C. Who is sitting on extreme left?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "answer": 2,
+    "explanation": "Order from left to right: C, E, B, A... C is at the extreme left."
+  },
+  {
+    "id": "apt_0201",
+    "category": "Logical Reasoning",
+    "topic": "Seating Arrangements",
+    "difficulty": "Easy",
+    "question": "Four friends A, B, C, D are playing carrom. A is facing North, B is to the right of A, C is facing South. Who is facing West?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 3,
+    "explanation": "A faces North (sits South). B is right of A, so B sits West and faces East. C sits North and faces South. Therefore D sits East and faces West."
+  },
+  {
+    "id": "apt_0202",
+    "category": "Logical Reasoning",
+    "topic": "Seating Arrangements",
+    "difficulty": "Easy",
+    "question": "Six persons A, B, C, D, E, F are sitting in a circle facing centre. B is between D and C. A is between E and D. F is to the right of D. Who is between A and F?",
+    "options": [
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": 2,
+    "explanation": "Circle order: D is between A and B, or adjacent to F. Since F is to right of D, arrangement confirms D is between A and F."
+  },
+  {
+    "id": "apt_0203",
+    "category": "Logical Reasoning",
+    "topic": "Seating Arrangements",
+    "difficulty": "Easy",
+    "question": "In a row of 30 students, Rahul is 12th from left end. What is his position from right end?",
+    "options": [
+      "18th",
+      "19th",
+      "20th",
+      "21st"
+    ],
+    "answer": 1,
+    "explanation": "Position from right = Total - Left + 1 = 30 - 12 + 1 = 19th."
+  },
+  {
+    "id": "apt_0204",
+    "category": "Logical Reasoning",
+    "topic": "Seating Arrangements",
+    "difficulty": "Medium",
+    "question": "Five friends P, Q, R, S, T are sitting in a line facing North. S is between T and Q. Q is to immediate left of R. P is to immediate left of T. Who is in the middle?",
+    "options": [
+      "P",
+      "Q",
+      "R",
+      "S"
+    ],
+    "answer": 3,
+    "explanation": "Order: P, T, S, Q, R. S is exactly in the middle."
+  },
+  {
+    "id": "apt_0205",
+    "category": "Logical Reasoning",
+    "topic": "Seating Arrangements",
+    "difficulty": "Medium",
+    "question": "Eight persons A to H sit around a circular table facing centre. A is opposite D. B is third to the right of A. F is between A and B. Who is second to the left of D?",
+    "options": [
+      "B",
+      "C",
+      "E",
+      "F"
+    ],
+    "answer": 0,
+    "explanation": "Since B is 3rd to right of A (position 3 clockwise), relative to D (position 4), B is 2nd to the left of D."
+  },
+  {
+    "id": "apt_0206",
+    "category": "Logical Reasoning",
+    "topic": "Seating Arrangements",
+    "difficulty": "Medium",
+    "question": "In a row of boys, if A who is 10th from left and B who is 9th from right interchange places, A becomes 15th from left. How many boys are there in the row?",
+    "options": [
+      "23",
+      "24",
+      "25",
+      "26"
+    ],
+    "answer": 0,
+    "explanation": "New position of A is 15th from left, which is B's original position (9th from right). Total = 15 + 9 - 1 = 23 boys."
+  },
+  {
+    "id": "apt_0207",
+    "category": "Logical Reasoning",
+    "topic": "Seating Arrangements",
+    "difficulty": "Medium",
+    "question": "Six girls are sitting in a circle facing the centre. P is to immediate left of R, S is between Q and R, T is between P and U. Who is to the immediate right of R?",
+    "options": [
+      "P",
+      "Q",
+      "S",
+      "T"
+    ],
+    "answer": 2,
+    "explanation": "Since S is between Q and R, and P is to left of R, to the immediate right of R must be S."
+  },
+  {
+    "id": "apt_0208",
+    "category": "Logical Reasoning",
+    "topic": "Seating Arrangements",
+    "difficulty": "Hard",
+    "question": "Seven persons P, Q, R, S, T, U, V sit in a row facing North. R sits in the exact middle. P and V sit at the extreme ends. T is immediate right of P. Who sits second to left of R?",
+    "options": [
+      "P",
+      "T",
+      "Q",
+      "U"
+    ],
+    "answer": 1,
+    "explanation": "Row has 7 seats (1 to 7). Middle is 4 (R). Extreme ends are 1 and 7. Since T is immediate right of P, P must be at 1 and T is at 2. Second to left of R (seat 4) is seat 2, which is T."
+  },
+  {
+    "id": "apt_0209",
+    "category": "Logical Reasoning",
+    "topic": "Seating Arrangements",
+    "difficulty": "Hard",
+    "question": "8 persons sit around a square table, 2 on each side. A sits opposite to C. B is to immediate left of A. D is opposite to B. Who sits to the immediate right of D?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "answer": 2,
+    "explanation": "By symmetry of opposite pairs around the table, the person to immediate right of D is opposite B's left neighbor, which corresponds to C."
+  },
+  {
+    "id": "apt_0210",
+    "category": "Logical Reasoning",
+    "topic": "Seating Arrangements",
+    "difficulty": "Hard",
+    "question": "In a sports gathering, 40 athletes stand in a row. Rohan is 18th from right, Mohan is 15th from left. How many athletes stand between Rohan and Mohan?",
+    "options": [
+      "5",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "Mohan is 15th from left. Rohan's rank from left = 40 - 18 + 1 = 23rd from left. Number between them = 23 - 15 - 1 = 7."
+  },
+  {
+    "id": "apt_0211",
+    "category": "Logical Reasoning",
+    "topic": "Puzzles",
+    "difficulty": "Easy",
+    "question": "If Red is coded as 27, Blue is coded as 40, what is the code for Green?",
+    "options": [
+      "49",
+      "51",
+      "54",
+      "56"
+    ],
+    "answer": 0,
+    "explanation": "R(18)+E(5)+D(4) = 27. B(2)+L(12)+U(21)+E(5) = 40. G(7)+R(18)+E(5)+E(5)+N(14) = 49."
+  },
+  {
+    "id": "apt_0212",
+    "category": "Logical Reasoning",
+    "topic": "Puzzles",
+    "difficulty": "Easy",
+    "question": "A is taller than B but shorter than C. D is taller than E but shorter than B. Who is the tallest?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "Order of height: C > A > B > D > E. C is the tallest."
+  },
+  {
+    "id": "apt_0213",
+    "category": "Logical Reasoning",
+    "topic": "Puzzles",
+    "difficulty": "Easy",
+    "question": "Five boxes A, B, C, D, E are stacked. B is above A, C is below E, E is above B, D is below C. Which box is at the bottom?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 3,
+    "explanation": "Stack from top: E > B > A or E > C > D. Since D is below C and C is below E, D is lowest."
+  },
+  {
+    "id": "apt_0214",
+    "category": "Logical Reasoning",
+    "topic": "Puzzles",
+    "difficulty": "Easy",
+    "question": "A duck before two ducks, a duck behind two ducks and a duck between two ducks. How many ducks are there in minimum?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "Three ducks in a line satisfy all conditions."
+  },
+  {
+    "id": "apt_0215",
+    "category": "Logical Reasoning",
+    "topic": "Puzzles",
+    "difficulty": "Medium",
+    "question": "Five friends P, Q, R, S, T like 5 different colors: Red, Blue, Green, Yellow, White. R likes Green. P does not like Red or White. T likes Yellow. Q does not like White. Which color does P like?",
+    "options": [
+      "Red",
+      "Blue",
+      "Green",
+      "White"
+    ],
+    "answer": 1,
+    "explanation": "R=Green, T=Yellow. Remaining colors: Red, Blue, White. P dislikes Red and White, so P must like Blue."
+  },
+  {
+    "id": "apt_0216",
+    "category": "Logical Reasoning",
+    "topic": "Puzzles",
+    "difficulty": "Medium",
+    "question": "A man has 53 socks in his drawer: 21 identical blue, 15 identical black and 17 identical red. How many socks must he pull out at random in the dark to be 100% certain he has a matching pair?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "By Pigeonhole Principle: There are 3 distinct colors. Drawing 3 + 1 = 4 socks guarantees at least one matching pair."
+  },
+  {
+    "id": "apt_0217",
+    "category": "Logical Reasoning",
+    "topic": "Puzzles",
+    "difficulty": "Medium",
+    "question": "Three switches outside a closed room control three bulbs inside. You can flip switches as you wish, but can enter the room only once. How do you identify which switch controls which bulb?",
+    "options": [
+      "By observing brightness",
+      "By turning one on for 10 min, turning it off, turning second on, and checking heat",
+      "By flipping two switches together",
+      "It is impossible"
+    ],
+    "answer": 1,
+    "explanation": "Turn switch 1 on for 10 mins (it gets hot), turn it off, turn switch 2 on. The bulb that is on is switch 2, the hot off bulb is switch 1, the cold off bulb is switch 3."
+  },
+  {
+    "id": "apt_0218",
+    "category": "Logical Reasoning",
+    "topic": "Puzzles",
+    "difficulty": "Medium",
+    "question": "Seven persons live on a 7-storey building (floors 1 to 7). Ankit lives on an even-numbered floor. Only two persons live between Ankit and Binod. Binod lives below Ankit. Binod lives on floor 1. On which floor does Ankit live?",
+    "options": [
+      "Floor 2",
+      "Floor 4",
+      "Floor 6",
+      "Floor 7"
+    ],
+    "answer": 1,
+    "explanation": "Binod is on floor 1. Two persons between them means floors 2 and 3 are occupied by others. Ankit must be on floor 4 (which is an even floor)."
+  },
+  {
+    "id": "apt_0219",
+    "category": "Logical Reasoning",
+    "topic": "Puzzles",
+    "difficulty": "Hard",
+    "question": "Four people (A, B, C, D) need to cross a fragile bridge at night with one flashlight. Bridge holds max 2 people. Crossing times: A=1 min, B=2 min, C=7 min, D=10 min. What is the minimum time needed for all 4 to cross?",
+    "options": [
+      "17 min",
+      "19 min",
+      "21 min",
+      "23 min"
+    ],
+    "answer": 0,
+    "explanation": "A and B cross (2 min). A returns (1 min). C and D cross (10 min). B returns (2 min). A and B cross (2 min). Total = 2 + 1 + 10 + 2 + 2 = 17 minutes."
+  },
+  {
+    "id": "apt_0220",
+    "category": "Logical Reasoning",
+    "topic": "Puzzles",
+    "difficulty": "Hard",
+    "question": "You have 12 identical-looking coins, one of which is counterfeit (either heavier or lighter). What is the minimum number of balance scale weighings needed to guarantee identifying the counterfeit coin and whether it is heavier or lighter?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "A 3-way balance scale can resolve 3^3 = 27 states in 3 weighings, which is sufficient to identify the counterfeit coin and whether it is heavy or light among 12 coins (24 states)."
+  },
+  {
+    "id": "apt_0221",
+    "category": "Logical Reasoning",
+    "topic": "Puzzles",
+    "difficulty": "Hard",
+    "question": "In a bag there are 10 black marbles and 10 white marbles. You draw two marbles at a time. If they are the same color, you discard both and add a black marble. If different, you discard the black and keep the white. What is the color of the last marble left?",
+    "options": [
+      "Always White",
+      "Always Black",
+      "50% chance of either",
+      "Cannot be determined"
+    ],
+    "answer": 1,
+    "explanation": "White marbles always decrease by 2 or 0 (their parity is invariant). Since we started with an even number (10) of white marbles, we can never be left with an odd number of white marbles. Thus the final single marble must be Black."
+  },
+  {
+    "id": "apt_0222",
+    "category": "Logical Reasoning",
+    "topic": "Syllogisms",
+    "difficulty": "Easy",
+    "question": "Statements: All cats are dogs. All dogs are birds. Conclusions: I. All cats are birds. II. All birds are cats.",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both follow",
+      "Neither follows"
+    ],
+    "answer": 0,
+    "explanation": "Cats \u2286 Dogs \u2286 Birds. Therefore all cats are birds. Conclusion I follows."
+  },
+  {
+    "id": "apt_0223",
+    "category": "Logical Reasoning",
+    "topic": "Syllogisms",
+    "difficulty": "Easy",
+    "question": "Statements: Some pens are books. All books are pencils. Conclusions: I. Some pens are pencils. II. All pencils are pens.",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both follow",
+      "Neither follows"
+    ],
+    "answer": 0,
+    "explanation": "Since some pens are books and all books are pencils, those pens are pencils. Only I follows."
+  },
+  {
+    "id": "apt_0224",
+    "category": "Logical Reasoning",
+    "topic": "Syllogisms",
+    "difficulty": "Easy",
+    "question": "Statements: No apple is a mango. All mangoes are oranges. Conclusions: I. Some oranges are not apples. II. No apple is an orange.",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both follow",
+      "Neither follows"
+    ],
+    "answer": 0,
+    "explanation": "The mango portion of oranges cannot be apples, so some oranges are definitely not apples. Only I follows."
+  },
+  {
+    "id": "apt_0225",
+    "category": "Logical Reasoning",
+    "topic": "Syllogisms",
+    "difficulty": "Easy",
+    "question": "Statements: All cars are bikes. No bike is a bus. Conclusions: I. No car is a bus. II. Some cars are buses.",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both follow",
+      "Neither follows"
+    ],
+    "answer": 0,
+    "explanation": "Since Cars \u2286 Bikes, and Bikes \u2229 Buses = \u2205, Cars \u2229 Buses = \u2205. Only I follows."
+  },
+  {
+    "id": "apt_0226",
+    "category": "Logical Reasoning",
+    "topic": "Syllogisms",
+    "difficulty": "Medium",
+    "question": "Statements: Some flowers are red. Some red are trees. Conclusions: I. Some flowers are trees. II. No flower is a tree.",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither follows"
+    ],
+    "answer": 2,
+    "explanation": "Two 'some' statements do not yield a definite conclusion, but 'Some flowers are trees' and 'No flower is a tree' form a complementary contradictory pair. Hence either I or II follows."
+  },
+  {
+    "id": "apt_0227",
+    "category": "Logical Reasoning",
+    "topic": "Syllogisms",
+    "difficulty": "Medium",
+    "question": "Statements: All rings are circles. All circles are spheres. All spheres are balls. Conclusions: I. All rings are balls. II. Some balls are circles.",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither follows"
+    ],
+    "answer": 2,
+    "explanation": "Concentric subsets: Rings \u2286 Circles \u2286 Spheres \u2286 Balls. Both conclusions follow logically."
+  },
+  {
+    "id": "apt_0228",
+    "category": "Logical Reasoning",
+    "topic": "Syllogisms",
+    "difficulty": "Medium",
+    "question": "Statements: Some doctors are teachers. All teachers are engineers. All engineers are scientists. Conclusions: I. Some scientists are doctors. II. All doctors are scientists.",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both follow",
+      "Neither follows"
+    ],
+    "answer": 0,
+    "explanation": "Doctor \u2229 Teacher is non-empty, and Teacher \u2286 Engineer \u2286 Scientist. So Doctor \u2229 Scientist is non-empty. Only I follows."
+  },
+  {
+    "id": "apt_0229",
+    "category": "Logical Reasoning",
+    "topic": "Syllogisms",
+    "difficulty": "Medium",
+    "question": "Statements: All cups are plates. No plate is a spoon. Conclusions: I. Some cups are spoons. II. No cup is a spoon.",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II",
+      "Neither follows"
+    ],
+    "answer": 1,
+    "explanation": "Cups are completely inside plates, and no plate is a spoon. So no cup can be a spoon. Only II follows."
+  },
+  {
+    "id": "apt_0230",
+    "category": "Logical Reasoning",
+    "topic": "Syllogisms",
+    "difficulty": "Hard",
+    "question": "Statements: Some papers are bottles. All bottles are cups. No cup is a plate. Conclusions: I. Some papers are cups. II. No bottle is a plate. III. Some papers are not plates.",
+    "options": [
+      "Only I and II follow",
+      "Only II and III follow",
+      "All I, II and III follow",
+      "None follows"
+    ],
+    "answer": 2,
+    "explanation": "I: Papers overlapping bottles must overlap cups. II: Bottles are in cups, cups cannot be plates. III: The papers that are cups cannot be plates. All follow."
+  },
+  {
+    "id": "apt_0231",
+    "category": "Logical Reasoning",
+    "topic": "Syllogisms",
+    "difficulty": "Hard",
+    "question": "Statements: Only a few books are novels. All novels are literature. Conclusions: I. Some books can never be literature. II. All books being novels is a possibility.",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both follow",
+      "Neither follows"
+    ],
+    "answer": 3,
+    "explanation": "'Only a few books are novels' means Some books are novels and Some books are NOT novels. However, those non-novel books could still be other forms of literature, so I does not definitely follow. And all books cannot be novels, so II is false. Neither follows."
+  },
+  {
+    "id": "apt_0232",
+    "category": "Logical Reasoning",
+    "topic": "Syllogisms",
+    "difficulty": "Hard",
+    "question": "Statements: All windows are doors. No door is a wall. Some walls are roofs. Conclusions: I. Some roofs are not doors. II. No window is a wall.",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither follows"
+    ],
+    "answer": 2,
+    "explanation": "I: Roofs that are walls cannot be doors. II: Windows \u2286 Doors and Doors disjoint from Walls. Both conclusions follow."
+  },
+  {
+    "id": "apt_0233",
+    "category": "Logical Reasoning",
+    "topic": "Analogy",
+    "difficulty": "Easy",
+    "question": "Newspaper : Press :: Cloth : ?",
+    "options": [
+      "Tailor",
+      "Mill",
+      "Fiber",
+      "Shop"
+    ],
+    "answer": 1,
+    "explanation": "A newspaper is produced in a press; cloth is manufactured in a mill."
+  },
+  {
+    "id": "apt_0234",
+    "category": "Logical Reasoning",
+    "topic": "Analogy",
+    "difficulty": "Easy",
+    "question": "Doctor : Stethoscope :: Sculptor : ?",
+    "options": [
+      "Anvil",
+      "Chisel",
+      "Palette",
+      "Harrow"
+    ],
+    "answer": 1,
+    "explanation": "A stethoscope is a doctor's primary tool; a chisel is a sculptor's tool."
+  },
+  {
+    "id": "apt_0235",
+    "category": "Logical Reasoning",
+    "topic": "Analogy",
+    "difficulty": "Easy",
+    "question": "Oasis : Sand :: Island : ?",
+    "options": [
+      "Mountain",
+      "Water",
+      "Sea",
+      "Tree"
+    ],
+    "answer": 1,
+    "explanation": "An oasis is an area of fertile land surrounded by sand (desert); an island is a body of land surrounded by water."
+  },
+  {
+    "id": "apt_0236",
+    "category": "Logical Reasoning",
+    "topic": "Analogy",
+    "difficulty": "Easy",
+    "question": "Country : President :: State : ?",
+    "options": [
+      "Chief Minister",
+      "Governor",
+      "Prime Minister",
+      "Mayor"
+    ],
+    "answer": 1,
+    "explanation": "The constitutional head of a country is the President; that of an Indian state is the Governor."
+  },
+  {
+    "id": "apt_0237",
+    "category": "Logical Reasoning",
+    "topic": "Analogy",
+    "difficulty": "Medium",
+    "question": "Cobbler : Leather :: Carpenter : ?",
+    "options": [
+      "Furniture",
+      "Wood",
+      "Hammer",
+      "Saw"
+    ],
+    "answer": 1,
+    "explanation": "A cobbler works on leather (raw material); a carpenter works on wood (raw material)."
+  },
+  {
+    "id": "apt_0238",
+    "category": "Logical Reasoning",
+    "topic": "Analogy",
+    "difficulty": "Medium",
+    "question": "Anemometer : Wind :: Barometer : ?",
+    "options": [
+      "Humidity",
+      "Pressure",
+      "Temperature",
+      "Current"
+    ],
+    "answer": 1,
+    "explanation": "Anemometer measures wind speed; barometer measures atmospheric pressure."
+  },
+  {
+    "id": "apt_0239",
+    "category": "Logical Reasoning",
+    "topic": "Analogy",
+    "difficulty": "Medium",
+    "question": "Architect : Blueprint :: Musician : ?",
+    "options": [
+      "Audience",
+      "Instrument",
+      "Score",
+      "Symphony"
+    ],
+    "answer": 2,
+    "explanation": "An architect designs via a blueprint; a musician writes a musical score."
+  },
+  {
+    "id": "apt_0240",
+    "category": "Logical Reasoning",
+    "topic": "Analogy",
+    "difficulty": "Medium",
+    "question": "Palaeontology : Fossils :: Entomology : ?",
+    "options": [
+      "Birds",
+      "Insects",
+      "Plants",
+      "Rocks"
+    ],
+    "answer": 1,
+    "explanation": "Palaeontology is the study of fossils; entomology is the study of insects."
+  },
+  {
+    "id": "apt_0241",
+    "category": "Logical Reasoning",
+    "topic": "Analogy",
+    "difficulty": "Hard",
+    "question": "Nadir : Zenith :: Zenith : ?",
+    "options": [
+      "Apex",
+      "Nadir",
+      "Peak",
+      "Acme"
+    ],
+    "answer": 1,
+    "explanation": "Nadir (lowest point) is antonym to Zenith (highest point)."
+  },
+  {
+    "id": "apt_0242",
+    "category": "Logical Reasoning",
+    "topic": "Analogy",
+    "difficulty": "Hard",
+    "question": "Taciturn : Verbose :: Parsimonious : ?",
+    "options": [
+      "Extravagant",
+      "Miserly",
+      "Frugal",
+      "Stingy"
+    ],
+    "answer": 0,
+    "explanation": "Taciturn (reserved) is antonym to Verbose (talkative). Parsimonious (frugal/stingy) is antonym to Extravagant."
+  },
+  {
+    "id": "apt_0243",
+    "category": "Logical Reasoning",
+    "topic": "Analogy",
+    "difficulty": "Hard",
+    "question": "Ecstasy : Pleasure :: Hatred : ?",
+    "options": [
+      "Affection",
+      "Enmity",
+      "Fury",
+      "Dislike"
+    ],
+    "answer": 1,
+    "explanation": "Ecstasy is an extreme form of pleasure; hatred is an intensified state related to enmity/hostility."
+  },
+  {
+    "id": "apt_0244",
+    "category": "Logical Reasoning",
+    "topic": "Classification",
+    "difficulty": "Easy",
+    "question": "Find the odd one out: Zinc, Copper, Iron, Iodine",
+    "options": [
+      "Zinc",
+      "Copper",
+      "Iron",
+      "Iodine"
+    ],
+    "answer": 3,
+    "explanation": "Zinc, Copper, and Iron are metals; Iodine is a non-metal."
+  },
+  {
+    "id": "apt_0245",
+    "category": "Logical Reasoning",
+    "topic": "Classification",
+    "difficulty": "Easy",
+    "question": "Find the odd one out: Apple, Mango, Potato, Orange",
+    "options": [
+      "Apple",
+      "Mango",
+      "Potato",
+      "Orange"
+    ],
+    "answer": 2,
+    "explanation": "Apple, Mango, and Orange are fruits; Potato is a vegetable / tuber."
+  },
+  {
+    "id": "apt_0246",
+    "category": "Logical Reasoning",
+    "topic": "Classification",
+    "difficulty": "Easy",
+    "question": "Find the odd one out: 144, 169, 196, 210",
+    "options": [
+      "144",
+      "169",
+      "196",
+      "210"
+    ],
+    "answer": 3,
+    "explanation": "144 (12^2), 169 (13^2), and 196 (14^2) are perfect squares; 210 is not."
+  },
+  {
+    "id": "apt_0247",
+    "category": "Logical Reasoning",
+    "topic": "Classification",
+    "difficulty": "Easy",
+    "question": "Find the odd word: Listening, Writing, Swimming, Reading",
+    "options": [
+      "Listening",
+      "Writing",
+      "Swimming",
+      "Reading"
+    ],
+    "answer": 2,
+    "explanation": "Listening, Writing, and Reading are language/communication skills; Swimming is an athletic physical activity."
+  },
+  {
+    "id": "apt_0248",
+    "category": "Logical Reasoning",
+    "topic": "Classification",
+    "difficulty": "Medium",
+    "question": "Find the odd pair: (28, 4), (36, 5), (42, 6), (56, 8)",
+    "options": [
+      "(28, 4)",
+      "(36, 5)",
+      "(42, 6)",
+      "(56, 8)"
+    ],
+    "answer": 1,
+    "explanation": "In all other pairs, first number is exactly 7 times the second: 4*7=28, 6*7=42, 8*7=56. 5*7 = 35 != 36."
+  },
+  {
+    "id": "apt_0249",
+    "category": "Logical Reasoning",
+    "topic": "Classification",
+    "difficulty": "Medium",
+    "question": "Find the odd one out: Canberra, Ottawa, Sydney, New Delhi",
+    "options": [
+      "Canberra",
+      "Ottawa",
+      "Sydney",
+      "New Delhi"
+    ],
+    "answer": 2,
+    "explanation": "Canberra (Australia), Ottawa (Canada), and New Delhi (India) are national capitals. Sydney is a major city but not a national capital."
+  },
+  {
+    "id": "apt_0250",
+    "category": "Logical Reasoning",
+    "topic": "Classification",
+    "difficulty": "Medium",
+    "question": "Find the odd one: HSR, BY, EV, GT",
+    "options": [
+      "HSR",
+      "BY",
+      "EV",
+      "GT"
+    ],
+    "answer": 0,
+    "explanation": "BY, EV, GT are pairs of opposite letters in the alphabet. HSR is a 3-letter combination and does not fit."
+  },
+  {
+    "id": "apt_0251",
+    "category": "Logical Reasoning",
+    "topic": "Classification",
+    "difficulty": "Medium",
+    "question": "Find the odd one out: 27, 64, 125, 216, 384",
+    "options": [
+      "27",
+      "64",
+      "125",
+      "384"
+    ],
+    "answer": 3,
+    "explanation": "27 (3^3), 64 (4^3), 125 (5^3), 216 (6^3) are cubes. 384 is not a cube."
+  },
+  {
+    "id": "apt_0252",
+    "category": "Logical Reasoning",
+    "topic": "Classification",
+    "difficulty": "Hard",
+    "question": "Find the odd one out among the letter groups: BDGK, JLOQ, PRUY, SUXZ",
+    "options": [
+      "BDGK",
+      "JLOQ",
+      "PRUY",
+      "SUXZ"
+    ],
+    "answer": 3,
+    "explanation": "B(+2)->D(+3)->G(+4)->K. J(+2)->L(+3)->O(+4)->Q (wait, O+4=S). Let's check difference: B(2), D(4), G(7), K(11): diffs +2, +3, +4. J(10), L(12), O(15), S(19). SUXZ has diffs S(19)+2=U(21)+3=X(24)+2=Z(26) which deviates."
+  },
+  {
+    "id": "apt_0253",
+    "category": "Logical Reasoning",
+    "topic": "Classification",
+    "difficulty": "Hard",
+    "question": "Find the odd number out: 396, 462, 572, 427, 671",
+    "options": [
+      "396",
+      "462",
+      "427",
+      "671"
+    ],
+    "answer": 2,
+    "explanation": "In 396 (3+6=9), 462 (4+2=6), 572 (5+2=7), 671 (6+1=7), the middle digit equals the sum of outer digits. In 427, 4+7 = 11 != 2."
+  },
+  {
+    "id": "apt_0254",
+    "category": "Logical Reasoning",
+    "topic": "Classification",
+    "difficulty": "Hard",
+    "question": "Choose the odd one out: Epistemology, Ontology, Axiology, Entomology",
+    "options": [
+      "Epistemology",
+      "Ontology",
+      "Axiology",
+      "Entomology"
+    ],
+    "answer": 3,
+    "explanation": "Epistemology, Ontology, and Axiology are major branches of Philosophy; Entomology is the biological study of insects."
+  },
+  {
+    "id": "apt_0532",
+    "category": "Logical Reasoning",
+    "topic": "Cubes and Dices",
+    "difficulty": "Easy",
+    "question": "In a standard 6-sided dice, the sum of opposite faces is always equal to:",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "On any standard die, opposite faces always sum to 7 (1 opposite 6, 2 opposite 5, 3 opposite 4)."
+  },
+  {
+    "id": "apt_0533",
+    "category": "Logical Reasoning",
+    "topic": "Cubes and Dices",
+    "difficulty": "Easy",
+    "question": "A cube cut into 27 equal smaller cubes will have how many small cubes with exactly 3 faces painted?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "Only corner cubes have 3 painted faces. A cube has exactly 8 corners regardless of size."
+  },
+  {
+    "id": "apt_0534",
+    "category": "Logical Reasoning",
+    "topic": "Cubes and Dices",
+    "difficulty": "Medium",
+    "question": "A large wooden cube painted red on all sides is cut into 64 small identical cubes. How many small cubes have exactly two painted faces?",
+    "options": [
+      "16",
+      "24",
+      "32",
+      "36"
+    ],
+    "answer": 1,
+    "explanation": "n = (64)^(1/3) = 4. Cubes with 2 painted faces lie on edges: 12 * (n - 2) = 12 * (4 - 2) = 24."
+  },
+  {
+    "id": "apt_0535",
+    "category": "Logical Reasoning",
+    "topic": "Cubes and Dices",
+    "difficulty": "Medium",
+    "question": "A cube painted blue on all sides is cut into 125 smaller identical cubes. How many small cubes have NO face painted?",
+    "options": [
+      "8",
+      "16",
+      "27",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": "n = (125)^(1/3) = 5. Inner unpainted cubes = (n - 2)\u00b3 = (5 - 2)\u00b3 = 3\u00b3 = 27."
+  },
+  {
+    "id": "apt_0536",
+    "category": "Logical Reasoning",
+    "topic": "Cubes and Dices",
+    "difficulty": "Hard",
+    "question": "A cube is painted green on all faces and cut into 64 smaller cubes. How many cubes have exactly one face painted?",
+    "options": [
+      "16",
+      "20",
+      "24",
+      "32"
+    ],
+    "answer": 2,
+    "explanation": "n = 4. Cubes with 1 face painted lie in the center of faces: 6 * (n - 2)\u00b2 = 6 * (4 - 2)\u00b2 = 6 * 4 = 24."
+  },
+  {
+    "id": "apt_0537",
+    "category": "Logical Reasoning",
+    "topic": "Cubes and Dices",
+    "difficulty": "Hard",
+    "question": "Two positions of a dice are shown. In position 1: top is 3, front is 1, right is 2. In position 2: top is 3, front is 4, right is 5. What number is opposite 1?",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Since face 3 is common and in the same top orientation, the adjacent faces correspond directly: front 1 in position 1 is opposite front 4 in position 2."
+  }
+]

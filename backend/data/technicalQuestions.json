@@ -1,0 +1,1952 @@
+[
+  {
+    "branch": "CSE",
+    "subject": "Data Structures & Algorithms",
+    "topic": "Binary Search Trees",
+    "difficulty": "Easy",
+    "question": "What is the worst-case time complexity of searching for an element in an unbalanced Binary Search Tree (BST) with n nodes?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "answer": 2,
+    "explanation": "In an unbalanced or skewed Binary Search Tree, all nodes can degenerate into a linear chain (like a linked list). In the worst case, searching requires traversing all n nodes, resulting in O(n) time complexity."
+  },
+  {
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "topic": "Virtual Memory",
+    "difficulty": "Medium",
+    "question": "Which of the following page replacement algorithms does NOT suffer from Belady's Anomaly?",
+    "options": [
+      "FIFO (First In First Out)",
+      "LRU (Least Recently Used)",
+      "Second Chance Algorithm",
+      "Random Replacement"
+    ],
+    "answer": 1,
+    "explanation": "Belady's anomaly occurs when increasing the number of page frames results in an increase in page faults. Stack-based algorithms like LRU (Least Recently Used) and Optimal replacement belong to inclusion algorithms and never exhibit Belady's Anomaly."
+  },
+  {
+    "branch": "CSE",
+    "subject": "Database Management Systems",
+    "topic": "ACID Properties",
+    "difficulty": "Hard",
+    "question": "In a relational database transaction, which component of the DBMS is primarily responsible for ensuring the 'Durability' property of ACID?",
+    "options": [
+      "Concurrency Control Manager",
+      "Recovery Manager and Write-Ahead Logging (WAL)",
+      "Query Optimizer",
+      "Buffer Pool Manager"
+    ],
+    "answer": 1,
+    "explanation": "Durability guarantees that once a transaction commits, its changes survive system crashes or power failures. The Recovery Manager achieves this using Write-Ahead Logging (WAL) and checkpointing to write changes to non-volatile disk storage before committing."
+  },
+  {
+    "branch": "ISE",
+    "subject": "Software Engineering",
+    "topic": "Design Principles",
+    "difficulty": "Easy",
+    "question": "In software architecture, high module cohesion and low inter-module coupling lead to which primary benefit?",
+    "options": [
+      "Higher compilation speed",
+      "Easier maintainability and modular reusability",
+      "Reduced RAM consumption",
+      "Automatic database normalization"
+    ],
+    "answer": 1,
+    "explanation": "High cohesion means a module focuses on a single, well-defined task. Low coupling means modules have minimal dependencies on each other. This combination makes software easier to maintain, test, debug, and reuse without unexpected side effects."
+  },
+  {
+    "branch": "ISE",
+    "subject": "Information Security",
+    "topic": "Cryptography",
+    "difficulty": "Medium",
+    "question": "How does asymmetric key cryptography differ fundamentally from symmetric key cryptography?",
+    "options": [
+      "Asymmetric uses one shared key; symmetric uses two mathematically linked keys",
+      "Asymmetric uses a public key for encryption and a private key for decryption",
+      "Symmetric encryption is computationally slower than asymmetric encryption",
+      "Asymmetric encryption cannot be used for digital signatures"
+    ],
+    "answer": 1,
+    "explanation": "Asymmetric cryptography (such as RSA or ECC) uses a key pair: a public key for encryption/signature verification and a mathematically related private key kept secret for decryption/signing. Symmetric cryptography relies on a single shared secret key."
+  },
+  {
+    "branch": "ISE",
+    "subject": "Web Technologies",
+    "topic": "RESTful Architecture",
+    "difficulty": "Hard",
+    "question": "Under RFC 7231 standards for HTTP/1.1 REST APIs, which set of HTTP methods are guaranteed to be idempotent?",
+    "options": [
+      "POST, PUT, DELETE",
+      "GET, HEAD, PUT, DELETE",
+      "POST, PATCH, GET",
+      "POST, GET, OPTIONS"
+    ],
+    "answer": 1,
+    "explanation": "An HTTP method is idempotent if making multiple identical requests has the same intended effect on the server state as a single request. GET, HEAD, PUT, and DELETE are idempotent. POST and PATCH are generally not idempotent."
+  },
+  {
+    "branch": "ECE",
+    "subject": "Digital Electronics",
+    "topic": "Sequential Logic",
+    "difficulty": "Easy",
+    "question": "In synchronous sequential circuits, what does 'setup time' (t_setup) of a flip-flop refer to?",
+    "options": [
+      "The time required for output Q to toggle after a clock pulse",
+      "The minimum duration data input must remain stable before the active clock edge",
+      "The minimum duration data input must remain stable after the active clock edge",
+      "The propagation delay across the reset line"
+    ],
+    "answer": 1,
+    "explanation": "Setup time (t_setup) is the minimum time window during which the data input (D) must remain stable and unchanged prior to the active clock transition to guarantee reliable latching without entering metastability."
+  },
+  {
+    "branch": "ECE",
+    "subject": "Signals & Systems",
+    "topic": "Sampling Theorem",
+    "difficulty": "Medium",
+    "question": "According to the Nyquist-Shannon Sampling Theorem, what is the minimum sampling frequency required to reconstruct a band-limited continuous signal with maximum frequency component f_max = 8 kHz?",
+    "options": [
+      "4 kHz",
+      "8 kHz",
+      "16 kHz",
+      "32 kHz"
+    ],
+    "answer": 2,
+    "explanation": "The Nyquist rate requires sampling frequency f_s >= 2 * f_max to avoid spectral aliasing. For f_max = 8 kHz, minimum f_s = 2 * 8 kHz = 16 kHz."
+  },
+  {
+    "branch": "ECE",
+    "subject": "Microprocessors",
+    "topic": "Computer Architecture",
+    "difficulty": "Hard",
+    "question": "What is the primary operational distinction between Harvard architecture and Von Neumann architecture?",
+    "options": [
+      "Harvard architecture uses a single shared bus for code and data; Von Neumann uses separated buses",
+      "Harvard architecture features physically separate memory and buses for instructions and data",
+      "Von Neumann architecture executes instructions in parallel, while Harvard cannot",
+      "Harvard architecture does not support cache memory"
+    ],
+    "answer": 1,
+    "explanation": "Harvard architecture has physically separated memory spaces and dedicated address/data buses for instructions and data. This allows simultaneous fetching of an instruction and reading/writing of data, eliminating the Von Neumann bus bottleneck."
+  },
+  {
+    "branch": "EEE",
+    "subject": "Electrical Machines",
+    "topic": "Induction Motors",
+    "difficulty": "Easy",
+    "question": "What is the operating slip (s) of a 3-phase induction motor when running at synchronous speed (N_r = N_s)?",
+    "options": [
+      "0",
+      "1",
+      "0.5",
+      "Infinity"
+    ],
+    "answer": 0,
+    "explanation": "Slip is defined as s = (N_s - N_r) / N_s. When the rotor speed (N_r) equals synchronous speed (N_s), slip s = (N_s - N_s) / N_s = 0. Under this condition, no rotor bars cut magnetic flux, resulting in zero induced torque."
+  },
+  {
+    "branch": "EEE",
+    "subject": "Power Systems",
+    "topic": "Transmission Lines",
+    "difficulty": "Medium",
+    "question": "What causes the 'Skin Effect' observed in AC power transmission conductors?",
+    "options": [
+      "Dielectric breakdown of atmospheric air",
+      "Non-uniform current distribution where current density is highest near the conductor surface",
+      "Electrostatic charge accumulation due to high ambient temperature",
+      "Corona discharge along high-voltage insulators"
+    ],
+    "answer": 1,
+    "explanation": "In alternating current conductors, alternating magnetic flux produces internal eddy currents that oppose current flow in the center and reinforce it near the outer perimeter. This causes current density to concentrate near the conductor's surface (skin effect)."
+  },
+  {
+    "branch": "EEE",
+    "subject": "Control Systems",
+    "topic": "System Stability",
+    "difficulty": "Hard",
+    "question": "In the Routh-Hurwitz stability criterion, what does the number of sign changes in the first column of the Routh array indicate?",
+    "options": [
+      "Number of poles located in the open left-half of the s-plane",
+      "Number of poles located in the open right-half of the s-plane (unstable poles)",
+      "Total number of real zeros in the transfer function",
+      "The natural frequency of oscillation"
+    ],
+    "answer": 1,
+    "explanation": "The Routh-Hurwitz criterion states that the number of sign changes in the first column of the Routh table equals the exact number of characteristic equation roots (poles) located in the right-half of the complex s-plane, causing instability."
+  },
+  {
+    "branch": "Mechanical",
+    "subject": "Thermodynamics",
+    "topic": "Heat Engines",
+    "difficulty": "Easy",
+    "question": "Which theoretical thermodynamic cycle represents the maximum achievable thermal efficiency between two operating temperatures T_hot and T_cold?",
+    "options": [
+      "Rankine Cycle",
+      "Carnot Cycle",
+      "Otto Cycle",
+      "Brayton Cycle"
+    ],
+    "answer": 1,
+    "explanation": "Carnot's theorem proves that no heat engine operating between two finite thermal reservoirs can be more efficient than a reversible Carnot engine operating between the same temperatures: Efficiency = 1 - (T_cold / T_hot)."
+  },
+  {
+    "branch": "Mechanical",
+    "subject": "Fluid Mechanics",
+    "topic": "Fluid Dynamics",
+    "difficulty": "Medium",
+    "question": "Which set of assumptions must hold true for Bernoulli's energy equation along a streamline to remain strictly valid?",
+    "options": [
+      "Compressible, viscous, rotational, and unsteady flow",
+      "Incompressible, inviscid (non-viscous), steady, and irrotational flow",
+      "Isothermal, supersonic, turbulent, and boundary-layer flow",
+      "Viscoelastic, non-Newtonian, non-uniform flow"
+    ],
+    "answer": 1,
+    "explanation": "Bernoulli's equation is derived from Euler's equation of motion under the specific assumptions that the fluid is inviscid (zero viscosity), incompressible (constant density), the flow is steady (time-invariant), and along a streamline (irrotational)."
+  },
+  {
+    "branch": "Mechanical",
+    "subject": "Strength of Materials",
+    "topic": "Bending Stresses",
+    "difficulty": "Hard",
+    "question": "In the pure bending equation (M / I = sigma / y = E / R), what does the term 'y' physically represent?",
+    "options": [
+      "Deflection of the beam at midspan",
+      "Distance of the fiber from the neutral axis",
+      "Modulus of resilience",
+      "Polar moment of inertia"
+    ],
+    "answer": 1,
+    "explanation": "In the flexure formula, 'y' is the perpendicular distance from the neutral axis (where bending stress sigma = 0) to the fiber being analyzed. Maximum bending stress occurs at the outermost fiber where y is maximum."
+  },
+  {
+    "branch": "Civil",
+    "subject": "Structural Analysis",
+    "topic": "Beams & Bending",
+    "difficulty": "Easy",
+    "question": "For a simply supported beam of span length L carrying a uniformly distributed load of w per unit length, what is the maximum bending moment occurring at midspan?",
+    "options": [
+      "w * L / 2",
+      "w * L^2 / 4",
+      "w * L^2 / 8",
+      "w * L^2 / 12"
+    ],
+    "answer": 2,
+    "explanation": "For a simply supported beam with UDL, support reactions are R_A = R_B = w*L / 2. Taking moments at midspan (x = L/2): M_max = (w*L/2)*(L/2) - w*(L/2)*(L/4) = w*L^2 / 8."
+  },
+  {
+    "branch": "Civil",
+    "subject": "Concrete Technology",
+    "topic": "Mix Design & Strength",
+    "difficulty": "Medium",
+    "question": "According to Abrams' Law, what is the single most critical factor governing the compressive strength of fully compacted concrete?",
+    "options": [
+      "Total aggregate surface area",
+      "Water-cement (w/c) ratio by mass",
+      "Curing temperature during first hour",
+      "Color of Portland cement clinker"
+    ],
+    "answer": 1,
+    "explanation": "Abrams' Law states that for workable concrete, the compressive strength depends inversely on the water-cement ratio: lower w/c ratio yields higher density, lower capillary porosity, and significantly higher compressive strength."
+  },
+  {
+    "branch": "Civil",
+    "subject": "Geotechnical Engineering",
+    "topic": "Soil Mechanics",
+    "difficulty": "Hard",
+    "question": "In soil mechanics, which fundamental law governs the rate of laminar flow of water through porous saturated soil media?",
+    "options": [
+      "Hooke's Law",
+      "Darcy's Law (v = k * i)",
+      "Stokes' Law",
+      "Pascal's Law"
+    ],
+    "answer": 1,
+    "explanation": "Darcy's Law states that the apparent velocity of laminar groundwater discharge through saturated soil is directly proportional to the hydraulic gradient: v = k * i, where k is the coefficient of permeability and i is the hydraulic gradient."
+  },
+  {
+    "branch": "AI & ML",
+    "subject": "Machine Learning",
+    "topic": "Supervised Learning",
+    "difficulty": "Easy",
+    "question": "What is the primary effect of adding an L2 regularization penalty (Ridge regularization) to a linear regression loss function?",
+    "options": [
+      "Forces unimportant feature weights strictly to zero for sparse selection",
+      "Shrinks weight magnitudes toward zero to prevent overfitting without strict sparsity",
+      "Increases model variance on unseen test distributions",
+      "Eliminates the need for gradient descent"
+    ],
+    "answer": 1,
+    "explanation": "L2 regularization (Ridge) adds the squared magnitude of coefficients (lambda * sum(w_i^2)) to the cost function. It penalizes large weights and pulls them smoothly toward zero, reducing model complexity and variance without forcing them strictly to zero (unlike L1 Lasso)."
+  },
+  {
+    "branch": "AI & ML",
+    "subject": "Deep Learning",
+    "topic": "Activation Functions",
+    "difficulty": "Medium",
+    "question": "Why did the Rectified Linear Unit (ReLU: f(x) = max(0, x)) widely replace Sigmoid and Tanh activations in deep neural network hidden layers?",
+    "options": [
+      "ReLU produces bounded outputs between 0 and 1",
+      "ReLU maintains a constant derivative of 1 for positive inputs, mitigating the vanishing gradient problem",
+      "ReLU is differentiable everywhere including x = 0",
+      "ReLU has zero computational cost"
+    ],
+    "answer": 1,
+    "explanation": "Sigmoid and Tanh functions saturate for large positive or negative activations where their gradients approach zero, causing vanishing gradients during backpropagation across many layers. ReLU has a constant derivative of 1 for x > 0, enabling effective training of deep architectures."
+  },
+  {
+    "branch": "AI & ML",
+    "subject": "Model Evaluation",
+    "topic": "Classification Metrics",
+    "difficulty": "Hard",
+    "question": "In an imbalanced classification scenario (e.g. cancer detection where positive cases are 0.1%), why is the F1-Score preferable to Accuracy?",
+    "options": [
+      "Accuracy penalizes false positives more than false negatives",
+      "F1-Score is the harmonic mean of Precision and Recall, balancing both false positives and false negatives",
+      "F1-Score scales exponentially with total dataset size",
+      "Accuracy cannot be computed on binary targets"
+    ],
+    "answer": 1,
+    "explanation": "In highly skewed datasets, a naive model predicting only the majority class can achieve 99.9% accuracy while completely failing to detect positives. F1-Score combines Precision (correct positive predictions) and Recall (capture rate of true positives) via their harmonic mean."
+  },
+  {
+    "branch": "AI & DS",
+    "subject": "Data Science & Statistics",
+    "topic": "Feature Engineering",
+    "difficulty": "Easy",
+    "question": "When preprocessing nominal categorical variables with no inherent order (such as 'City': Bangalore, Pune, Hyderabad), which encoding technique is standard to avoid introducing false numerical ranking?",
+    "options": [
+      "Label / Ordinal Encoding",
+      "One-Hot Encoding",
+      "Min-Max Normalization",
+      "Box-Cox Transformation"
+    ],
+    "answer": 1,
+    "explanation": "One-Hot Encoding creates separate binary indicator columns (0 or 1) for each category, preventing the machine learning algorithm from incorrectly inferring an ordinal relationship (e.g., City 3 > City 1)."
+  },
+  {
+    "branch": "AI & DS",
+    "subject": "Probability & Statistics",
+    "topic": "Inferential Statistics",
+    "difficulty": "Medium",
+    "question": "According to the Central Limit Theorem (CLT), what happens to the distribution of sample means as sample size n increases (typically n >= 30)?",
+    "options": [
+      "It matches the exact raw distribution of the population",
+      "It approximates a Normal distribution regardless of the underlying population shape",
+      "Its standard error increases proportionally with sqrt(n)",
+      "It collapses into a uniform discrete distribution"
+    ],
+    "answer": 1,
+    "explanation": "The Central Limit Theorem establishes that given a sufficiently large sample size (typically n >= 30), the sampling distribution of the mean will be approximately normally distributed with mean mu and standard error sigma / sqrt(n), regardless of the population distribution shape."
+  },
+  {
+    "branch": "AI & DS",
+    "subject": "Ensemble Methods",
+    "topic": "Random Forest",
+    "difficulty": "Hard",
+    "question": "How does Random Forest reduce the variance of individual decision tree predictors without increasing bias significantly?",
+    "options": [
+      "By training trees sequentially on previous residuals (boosting)",
+      "By combining Bootstrap Aggregation (bagging) with random feature subspace sampling at each split",
+      "By pruning all leaf nodes down to a single root depth",
+      "By replacing continuous features with principal components"
+    ],
+    "answer": 1,
+    "explanation": "Random Forest builds multiple decorrelated decision trees on bootstrap samples of the training data. At each split, only a random subset of features (typically sqrt(p)) is considered. Averaging their predictions decreases variance while maintaining low bias."
+  },
+  {
+    "branch": "Chemical",
+    "subject": "Chemical Reaction Engineering",
+    "topic": "Reactors",
+    "difficulty": "Easy",
+    "question": "For an isothermal liquid-phase reaction with positive reaction order (n > 0), which ideal reactor requires a smaller volume to achieve the same fractional conversion?",
+    "options": [
+      "Continuous Stirred-Tank Reactor (CSTR)",
+      "Plug Flow Reactor (PFR)",
+      "Both require identical volume",
+      "Fluidized Bed Reactor without catalyst"
+    ],
+    "answer": 1,
+    "explanation": "In a PFR, reactant concentration drops gradually from inlet to outlet, maintaining higher average reaction rates throughout the reactor. In a CSTR, reactant concentration drops immediately to the lowest outlet level, requiring larger reactor volume for positive-order reactions."
+  },
+  {
+    "branch": "Chemical",
+    "subject": "Mass Transfer",
+    "topic": "Distillation",
+    "difficulty": "Medium",
+    "question": "In the McCabe-Thiele graphical method for binary distillation column design, what does the intersection of the feed line (q-line) with the equilibrium curve determine?",
+    "options": [
+      "Total column height in meters",
+      "Operating condition and minimum reflux ratio limit (pinch point)",
+      "Tray weep point velocity",
+      "Reboiler steam condensation temperature"
+    ],
+    "answer": 1,
+    "explanation": "The q-line represents the thermal condition of the feed stream. Its intersection with the vapor-liquid equilibrium curve determines the operating pinch point and the minimum reflux ratio required for binary separation."
+  },
+  {
+    "branch": "Chemical",
+    "subject": "Heat Transfer",
+    "topic": "Heat Exchangers",
+    "difficulty": "Hard",
+    "question": "Why is the Logarithmic Mean Temperature Difference (LMTD) for a counter-current heat exchanger consistently higher than or equal to that of a co-current (parallel-flow) heat exchanger under identical inlet and outlet temperatures?",
+    "options": [
+      "Counter-current flow maximizes fluid viscosity",
+      "Counter-current flow maintains a more uniform driving temperature difference across the entire heat exchange area",
+      "Co-current flow prevents wall fouling",
+      "Counter-current exchangers violate Fourier's law"
+    ],
+    "answer": 1,
+    "explanation": "In counter-current flow, the coldest entering fluid is warmed by the cooler exiting fluid, while the warmest entering fluid heats the exiting hot fluid. This preserves a larger, more uniform thermal gradient (LMTD) throughout the unit, yielding higher heat transfer efficiency."
+  },
+  {
+    "branch": "Biotechnology",
+    "subject": "Molecular Biology",
+    "topic": "PCR Technology",
+    "difficulty": "Easy",
+    "question": "What is the correct chronological sequence of steps in one standard cycle of Polymerase Chain Reaction (PCR)?",
+    "options": [
+      "Annealing -> Extension -> Denaturation",
+      "Denaturation (~95 deg C) -> Annealing (~55 deg C) -> Extension (~72 deg C)",
+      "Extension -> Denaturation -> Annealing",
+      "Ligation -> Digestion -> Transformation"
+    ],
+    "answer": 1,
+    "explanation": "A standard PCR cycle consists of: 1) Denaturation (~94-98 deg C) to separate double-stranded DNA; 2) Annealing (~50-65 deg C) for primers to bind to complementary sequences; 3) Extension (~72 deg C) where Taq DNA polymerase synthesizes new strands."
+  },
+  {
+    "branch": "Biotechnology",
+    "subject": "Bioprocess Engineering",
+    "topic": "Fermentation Kinetics",
+    "difficulty": "Medium",
+    "question": "In Monod microbial growth kinetics (mu = mu_max * S / (K_s + S)), what does the saturation constant K_s physically signify?",
+    "options": [
+      "The maximum specific growth rate achieved by the culture",
+      "The substrate concentration at which the specific growth rate reaches half of mu_max",
+      "The total yield coefficient of biomass per gram of substrate",
+      "The maintenance energy coefficient"
+    ],
+    "answer": 1,
+    "explanation": "The Monod constant K_s represents the substrate concentration at which the specific growth rate mu equals 0.5 * mu_max. A smaller K_s indicates higher affinity of the microorganism for the limiting substrate."
+  },
+  {
+    "branch": "Biotechnology",
+    "subject": "Genetic Engineering",
+    "topic": "Recombinant DNA",
+    "difficulty": "Hard",
+    "question": "What unique structural characteristic is typical of recognition sites cleaved by Type II Restriction Endonucleases like EcoRI?",
+    "options": [
+      "High adenine-rich homopolymeric repeats",
+      "Palindromic sequences with two-fold rotational symmetry",
+      "Single-stranded hairpin loops",
+      "Poly-A tails followed by GC clamp"
+    ],
+    "answer": 1,
+    "explanation": "Type II restriction endonucleases recognize specific short double-stranded DNA sequences (typically 4-8 base pairs) that are palindromic (reading identically 5' to 3' on both complementary strands, e.g., 5'-GAATTC-3' for EcoRI)."
+  },
+  {
+    "branch": "Automobile",
+    "subject": "IC Engines",
+    "topic": "Engine Cycles",
+    "difficulty": "Easy",
+    "question": "Why do Diesel (Compression Ignition) engines operate at significantly higher compression ratios (14:1 to 22:1) compared to Petrol (Spark Ignition) engines (8:1 to 12:1)?",
+    "options": [
+      "Diesel fuel evaporates much faster than petrol",
+      "Compression heat alone must raise air temperature above the auto-ignition point of injected diesel fuel",
+      "Diesel engines use spark plugs with lower voltage",
+      "Higher compression decreases thermal efficiency"
+    ],
+    "answer": 1,
+    "explanation": "In Diesel engines, only air is compressed during the compression stroke. The compression ratio must be high enough to heat the air above the self-ignition temperature of diesel fuel, so combustion occurs spontaneously upon fuel injection without a spark plug."
+  },
+  {
+    "branch": "Automobile",
+    "subject": "Automotive Transmission",
+    "topic": "Chassis & Drivetrain",
+    "difficulty": "Medium",
+    "question": "What is the primary operational purpose of an automotive differential gear assembly installed on a drive axle?",
+    "options": [
+      "To engage reverse gear during parking",
+      "To allow outer and inner drive wheels to rotate at different speeds when cornering",
+      "To increase engine RPM by a fixed multiplier",
+      "To disengage the clutch automatically"
+    ],
+    "answer": 1,
+    "explanation": "When a vehicle rounds a curve, the outer wheel travels along a longer arc than the inner wheel. The differential permits the two drive wheels to rotate at different speeds while delivering continuous driving torque to both wheels."
+  },
+  {
+    "branch": "Automobile",
+    "subject": "Vehicle Safety Systems",
+    "topic": "Braking Systems",
+    "difficulty": "Hard",
+    "question": "How does an Anti-Lock Braking System (ABS) prevent loss of directional control during panic braking?",
+    "options": [
+      "By applying continuous maximum hydraulic pressure to lock all 4 wheels simultaneously",
+      "By modulating hydraulic brake pressure in rapid pulses to prevent wheel lockup and preserve tire cornering traction",
+      "By shifting the gearbox into neutral automatically",
+      "By inflating the steering wheel airbag"
+    ],
+    "answer": 1,
+    "explanation": "When a tire locks and skids, its lateral cornering grip drops close to zero, causing loss of steering control. ABS monitors wheel speed sensors and modulates brake pressure rapidly, keeping the slip ratio within an optimal range where both braking and steering capabilities are maintained."
+  },
+  {
+    "branch": "Aerospace",
+    "subject": "Aerodynamics",
+    "topic": "Airfoil Theory",
+    "difficulty": "Easy",
+    "question": "According to classic aerodynamic circulation theory and Bernoulli's principle, how does a cambered airfoil produce positive lift at positive angle of attack?",
+    "options": [
+      "Air travels slower over the upper surface, creating high pressure above the wing",
+      "Higher flow velocity over the curved upper surface creates lower static pressure compared to the lower surface",
+      "Gravity exerts an upward buoyant force on hot fuel in the wings",
+      "Exhaust thrust pushes the wing vertically"
+    ],
+    "answer": 1,
+    "explanation": "Due to camber and angle of attack, airflow over the upper convex surface accelerates, creating a region of reduced static pressure according to Bernoulli. The resulting pressure differential between the lower and upper surfaces produces net aerodynamic lift."
+  },
+  {
+    "branch": "Aerospace",
+    "subject": "Propulsion",
+    "topic": "Gas Turbine Engines",
+    "difficulty": "Medium",
+    "question": "Why do modern commercial airliners utilize High-Bypass Ratio Turbofan engines instead of pure Turbojet engines for subsonic cruise?",
+    "options": [
+      "High-bypass turbofans operate at higher supersonic speeds",
+      "Bypassing mass airflow around the core produces higher propulsive efficiency, lower specific fuel consumption, and reduced noise",
+      "Turbojets cannot operate at high altitudes",
+      "High-bypass engines eliminate the need for a turbine"
+    ],
+    "answer": 1,
+    "explanation": "Propulsive efficiency is maximized when the exhaust jet velocity is close to the aircraft flight speed. High-bypass turbofans accelerate a large mass of bypass air to moderate velocities, providing high thrust with significantly lower fuel burn (TSFC) and substantially reduced jet noise."
+  },
+  {
+    "branch": "Aerospace",
+    "subject": "Flight Mechanics",
+    "topic": "Aircraft Stability",
+    "difficulty": "Hard",
+    "question": "For an aircraft to possess longitudinal static stability without active flight computer augmentation, where must the aircraft Center of Gravity (CG) be positioned relative to the Aerodynamic Center (neutral point)?",
+    "options": [
+      "Directly behind the neutral point",
+      "Ahead of the neutral point (producing a positive static margin)",
+      "Directly on the wing trailing edge",
+      "At the center of the vertical tail"
+    ],
+    "answer": 1,
+    "explanation": "Longitudinal static stability requires that any pitch-up disturbance generates a restoring pitch-down aerodynamic moment (dCm/dalpha < 0). This condition is satisfied when the Center of Gravity is located forward of the aircraft neutral point, creating a positive static margin."
+  },
+  {
+    "branch": "Robotics & Automation",
+    "subject": "Robot Kinematics",
+    "topic": "Kinematic Modeling",
+    "difficulty": "Easy",
+    "question": "In robot kinematics, what is the Denavit-Hartenberg (D-H) convention primarily used for?",
+    "options": [
+      "Calculating electric motor battery drainage",
+      "Establishing standard coordinate frames attached to spatial links to model forward kinematics via 4 parameters",
+      "Measuring robot payload weight limits",
+      "Designing hydraulic pump valves"
+    ],
+    "answer": 1,
+    "explanation": "The D-H convention is a systematic mathematical framework that attaches coordinate frames to successive links of a kinematic chain, parameterizing link geometry with 4 variables (link length, link twist, link offset, and joint angle) to compute the forward kinematic transformation."
+  },
+  {
+    "branch": "Robotics & Automation",
+    "subject": "Sensors & Actuators",
+    "topic": "Motors & Control",
+    "difficulty": "Medium",
+    "question": "What is the critical advantage of using a Closed-Loop Servo Motor with optical encoder feedback over an Open-Loop Stepper Motor in robotic arms?",
+    "options": [
+      "Servo motors cannot rotate more than 180 degrees",
+      "Continuous position/velocity feedback prevents undetected stall errors and missed steps under variable payload torque",
+      "Open-loop steppers require liquid cooling",
+      "Servos do not require microcontrollers"
+    ],
+    "answer": 1,
+    "explanation": "An open-loop stepper motor moves blind: if load torque exceeds motor torque, the motor loses synchronization (misses steps) with no error detected. A closed-loop servo continuously compares actual shaft position from an encoder with target position, adjusting current to correct errors."
+  },
+  {
+    "branch": "Robotics & Automation",
+    "subject": "Industrial Automation",
+    "topic": "PID Control",
+    "difficulty": "Hard",
+    "question": "In a Proportional-Integral-Derivative (PID) controller governing an automated robotic joint, what is the primary role of the Derivative (D) control term?",
+    "options": [
+      "Eliminates steady-state offset error",
+      "Predicts future error based on rate of change, providing damping to reduce overshoot and oscillation",
+      "Multiplies the static error by an infinite constant",
+      "Provides constant feedforward power regardless of sensor input"
+    ],
+    "answer": 1,
+    "explanation": "The Derivative term is proportional to the time rate of change of the error (d e(t) / dt). By anticipating future error trends, it introduces dynamic damping into the control loop, which decreases system overshoot and stabilizes transient oscillations."
+  },
+  {
+    "branch": "CSE",
+    "subject": "Computer Networks",
+    "topic": "Transport Layer",
+    "difficulty": "Easy",
+    "question": "In the TCP/IP protocol suite, which header control flag is transmitted by a client to initiate a three-way handshake connection with a server?",
+    "options": [
+      "ACK",
+      "SYN",
+      "FIN",
+      "RST"
+    ],
+    "answer": 1,
+    "explanation": "The client initiates a TCP connection by sending an initial segment with the SYN (Synchronize) control flag set. The server responds with SYN-ACK, and the client completes the handshake with ACK."
+  },
+  {
+    "branch": "CSE",
+    "subject": "Data Structures & Algorithms",
+    "topic": "Sorting Algorithms",
+    "difficulty": "Easy",
+    "question": "Which comparison-based sorting algorithm guarantees O(n log n) worst-case time complexity while performing the sort in-place with O(1) auxiliary space?",
+    "options": [
+      "Merge Sort",
+      "Quick Sort",
+      "Heap Sort",
+      "Bubble Sort"
+    ],
+    "answer": 2,
+    "explanation": "Heap Sort builds a binary heap in-place within the array and performs successive extractions, guaranteeing O(n log n) worst-case runtime using only O(1) auxiliary memory."
+  },
+  {
+    "branch": "CSE",
+    "subject": "Computer Organization & Architecture",
+    "topic": "Pipelining",
+    "difficulty": "Medium",
+    "question": "In a classical RISC processor instruction pipeline (IF, ID, EX, MEM, WB), what hazard arises when an instruction requires the result of an earlier instruction that has not yet completed execution?",
+    "options": [
+      "Structural Hazard",
+      "Data Hazard (Read-After-Write)",
+      "Control Hazard",
+      "Resource Conflict Hazard"
+    ],
+    "answer": 1,
+    "explanation": "A Read-After-Write (RAW) data hazard occurs when an instruction depends on data produced by an earlier in-flight instruction before that value is committed back to the register file."
+  },
+  {
+    "branch": "CSE",
+    "subject": "Theory of Computation",
+    "topic": "Automata & Grammars",
+    "difficulty": "Medium",
+    "question": "In the Chomsky hierarchy of formal languages, which theoretical class of automata recognizes Context-Free Languages (CFLs)?",
+    "options": [
+      "Deterministic Finite Automata (DFA)",
+      "Non-Deterministic Pushdown Automata (NPDA)",
+      "Linear Bounded Automata (LBA)",
+      "Turing Machine"
+    ],
+    "answer": 1,
+    "explanation": "Pushdown Automata (PDAs), which augment a finite-state machine with an unbounded LIFO stack storage, recognize Context-Free Languages generated by Context-Free Grammars."
+  },
+  {
+    "branch": "CSE",
+    "subject": "Database Management Systems",
+    "topic": "Indexing & B+ Trees",
+    "difficulty": "Medium",
+    "question": "Why are B+ Trees widely preferred over standard B-Trees for disk-based relational database table indexing?",
+    "options": [
+      "All record pointers are stored only in the root node",
+      "Leaf nodes are linked in a sequential doubly-linked list enabling rapid range queries",
+      "B+ Trees have an unbounded height regardless of fan-out",
+      "B+ Trees eliminate the need for write-ahead logging"
+    ],
+    "answer": 1,
+    "explanation": "In B+ Trees, internal nodes store only navigation keys (maximizing fan-out and minimizing disk I/O), while all actual data records/pointers reside at the leaf nodes, which are linked together in a linked list for rapid sequential range scans."
+  },
+  {
+    "branch": "CSE",
+    "subject": "Operating Systems",
+    "topic": "Deadlock Handling",
+    "difficulty": "Hard",
+    "question": "In Dijkstra's Banker's algorithm for deadlock avoidance, a system state is formally defined as 'safe' if and only if:",
+    "options": [
+      "No processes are currently executing in their critical sections",
+      "There exists at least one allocation sequence that allows every process to complete without deadlocking",
+      "Total available resources equal total requested resources",
+      "Every process holds mutual exclusion locks on all requested devices"
+    ],
+    "answer": 1,
+    "explanation": "A state is safe if there exists at least one safe sequence <P1, P2, ..., Pn> of processes such that the remaining resource requests of each process can be satisfied using currently available resources plus resources released by earlier processes."
+  },
+  {
+    "branch": "CSE",
+    "subject": "Software Engineering & System Design",
+    "topic": "Distributed Systems",
+    "difficulty": "Hard",
+    "question": "According to Brewer's CAP Theorem, when a network partition (P) occurs in an asynchronous distributed data store, the system must trade off between which two guarantees?",
+    "options": [
+      "Performance and Security",
+      "Consistency (linearizability) and Availability (every non-failing node returns a non-error response)",
+      "Atomicity and Durability",
+      "Throughput and Latency"
+    ],
+    "answer": 1,
+    "explanation": "During an unavoidable network partition (P), distributed nodes cannot communicate. The system must choose either to reject incoming requests to prevent serving stale data (favoring Consistency) or accept requests without synchronization (favoring Availability)."
+  },
+  {
+    "branch": "ISE",
+    "subject": "Cloud Computing",
+    "topic": "Cloud Service Models",
+    "difficulty": "Easy",
+    "question": "In cloud computing architecture, which service model provides raw virtualized hardware (VMs, block storage, networking) where the customer manages the OS, runtime, and application layers?",
+    "options": [
+      "SaaS (Software as a Service)",
+      "PaaS (Platform as a Service)",
+      "IaaS (Infrastructure as a Service)",
+      "FaaS (Function as a Service)"
+    ],
+    "answer": 2,
+    "explanation": "Infrastructure as a Service (IaaS, such as AWS EC2 or Google Compute Engine) provisions virtualized compute resources, leaving operating system installation, configuration, runtime management, and applications under customer control."
+  },
+  {
+    "branch": "ISE",
+    "subject": "Information Retrieval",
+    "topic": "TF-IDF Vectorization",
+    "difficulty": "Easy",
+    "question": "In natural language processing and search engine indexing, what does the Inverse Document Frequency (IDF) metric evaluate for a term?",
+    "options": [
+      "How frequently the term appears in a single document",
+      "How common or rare a term is across the entire document collection",
+      "The exact grammatical part of speech of the term",
+      "The reading grade level of the document"
+    ],
+    "answer": 1,
+    "explanation": "IDF diminishes the weight of terms that occur very frequently across all documents (such as 'the', 'is') and elevates the importance of terms that occur rarely, providing high discriminatory power."
+  },
+  {
+    "branch": "ISE",
+    "subject": "Information Security",
+    "topic": "Application Security",
+    "difficulty": "Medium",
+    "question": "Which defensive programming practice is universally regarded as the primary defense against SQL Injection (SQLi) vulnerabilities in web applications?",
+    "options": [
+      "Client-side JavaScript input trimming",
+      "Parameterized queries (Prepared Statements) with type binding",
+      "Storing database passwords using Base64 encoding",
+      "Enabling CORS headers on all HTTP responses"
+    ],
+    "answer": 1,
+    "explanation": "Parameterized queries (prepared statements) ensure that the database engine treats user input strictly as literal parameter data rather than executable SQL syntax, preventing injection even if special characters are present."
+  },
+  {
+    "branch": "ISE",
+    "subject": "Data Mining & Warehousing",
+    "topic": "OLAP & Schemas",
+    "difficulty": "Medium",
+    "question": "In data warehouse dimensional modeling, how does a Snowflake schema differ structurally from a Star schema?",
+    "options": [
+      "A Snowflake schema has multiple centralized fact tables",
+      "Dimension tables in a Snowflake schema are normalized into sub-dimension tables",
+      "A Snowflake schema eliminates primary keys",
+      "A Snowflake schema cannot store numerical metrics"
+    ],
+    "answer": 1,
+    "explanation": "In a Star schema, dimension tables are denormalized for query performance. In a Snowflake schema, dimension tables are normalized into multiple related tables, reducing data redundancy at the cost of additional join operations."
+  },
+  {
+    "branch": "ISE",
+    "subject": "Software Testing",
+    "topic": "Test Methodologies",
+    "difficulty": "Medium",
+    "question": "In white-box software testing, which coverage criterion guarantees that every decision branch (both true and false outcomes) has been evaluated at least once?",
+    "options": [
+      "Statement Coverage",
+      "Branch/Decision Coverage",
+      "Path Coverage",
+      "Boundary Value Coverage"
+    ],
+    "answer": 1,
+    "explanation": "Branch (or Decision) Coverage tests every conditional branch of every control statement (evaluating both true and false paths) to confirm complete execution flow verification."
+  },
+  {
+    "branch": "ISE",
+    "subject": "Information Security",
+    "topic": "Network Attacks",
+    "difficulty": "Hard",
+    "question": "How does an Address Resolution Protocol (ARP) Poisoning attack compromise local network security?",
+    "options": [
+      "It floods the DNS root servers with UDP amplification packets",
+      "An attacker transmits forged ARP replies linking the attacker's MAC address to the IP address of the default gateway",
+      "It cracks WPA3 Wi-Fi encryption keys using dictionary attacks",
+      "It modifies the BGP routing tables of global internet service providers"
+    ],
+    "answer": 1,
+    "explanation": "Because ARP is stateless and unauthenticated, devices accept unsolicited ARP updates. An attacker broadcasts forged ARP messages associating their MAC address with the gateway's IP, intercepting all local network traffic in a Man-in-the-Middle attack."
+  },
+  {
+    "branch": "ISE",
+    "subject": "Big Data Technologies",
+    "topic": "Hadoop & Spark",
+    "difficulty": "Hard",
+    "question": "In Apache Spark's distributed computation engine, what is the primary operational characteristic of a 'Wide' transformation dependency?",
+    "options": [
+      "Wide transformations execute without worker nodes",
+      "Wide transformations require a 'shuffle' phase that redistributes data across cluster partitions over the network",
+      "Narrow transformations cannot be cached in memory",
+      "Wide transformations only apply to streaming data"
+    ],
+    "answer": 1,
+    "explanation": "Narrow transformations (e.g. map, filter) process data within local partitions without data movement. Wide transformations (e.g. groupByKey, reduceByKey) require data from multiple partitions to be grouped, triggering an expensive cross-network shuffle operation."
+  },
+  {
+    "branch": "ECE",
+    "subject": "Analog Electronics",
+    "topic": "Operational Amplifiers",
+    "difficulty": "Easy",
+    "question": "What is the theoretical input impedance of an ideal operational amplifier (Op-Amp)?",
+    "options": [
+      "Zero ohms",
+      "50 ohms",
+      "Infinite ohms",
+      "1 megaohm"
+    ],
+    "answer": 2,
+    "explanation": "An ideal operational amplifier exhibits infinite input impedance (drawing zero input current), zero output impedance, infinite open-loop gain, and infinite bandwidth."
+  },
+  {
+    "branch": "ECE",
+    "subject": "Digital Communication",
+    "topic": "Modulation Schemes",
+    "difficulty": "Easy",
+    "question": "Which digital modulation technique alters the frequency of a sinusoidal carrier between discrete values in accordance with incoming binary data?",
+    "options": [
+      "Amplitude Shift Keying (ASK)",
+      "Frequency Shift Keying (FSK)",
+      "Phase Shift Keying (PSK)",
+      "Pulse Code Modulation (PCM)"
+    ],
+    "answer": 1,
+    "explanation": "Frequency Shift Keying (FSK) represents binary 1s and 0s by shifting the carrier frequency between two distinct values while keeping the amplitude and phase constant."
+  },
+  {
+    "branch": "ECE",
+    "subject": "Semiconductor Physics",
+    "topic": "PN Junction Diodes",
+    "difficulty": "Medium",
+    "question": "In a reverse-biased PN junction diode, what physical mechanism causes Zener breakdown at low reverse breakdown voltages (< 5-6 V)?",
+    "options": [
+      "Impact ionization of covalent bonds by accelerated electrons",
+      "Quantum mechanical tunneling of valence electrons across a narrow depletion layer under high electric field",
+      "Thermal runaway caused by high ambient temperature",
+      "Recombination of minority carriers in the neutral regions"
+    ],
+    "answer": 1,
+    "explanation": "In heavily doped PN junctions with an extremely narrow depletion layer, moderate reverse voltages produce electric field intensities exceeding 10^6 V/m, causing valence electrons to tunnel directly into the conduction band."
+  },
+  {
+    "branch": "ECE",
+    "subject": "Electromagnetics & Antennas",
+    "topic": "Wave Propagation",
+    "difficulty": "Medium",
+    "question": "What is the characteristic intrinsic impedance (eta_0) of electromagnetic wave propagation in free space (vacuum)?",
+    "options": [
+      "50 ohms",
+      "75 ohms",
+      "Approximately 377 ohms (120*pi)",
+      "Infinite ohms"
+    ],
+    "answer": 2,
+    "explanation": "The intrinsic impedance of free space is defined as eta_0 = sqrt(mu_0 / epsilon_0) approx 120*pi approx 376.73 ohms (conventionally rounded to 377 ohms)."
+  },
+  {
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "topic": "CMOS Logic",
+    "difficulty": "Medium",
+    "question": "In static CMOS digital logic design, why is the channel width (W) of a PMOS transistor designed to be approximately 2 to 3 times wider than that of an NMOS transistor?",
+    "options": [
+      "To reduce gate leakage current in the PMOS",
+      "Because hole mobility in silicon is 2 to 3 times lower than electron mobility",
+      "To increase the threshold voltage of the NMOS",
+      "Because PMOS transistors operate at higher supply voltages"
+    ],
+    "answer": 1,
+    "explanation": "Electron mobility (mu_n) in silicon is roughly 2.5 times higher than hole mobility (mu_p). To balance drive currents and achieve equal rise and fall propagation times, the PMOS channel width W_p is increased proportionally."
+  },
+  {
+    "branch": "ECE",
+    "subject": "Digital Signal Processing",
+    "topic": "Filters & FFT",
+    "difficulty": "Hard",
+    "question": "In Finite Impulse Response (FIR) digital filter design, what structural condition guarantees an exact linear phase response across all frequencies?",
+    "options": [
+      "All poles must lie strictly outside the unit circle",
+      "The impulse response h[n] must possess even or odd symmetry around its center point",
+      "The filter must use recursive feedback delay taps",
+      "The cutoff frequency must equal the Nyquist rate"
+    ],
+    "answer": 1,
+    "explanation": "An FIR filter exhibits exact linear phase (constant group delay) if and only if its impulse response coefficients satisfy even symmetry h[n] = h[N - 1 - n] or odd symmetry h[n] = -h[N - 1 - n]."
+  },
+  {
+    "branch": "ECE",
+    "subject": "Wireless Communication",
+    "topic": "Cellular Technologies",
+    "difficulty": "Hard",
+    "question": "In 4G LTE and 5G cellular communication systems, why is Orthogonal Frequency Division Multiplexing (OFDM) resilient to multipath frequency-selective fading channels?",
+    "options": [
+      "It increases the symbol rate to exceed the channel coherence time",
+      "It divides a wideband channel into multiple orthogonal narrowband flat-fading subchannels and appends a cyclic prefix",
+      "It replaces radio frequency waves with infrared optical links",
+      "It eliminates the need for power amplifiers at the base station"
+    ],
+    "answer": 1,
+    "explanation": "OFDM transforms a wideband frequency-selective channel into numerous orthogonal narrowband subcarriers that each experience flat fading. A Cyclic Prefix longer than the channel delay spread eliminates inter-symbol interference (ISI)."
+  },
+  {
+    "branch": "EEE",
+    "subject": "Circuit Theory",
+    "topic": "Network Theorems",
+    "difficulty": "Easy",
+    "question": "According to Thevenin's Theorem, any linear active two-terminal electrical network can be replaced by an equivalent circuit consisting of:",
+    "options": [
+      "A single current source in parallel with an impedance",
+      "A single independent voltage source in series with an impedance",
+      "Two capacitors in series with an inductor",
+      "A voltage source in parallel with a diode"
+    ],
+    "answer": 1,
+    "explanation": "Thevenin's theorem states that any linear two-terminal circuit containing independent sources and linear impedances can be simplified to an equivalent open-circuit voltage source (V_th) in series with an equivalent impedance (Z_th)."
+  },
+  {
+    "branch": "EEE",
+    "subject": "Electrical Measurements",
+    "topic": "Instruments",
+    "difficulty": "Easy",
+    "question": "Which measuring instrument is capable of measuring the true RMS values of both direct current (DC) and alternating current (AC) with high precision?",
+    "options": [
+      "Permanent Magnet Moving Coil (PMMC) meter",
+      "Electrodynamometer instrument",
+      "Induction type watt-hour meter",
+      "Moving coil galvanometer with zero shunt"
+    ],
+    "answer": 1,
+    "explanation": "Electrodynamometer instruments use fixed and moving air-core coils where deflecting torque is proportional to the square of current (i^2), enabling true RMS measurement on both AC and DC waveforms."
+  },
+  {
+    "branch": "EEE",
+    "subject": "Power Electronics",
+    "topic": "Thyristors & Inverters",
+    "difficulty": "Medium",
+    "question": "In a Silicon Controlled Rectifier (SCR), how does latching current differ functionally from holding current?",
+    "options": [
+      "Latching current is associated with turn-off; holding current is associated with turn-on",
+      "Latching current is the minimum anode current required to transition from OFF to ON; holding current is the minimum current to maintain conduction when the gate signal is removed",
+      "Holding current is always greater than latching current",
+      "Both represent identical values in all thyristor datasheets"
+    ],
+    "answer": 1,
+    "explanation": "Latching current (I_L) is the minimum anode current needed to latch the SCR into conduction during turn-on before gate drive is removed. Holding current (I_H) is the minimum current below which an active SCR turns off (I_L > I_H)."
+  },
+  {
+    "branch": "EEE",
+    "subject": "Electrical Machines",
+    "topic": "Transformers",
+    "difficulty": "Medium",
+    "question": "In power and distribution transformers, why is silicon (approx 3-4%) alloyed into the laminated steel core?",
+    "options": [
+      "To increase mechanical ductility during winding",
+      "To increase electrical resistivity, thereby reducing eddy current losses",
+      "To eliminate hysteresis loss completely",
+      "To decrease the Curie temperature of the magnetic core"
+    ],
+    "answer": 1,
+    "explanation": "Adding silicon to electrical steel increases the resistivity of the material without compromising magnetic permeability, substantially reducing induced eddy current circulation and associated core heating losses."
+  },
+  {
+    "branch": "EEE",
+    "subject": "Control Systems",
+    "topic": "Frequency Response",
+    "difficulty": "Medium",
+    "question": "In a Bode magnitude plot, what is the asymptotic high-frequency slope introduced by a single real pole at s = -p?",
+    "options": [
+      "+20 dB/decade",
+      "-20 dB/decade (-6 dB/octave)",
+      "+40 dB/decade",
+      "-40 dB/decade"
+    ],
+    "answer": 1,
+    "explanation": "Each simple real pole (1 / (1 + s/p)) causes the high-frequency asymptote of the Bode magnitude plot to roll off at a rate of -20 dB per decade (-6 dB per octave) beyond the corner frequency."
+  },
+  {
+    "branch": "EEE",
+    "subject": "Power Systems",
+    "topic": "Fault Analysis",
+    "difficulty": "Hard",
+    "question": "In symmetrical components analysis, which sequence current components are present and equal during an unsymmetrical Line-to-Ground (L-G) fault with zero fault impedance?",
+    "options": [
+      "Positive-sequence only",
+      "Positive- and negative-sequence only",
+      "Positive, negative, and zero sequence currents are all equal in magnitude and phase (I_a1 = I_a2 = I_a0)",
+      "Zero-sequence current is strictly zero"
+    ],
+    "answer": 2,
+    "explanation": "In an L-G fault on phase a with I_b = 0 and I_c = 0, symmetrical sequence components satisfy I_a1 = I_a2 = I_a0 = (1/3) * I_a, meaning all three sequence networks are connected in series."
+  },
+  {
+    "branch": "EEE",
+    "subject": "Power Systems & Protection",
+    "topic": "Relays & Stability",
+    "difficulty": "Hard",
+    "question": "In synchronous generator power system transient stability analysis, what graphical technique evaluates stability limits based on the swing equation without solving non-linear differential equations?",
+    "options": [
+      "Nyquist Stability Criterion",
+      "Equal Area Criterion (Accelerating Area = Decelerating Area)",
+      "Routh-Hurwitz Array",
+      "Root Locus Method"
+    ],
+    "answer": 1,
+    "explanation": "The Equal Area Criterion determines transient stability for a single-machine infinite-bus (SMIB) system by matching kinetic accelerating energy area (A1) during the fault against decelerating energy area (A2) after fault clearance."
+  },
+  {
+    "branch": "Mechanical",
+    "subject": "Manufacturing Technology",
+    "topic": "Machining",
+    "difficulty": "Easy",
+    "question": "In single-point cutting tool geometry according to the ASA system, which tool angle primarily controls the direction of chip flow across the tool face?",
+    "options": [
+      "Rake Angle",
+      "Relief Angle",
+      "Side Cutting Edge Angle",
+      "End Clearance Angle"
+    ],
+    "answer": 0,
+    "explanation": "The rake angle (back and side rake) guides chip flow away from the work surface, determines the cutting force magnitude, and influences tool-chip interface friction."
+  },
+  {
+    "branch": "Mechanical",
+    "subject": "Theory of Machines",
+    "topic": "Mechanisms & Inversions",
+    "difficulty": "Easy",
+    "question": "According to Grashof's Law for a planar four-bar linkage, if the sum of the shortest (s) and longest (l) links is less than or equal to the sum of the other two links (s + l <= p + q), what mechanism results when the shortest link is fixed?",
+    "options": [
+      "Double-Rocker Mechanism",
+      "Crank-Rocker Mechanism",
+      "Double-Crank (Drag-Link) Mechanism",
+      "Parallelogram Inversion"
+    ],
+    "answer": 2,
+    "explanation": "When Grashof's condition (s + l <= p + q) is satisfied and the shortest link (s) is fixed to the frame, both connected links can rotate through complete 360-degree revolutions, creating a Double-Crank mechanism."
+  },
+  {
+    "branch": "Mechanical",
+    "subject": "Thermodynamics & Heat Transfer",
+    "topic": "Conduction & Fins",
+    "difficulty": "Medium",
+    "question": "What dimensionless number represents the ratio of internal conduction thermal resistance within a solid to the external convective resistance at its boundary?",
+    "options": [
+      "Nusselt Number (Nu)",
+      "Biot Number (Bi)",
+      "Prandtl Number (Pr)",
+      "Reynolds Number (Re)"
+    ],
+    "answer": 1,
+    "explanation": "The Biot number Bi = (h * L_c) / k_solid measures conduction resistance inside a solid relative to convection resistance at its surface. When Bi < 0.1, internal thermal gradients are negligible (lumped capacitance valid)."
+  },
+  {
+    "branch": "Mechanical",
+    "subject": "Fluid Mechanics",
+    "topic": "Pipe Flow",
+    "difficulty": "Medium",
+    "question": "In steady, fully developed laminar flow of a Newtonian fluid through a circular horizontal pipe, how does pressure drop (Delta P) relate to the pipe diameter (D) according to the Hagen-Poiseuille law?",
+    "options": [
+      "Delta P is inversely proportional to D",
+      "Delta P is inversely proportional to D^2",
+      "Delta P is inversely proportional to D^4",
+      "Delta P is directly proportional to D^2"
+    ],
+    "answer": 2,
+    "explanation": "The Hagen-Poiseuille equation states Delta P = (128 * mu * L * Q) / (pi * D^4). For a constant volumetric flow rate Q, frictional pressure loss is inversely proportional to the fourth power of pipe diameter."
+  },
+  {
+    "branch": "Mechanical",
+    "subject": "Machine Design",
+    "topic": "Fatigue & Failure Theories",
+    "difficulty": "Medium",
+    "question": "Which failure criterion is most suitable and conservative for predicting yielding in ductile engineering metals subjected to static multiaxial stresses?",
+    "options": [
+      "Maximum Principal Stress Theory (Rankine)",
+      "Maximum Shear Stress Theory (Tresca) / Distortion Energy Theory (von Mises)",
+      "Maximum Principal Strain Theory (St. Venant)",
+      "Coulomb-Mohr Brittle Theory"
+    ],
+    "answer": 1,
+    "explanation": "The Maximum Shear Stress theory (Tresca) and Distortion Energy theory (von Mises) are primary criteria for ductile metals. Tresca provides the most conservative boundary, predicting yield when maximum shear stress reaches yield shear strength."
+  },
+  {
+    "branch": "Mechanical",
+    "subject": "Applied Thermodynamics",
+    "topic": "Vapour Power Cycles",
+    "difficulty": "Hard",
+    "question": "In an ideal steam power plant operating on the regenerative Rankine cycle, what is the thermodynamic advantage of incorporating Open Feedwater Heaters (OFWH)?",
+    "options": [
+      "It increases the moisture content in the final turbine expansion stages",
+      "It elevates the mean temperature of heat addition in the boiler, thereby increasing thermal efficiency",
+      "It completely eliminates the requirement for a condenser",
+      "It lowers the critical pressure of water"
+    ],
+    "answer": 1,
+    "explanation": "Bleeding expanding steam to preheat feedwater raises the average temperature at which heat is transferred into the working fluid inside the boiler, directly improving Carnot and cycle thermal efficiencies."
+  },
+  {
+    "branch": "Mechanical",
+    "subject": "Mechanics of Materials",
+    "topic": "Columns & Buckling",
+    "difficulty": "Hard",
+    "question": "According to Euler's column buckling formula (P_cr = pi^2 * E * I / (K * L)^2), what is the theoretical effective length factor (K) for a column with one end fixed and the other end free (cantilever column)?",
+    "options": [
+      "0.5",
+      "0.7",
+      "1.0",
+      "2.0"
+    ],
+    "answer": 3,
+    "explanation": "A column fixed at the base and free at the top deflects into half of a complete sine wave loop, resulting in an effective buckling length equal to twice its physical length (L_eff = 2.0 * L, so K = 2.0)."
+  },
+  {
+    "branch": "Civil",
+    "subject": "Surveying",
+    "topic": "Leveling",
+    "difficulty": "Easy",
+    "question": "In differential leveling, what is the staff reading taken on a point of known benchmark elevation called?",
+    "options": [
+      "Fore Sight (FS)",
+      "Back Sight (BS)",
+      "Intermediate Sight (IS)",
+      "Change Point (CP)"
+    ],
+    "answer": 1,
+    "explanation": "A Back Sight (BS) is the first staff reading taken after setting up and leveling the instrument at a new station on a point of known elevation to determine the Height of Instrument (HI)."
+  },
+  {
+    "branch": "Civil",
+    "subject": "Building Materials",
+    "topic": "Cements",
+    "difficulty": "Easy",
+    "question": "Which mineral compound in Ordinary Portland Cement (OPC) is primarily responsible for the rapid development of early compressive strength (within 7 days)?",
+    "options": [
+      "Dicalcium Silicate (C2S)",
+      "Tricalcium Silicate (C3S)",
+      "Tricalcium Aluminate (C3A)",
+      "Tetracalcium Aluminoferrite (C4AF)"
+    ],
+    "answer": 1,
+    "explanation": "Tricalcium Silicate (C3S / alite) hydrates rapidly, generating high heat of hydration and contributing predominantly to the early strength of concrete in the first 7 to 14 days."
+  },
+  {
+    "branch": "Civil",
+    "subject": "Fluid Mechanics & Hydraulics",
+    "topic": "Open Channel Flow",
+    "difficulty": "Medium",
+    "question": "In open channel hydraulics, critical flow in a rectangular channel occurs when the dimensionless Froude number (Fr) equals:",
+    "options": [
+      "Zero",
+      "0.5",
+      "1.0",
+      "Greater than 1.0 (Supercritical)"
+    ],
+    "answer": 2,
+    "explanation": "Critical flow occurs when Fr = V / sqrt(g * y) = 1.0. At critical flow, the specific energy is minimum for a given discharge, or discharge is maximum for a given specific energy."
+  },
+  {
+    "branch": "Civil",
+    "subject": "Environmental Engineering",
+    "topic": "Water & Wastewater Treatment",
+    "difficulty": "Medium",
+    "question": "In municipal wastewater treatment plants, what is the primary biological objective of the secondary Activated Sludge Process (ASP)?",
+    "options": [
+      "Physical sedimentation of heavy grit and sand particles",
+      "Aerobic biological oxidation and removal of dissolved organic matter (BOD)",
+      "Chemical disinfection using chlorine dioxide",
+      "Removal of heavy metals via ion-exchange resins"
+    ],
+    "answer": 1,
+    "explanation": "The Activated Sludge Process uses aeration basins where suspended aerobic bacterial flocs metabolize and oxidize dissolved biodegradable organic carbon, sharply reducing the Biochemical Oxygen Demand (BOD5)."
+  },
+  {
+    "branch": "Civil",
+    "subject": "Transportation Engineering",
+    "topic": "Highway Geometric Design",
+    "difficulty": "Medium",
+    "question": "In highway geometric design, why is superelevation (cant) provided along horizontal roadway curves?",
+    "options": [
+      "To drain rainwater toward the outer edge of the pavement",
+      "To counteract centrifugal force acting on vehicles negotiating the curve",
+      "To increase sight distance through mountain cuts",
+      "To allow vehicles to brake with zero friction"
+    ],
+    "answer": 1,
+    "explanation": "Superelevation tilts the transverse slope of the road surface inward on a curve, utilizing the component of vehicle weight to counteract lateral centrifugal forces along with tire-pavement friction (e + f = V^2 / (127 * R))."
+  },
+  {
+    "branch": "Civil",
+    "subject": "Soil Mechanics & Foundations",
+    "topic": "Consolidation & Settlement",
+    "difficulty": "Hard",
+    "question": "According to Terzaghi's one-dimensional consolidation theory for saturated fine-grained clay soils, what parameter governs the rate of primary settlement over time?",
+    "options": [
+      "Coefficient of Uniformity (Cu)",
+      "Coefficient of Consolidation (Cv = k / (m_v * gamma_w))",
+      "Atterberg Plasticity Index (PI)",
+      "Standard Penetration Test N-value"
+    ],
+    "answer": 1,
+    "explanation": "The Coefficient of Consolidation (Cv) combines soil hydraulic conductivity (k), volume compressibility (m_v), and water unit weight (gamma_w) to determine the time rate at which excess pore water pressure dissipates from consolidating clay."
+  },
+  {
+    "branch": "Civil",
+    "subject": "Design of Steel & Concrete Structures",
+    "topic": "Limit State Design",
+    "difficulty": "Hard",
+    "question": "Under limit state design principles for reinforced concrete beams in flexure, what failure mode characterizes an 'over-reinforced' section?",
+    "options": [
+      "Tension steel yields first followed by ductile crushing",
+      "Sudden brittle compressive crushing of concrete occurs before steel reaches its yield point",
+      "Bond failure between stirrups and aggregates occurs with zero crack formation",
+      "Diagonal shear failure occurs before flexure"
+    ],
+    "answer": 1,
+    "explanation": "In an over-reinforced concrete section, excess tension rebar keeps steel stresses below yield while extreme concrete fibers reach ultimate compressive strain (0.0035), causing sudden, explosive, brittle failure without prior warning."
+  },
+  {
+    "branch": "AI & ML",
+    "subject": "Machine Learning Foundations",
+    "topic": "Linear Models",
+    "difficulty": "Easy",
+    "question": "In linear regression models trained via Ordinary Least Squares (OLS), which loss function is minimized to find optimal parameter weights?",
+    "options": [
+      "Cross-Entropy Loss",
+      "Mean Absolute Error (L1)",
+      "Mean Squared Error (MSE / L2 Loss)",
+      "Hinge Loss"
+    ],
+    "answer": 2,
+    "explanation": "OLS minimizes the sum of squared differences between true continuous targets and predicted values (Mean Squared Error), penalizing larger deviations quadratically."
+  },
+  {
+    "branch": "AI & ML",
+    "subject": "Unsupervised Learning",
+    "topic": "Clustering Algorithms",
+    "difficulty": "Easy",
+    "question": "In the K-Means clustering algorithm, how are data points assigned to clusters during each expectation iteration step?",
+    "options": [
+      "To the cluster with the highest variance",
+      "To the centroid with the minimum Euclidean distance (or chosen distance metric)",
+      "Randomly with equal probability",
+      "Based on topological graph connectedness"
+    ],
+    "answer": 1,
+    "explanation": "In the expectation (assignment) step of K-Means, each data point is allocated to its closest cluster centroid using Euclidean distance, after which centroid positions are recalculated."
+  },
+  {
+    "branch": "AI & ML",
+    "subject": "Deep Learning",
+    "topic": "Convolutional Neural Networks",
+    "difficulty": "Medium",
+    "question": "In Convolutional Neural Networks (CNNs), what structural properties enable parameter sharing and translation equivariance?",
+    "options": [
+      "Fully connected weight matrices and recurrent feedback loops",
+      "Local receptive fields (kernels) applied across the spatial dimensions and weight sharing",
+      "Dropout layers and sigmoid outputs",
+      "Batch normalization without non-linear activations"
+    ],
+    "answer": 1,
+    "explanation": "CNNs convolve small parameter-shared filters across input feature maps, exploiting spatial locality (local features like edges) and translation equivariance while vastly reducing parameter count compared to dense layers."
+  },
+  {
+    "branch": "AI & ML",
+    "subject": "Natural Language Processing",
+    "topic": "Transformers & Attention",
+    "difficulty": "Medium",
+    "question": "In the standard Transformer architecture (Vaswani et al.), what is the computational time complexity of the Scaled Dot-Product Self-Attention mechanism with respect to sequence length (N)?",
+    "options": [
+      "O(log N)",
+      "O(N)",
+      "O(N^2)",
+      "O(N^3)"
+    ],
+    "answer": 2,
+    "explanation": "Computing the attention score matrix Attention(Q, K, V) = softmax(Q * K^T / sqrt(d_k)) * V requires multiplying an (N x d) query matrix with a (d x N) key matrix, resulting in an (N x N) pairwise attention matrix with O(N^2) time and memory complexity."
+  },
+  {
+    "branch": "AI & ML",
+    "subject": "Optimization in Deep Learning",
+    "topic": "Gradient Descent Variants",
+    "difficulty": "Medium",
+    "question": "How does the Adam optimizer (Adaptive Moment Estimation) dynamically adjust learning rates for individual parameters during gradient descent?",
+    "options": [
+      "By calculating second-order Hessian matrices at each epoch",
+      "By computing exponentially decaying running averages of both past gradients (first moment) and squared gradients (second moment)",
+      "By randomly dropping weights during backpropagation",
+      "By enforcing constant learning rates across all layers"
+    ],
+    "answer": 1,
+    "explanation": "Adam maintains exponentially decaying averages of past gradients m_t (momentum/first moment) and past squared gradients v_t (variance/second moment), scaling parameter updates adaptively with bias correction."
+  },
+  {
+    "branch": "AI & ML",
+    "subject": "Reinforcement Learning",
+    "topic": "Markov Decision Processes",
+    "difficulty": "Hard",
+    "question": "In Reinforcement Learning, what fundamental recursive relationship expresses the value of a state as the expected immediate reward plus the discounted value of successor states?",
+    "options": [
+      "Markov Inequality",
+      "Bellman Optimality Equation",
+      "Kullback-Leibler Divergence Equation",
+      "Navier-Stokes Equation"
+    ],
+    "answer": 1,
+    "explanation": "The Bellman equation decomposes value functions recursively: V(s) = max_a sum_{s'} P(s' | s, a) * [R(s, a, s') + gamma * V(s')], stating that the optimal value is the immediate reward plus discounted downstream returns."
+  },
+  {
+    "branch": "AI & ML",
+    "subject": "Generative Models",
+    "topic": "GANs & Diffusion",
+    "difficulty": "Hard",
+    "question": "In Generative Adversarial Networks (GANs), what failure mode occurs when the generator learns to produce only a narrow variety of outputs that deceive the discriminator rather than covering the true data distribution?",
+    "options": [
+      "Vanishing Gradient Problem",
+      "Mode Collapse",
+      "Catastrophic Forgetting",
+      "Overfitting on Validation Set"
+    ],
+    "answer": 1,
+    "explanation": "Mode collapse (or the Swiss cheese effect) occurs when the generator collapses onto a single or few modes of the target distribution that successfully fool the discriminator, producing identical or near-identical samples repeatedly."
+  },
+  {
+    "branch": "AI & DS",
+    "subject": "Data Preprocessing",
+    "topic": "Missing Data Imputation",
+    "difficulty": "Easy",
+    "question": "When preprocessing continuous numerical features exhibiting strong skewness and extreme outliers, which central tendency metric is most robust for missing value imputation?",
+    "options": [
+      "Arithmetic Mean",
+      "Median",
+      "Mode",
+      "Geometric Mean"
+    ],
+    "answer": 1,
+    "explanation": "The median represents the 50th percentile and is robust against extreme outliers and skewed distributions, unlike the mean, which is pulled heavily by distribution tails."
+  },
+  {
+    "branch": "AI & DS",
+    "subject": "Exploratory Data Analysis",
+    "topic": "Correlation Analysis",
+    "difficulty": "Easy",
+    "question": "Which correlation metric measures monotonic (non-linear rank-based) relationships between two continuous or ordinal variables?",
+    "options": [
+      "Pearson's r",
+      "Spearman's rank correlation (rho)",
+      "Cosine Similarity",
+      "Mahalanobis Distance"
+    ],
+    "answer": 1,
+    "explanation": "Spearman's rank correlation assesses monotonic relationships based on ranked values, making it capable of capturing non-linear monotonic trends without assuming bivariate normality."
+  },
+  {
+    "branch": "AI & DS",
+    "subject": "Probability & Statistics",
+    "topic": "Hypothesis Testing",
+    "difficulty": "Medium",
+    "question": "In statistical hypothesis testing, committing a Type I error corresponds to which erroneous conclusion?",
+    "options": [
+      "Failing to reject a false null hypothesis (False Negative)",
+      "Rejecting a true null hypothesis (False Positive / alpha risk)",
+      "Accepting an alternative hypothesis when statistical power is 100%",
+      "Increasing sample size until p-value becomes zero"
+    ],
+    "answer": 1,
+    "explanation": "A Type I error occurs when the null hypothesis H_0 is rejected despite being true (false positive), with the maximum probability of this error bounded by the significance level alpha."
+  },
+  {
+    "branch": "AI & DS",
+    "subject": "Dimensionality Reduction",
+    "topic": "Principal Component Analysis",
+    "difficulty": "Medium",
+    "question": "What mathematical property characterizes the Principal Components extracted via Principal Component Analysis (PCA)?",
+    "options": [
+      "They are non-linear polynomial functions of the original features",
+      "They are orthogonal (uncorrelated) linear combinations of features that sequentially maximize explained variance",
+      "They retain all original categorical string variables without encoding",
+      "They guarantee zero reconstruction loss for non-linear manifolds"
+    ],
+    "answer": 1,
+    "explanation": "PCA computes eigenvectors of the feature covariance matrix. The resulting principal components are mutually orthogonal linear combinations ordered by eigenvalue magnitude (variance captured)."
+  },
+  {
+    "branch": "AI & DS",
+    "subject": "Database & Big Data",
+    "topic": "SQL for Data Analytics",
+    "difficulty": "Medium",
+    "question": "In analytical SQL queries, which window ranking function assigns consecutive integer ranks without skipping rank numbers when duplicate tied values occur?",
+    "options": [
+      "RANK()",
+      "DENSE_RANK()",
+      "ROW_NUMBER()",
+      "NTILE()"
+    ],
+    "answer": 1,
+    "explanation": "RANK() leaves gaps after ties (e.g., 1, 2, 2, 4), while DENSE_RANK() assigns consecutive ranks without gaps (e.g., 1, 2, 2, 3)."
+  },
+  {
+    "branch": "AI & DS",
+    "subject": "Machine Learning for Data Science",
+    "topic": "Gradient Boosting",
+    "difficulty": "Hard",
+    "question": "How does Gradient Boosting (e.g. XGBoost, LightGBM) construct an ensemble of decision trees sequentially?",
+    "options": [
+      "By training independent trees on random subsets with replacement (bagging)",
+      "By fitting each new tree to the negative gradient (pseudo-residuals) of the loss function from previous trees",
+      "By averaging weights of randomly initialized neural networks",
+      "By pruning leaf nodes using genetic algorithms"
+    ],
+    "answer": 1,
+    "explanation": "Gradient boosting iteratively trains base learners (decision trees) to minimize a differentiable loss function by fitting each consecutive learner to the negative gradient (residuals) of the ensemble's prior predictions."
+  },
+  {
+    "branch": "AI & DS",
+    "subject": "Data Ethics & Fairness",
+    "topic": "Algorithmic Bias",
+    "difficulty": "Hard",
+    "question": "In algorithmic fairness and predictive analytics, what does the criterion of 'Demographic Parity' (Statistical Parity) require?",
+    "options": [
+      "Equal true positive rates across sensitive demographic groups",
+      "Equal proportion of positive predictions (acceptance rates) across sensitive demographic groups, regardless of base rates",
+      "Equal calibration of probability scores across all groups",
+      "Complete removal of protected attributes from training data"
+    ],
+    "answer": 1,
+    "explanation": "Demographic parity requires P(Y_hat = 1 | A = 0) = P(Y_hat = 1 | A = 1), meaning the likelihood of receiving a positive outcome is independent of the sensitive protected attribute A."
+  },
+  {
+    "branch": "Chemical",
+    "subject": "Chemical Process Calculations",
+    "topic": "Stoichiometry & Recycle",
+    "difficulty": "Easy",
+    "question": "In a continuous chemical process flowsheet, why is a purge stream intentionally bled off from a recycle loop?",
+    "options": [
+      "To lower the operating pressure of the reactor",
+      "To prevent the gradual accumulation of inert or non-reacting impurities in the recycle loop",
+      "To cool down the heat exchanger",
+      "To increase chemical reaction kinetics"
+    ],
+    "answer": 1,
+    "explanation": "If an inert component enters with the fresh feed and is recycled with unconverted reactants, it will continuously accumulate unless a fraction of the recycle stream is purged to maintain steady-state material balance."
+  },
+  {
+    "branch": "Chemical",
+    "subject": "Fluid Flow Operations",
+    "topic": "Fluid Dynamics",
+    "difficulty": "Easy",
+    "question": "Which fluid flow measurement device relies on a converging section followed by a diverging diffuser to create a differential pressure with minimal permanent head loss?",
+    "options": [
+      "Rotameter",
+      "Venturi Meter",
+      "Pitot Tube",
+      "Weir"
+    ],
+    "answer": 1,
+    "explanation": "A Venturi meter accelerates fluid through a converging cone to a throat (creating a measurable pressure drop according to Bernoulli's equation) followed by a gradual diverging diffuser that minimizes permanent head loss."
+  },
+  {
+    "branch": "Chemical",
+    "subject": "Thermodynamics",
+    "topic": "Phase Equilibria",
+    "difficulty": "Medium",
+    "question": "According to Raoult's Law for an ideal binary solution at vapor-liquid equilibrium (VLE), the partial pressure of component i (p_i) in the vapor phase equals:",
+    "options": [
+      "Total pressure divided by mole fraction",
+      "Liquid mole fraction (x_i) multiplied by its pure-component saturation vapor pressure (P_i^sat)",
+      "Vapor mole fraction (y_i) multiplied by temperature",
+      "Critical pressure multiplied by compressibility factor"
+    ],
+    "answer": 1,
+    "explanation": "Raoult's Law states p_i = x_i * P_i^sat. In an ideal gas phase (Dalton's Law), this equates to y_i * P_total = x_i * P_i^sat."
+  },
+  {
+    "branch": "Chemical",
+    "subject": "Mass Transfer Operations",
+    "topic": "Absorption & Stripping",
+    "difficulty": "Medium",
+    "question": "In gas absorption using packed columns, what operational phenomenon occurs when the upward gas velocity is so high that downflowing liquid is held up in the packing and cannot drain?",
+    "options": [
+      "Channelling",
+      "Flooding",
+      "Weeping",
+      "Cavitation"
+    ],
+    "answer": 1,
+    "explanation": "Flooding occurs when upward gas drag forces exceed gravitational liquid drainage, causing liquid to accumulate in the column, creating excessive pressure drop and terminating stable counter-current mass transfer."
+  },
+  {
+    "branch": "Chemical",
+    "subject": "Heat Transfer Operations",
+    "topic": "Radiation & Convection",
+    "difficulty": "Medium",
+    "question": "According to the Stefan-Boltzmann law, the total emissive power of an ideal blackbody radiator is proportional to which power of its absolute thermodynamic temperature (T)?",
+    "options": [
+      "T",
+      "T^2",
+      "T^3",
+      "T^4"
+    ],
+    "answer": 3,
+    "explanation": "The Stefan-Boltzmann law states E_b = sigma * T^4, where sigma approx 5.67 x 10^-8 W/(m^2 K^4) and T is in Kelvin."
+  },
+  {
+    "branch": "Chemical",
+    "subject": "Process Dynamics & Control",
+    "topic": "Feedback Loops",
+    "difficulty": "Hard",
+    "question": "In automated chemical process control, what undesirable phenomenon occurs when the integral action of a PID controller accumulates large error values during actuator saturation?",
+    "options": [
+      "Derivative Kick",
+      "Reset (Integral) Windup",
+      "Dead Time Delay",
+      "Steady-State Offset"
+    ],
+    "answer": 1,
+    "explanation": "When an actuator (e.g. control valve) saturates at 100% open, the error cannot be eliminated immediately. The integral term continues integrating, creating an enormous accumulated output that causes excessive overshoot before recovering (integral windup)."
+  },
+  {
+    "branch": "Chemical",
+    "subject": "Chemical Reaction Engineering",
+    "topic": "Catalysis & Kinetics",
+    "difficulty": "Hard",
+    "question": "In heterogeneous gas-solid catalytic reactions, what dimensionless parameter (Thiele Modulus, phi) evaluates the relative rate of chemical reaction compared to internal pore diffusion resistance?",
+    "options": [
+      "Schmidt Number",
+      "Thiele Modulus (phi = L * sqrt(k / D_eff))",
+      "Peclet Number",
+      "Prandtl Number"
+    ],
+    "answer": 1,
+    "explanation": "The Thiele modulus (phi) compares reaction rate to pore diffusion rate within porous catalyst pellets. High phi (> 5) indicates strong internal diffusion limitation (effectiveness factor eta << 1), while low phi (< 0.5) indicates reaction-controlled kinetics."
+  },
+  {
+    "branch": "Biotechnology",
+    "subject": "Biochemistry",
+    "topic": "Enzyme Kinetics",
+    "difficulty": "Easy",
+    "question": "In Michaelis-Menten enzyme kinetics, what does the Michaelis constant (K_m) represent?",
+    "options": [
+      "The maximum velocity of the enzyme-catalyzed reaction (V_max)",
+      "The substrate concentration at which the reaction velocity reaches half of V_max",
+      "The total turnover number of catalytic cycles per second",
+      "The activation energy barrier in calories"
+    ],
+    "answer": 1,
+    "explanation": "K_m is defined as the substrate concentration [S] at which reaction velocity v = V_max / 2. A lower K_m reflects higher substrate affinity for the enzyme active site."
+  },
+  {
+    "branch": "Biotechnology",
+    "subject": "Microbiology",
+    "topic": "Gram Staining",
+    "difficulty": "Easy",
+    "question": "What primary structural difference in the bacterial cell envelope causes Gram-positive bacteria to retain the crystal violet-iodine stain while Gram-negative bacteria do not?",
+    "options": [
+      "Presence of an outer lipopolysaccharide membrane and thin peptidoglycan in Gram-negative",
+      "Gram-positive bacteria have a thick, multilayered peptidoglycan cell wall (20-80 nm)",
+      "Gram-negative bacteria lack a plasma membrane",
+      "Gram-positive bacteria lack ribosomes"
+    ],
+    "answer": 1,
+    "explanation": "Gram-positive bacteria possess a thick peptidoglycan layer that dehydrates during alcohol decolorization, trapping the crystal violet-iodine complex. Gram-negative bacteria have a thin peptidoglycan layer surrounded by an outer lipid membrane that dissolves in alcohol, washing out the stain."
+  },
+  {
+    "branch": "Biotechnology",
+    "subject": "Cell Biology & Immunology",
+    "topic": "Antibody Structure",
+    "difficulty": "Medium",
+    "question": "Which immunoglobulin (antibody) class is the most abundant in human blood serum and possesses the capability to cross the placenta to provide passive immunity to the fetus?",
+    "options": [
+      "IgA",
+      "IgE",
+      "IgG",
+      "IgM"
+    ],
+    "answer": 2,
+    "explanation": "Immunoglobulin G (IgG) constitutes approx 75-80% of human serum antibodies and is the only antibody class equipped with Fc receptors that actively transport it across the placental barrier."
+  },
+  {
+    "branch": "Biotechnology",
+    "subject": "Bioprocess Engineering",
+    "topic": "Scale-up & Aeration",
+    "difficulty": "Medium",
+    "question": "In aerobic bioreactor design, what volumetric coefficient (k_L*a) characterizes the rate of oxygen transfer from sparged gas bubbles into liquid culture broth?",
+    "options": [
+      "Volumetric Mass Transfer Coefficient",
+      "Porous Permeability Coefficient",
+      "Thermal Dissipation Rate",
+      "Sedimentation Constant"
+    ],
+    "answer": 0,
+    "explanation": "The volumetric oxygen transfer coefficient k_L*a (where k_L is liquid-film mass transfer coefficient and 'a' is interfacial area per unit volume) dictates the Oxygen Transfer Rate: OTR = k_L*a * (C* - C_L)."
+  },
+  {
+    "branch": "Biotechnology",
+    "subject": "Bioinformatics",
+    "topic": "Sequence Alignment",
+    "difficulty": "Medium",
+    "question": "Which dynamic programming algorithm is utilized to compute the mathematically optimal global alignment between two biological nucleotide or amino acid sequences?",
+    "options": [
+      "Smith-Waterman Algorithm",
+      "Needleman-Wunsch Algorithm",
+      "BLAST Heuristic Search",
+      "Viterbi Algorithm"
+    ],
+    "answer": 1,
+    "explanation": "The Needleman-Wunsch algorithm performs optimal global alignment end-to-end between two sequences using dynamic programming, whereas Smith-Waterman is designed for optimal local sequence alignment."
+  },
+  {
+    "branch": "Biotechnology",
+    "subject": "Downstream Processing",
+    "topic": "Bioseparations",
+    "difficulty": "Hard",
+    "question": "In therapeutic protein downstream purification, which chromatography technique separates biomolecules on the basis of reversible ionic interactions with a charged stationary matrix?",
+    "options": [
+      "Size-Exclusion Chromatography (SEC)",
+      "Ion-Exchange Chromatography (IEX: Anion/Cation Exchange)",
+      "Hydrophobic Interaction Chromatography (HIC)",
+      "Gas-Liquid Chromatography"
+    ],
+    "answer": 1,
+    "explanation": "Ion-exchange chromatography (IEX) purifies proteins according to their net surface charge at a designated pH. Cation exchangers retain positively charged proteins, while anion exchangers retain negatively charged proteins, eluted using salt gradients."
+  },
+  {
+    "branch": "Biotechnology",
+    "subject": "Genetic Engineering",
+    "topic": "CRISPR-Cas Systems",
+    "difficulty": "Hard",
+    "question": "In the CRISPR-Cas9 genome editing mechanism, what short specific DNA sequence flanking the target site is required for Cas9 endonuclease binding and cleavage?",
+    "options": [
+      "TATA Box",
+      "Protospacer Adjacent Motif (PAM: e.g. 5'-NGG-3' for SpCas9)",
+      "Polyadenylation Signal (AATAAA)",
+      "Shine-Dalgarno Sequence"
+    ],
+    "answer": 1,
+    "explanation": "Streptococcus pyogenes Cas9 recognizes a specific Protospacer Adjacent Motif (PAM, typically 5'-NGG-3') immediately downstream of the target DNA sequence. Without PAM recognition, Cas9 cannot unwind and cleave the target."
+  },
+  {
+    "branch": "Automobile",
+    "subject": "Automotive Chassis",
+    "topic": "Steering Geometry",
+    "difficulty": "Easy",
+    "question": "In automotive steering geometry, what principle dictates that the inner front wheel must turn at a sharper angle than the outer wheel during cornering to prevent tire scrubbing?",
+    "options": [
+      "Ackermann Steering Principle",
+      "Davis Steering Principle",
+      "Cam-and-Roller Principle",
+      "Wobble Steering Principle"
+    ],
+    "answer": 0,
+    "explanation": "Ackermann steering geometry arranges steering tie rods and arms such that when turning, the inner front wheel turns through a greater angle than the outer wheel, ensuring all wheels roll around a common turning center."
+  },
+  {
+    "branch": "Automobile",
+    "subject": "Automotive Electrical & Electronics",
+    "topic": "Starting & Charging",
+    "difficulty": "Easy",
+    "question": "What is the primary function of the alternator in a modern internal combustion automobile?",
+    "options": [
+      "To provide high-pressure fuel to the common rail",
+      "To generate electrical power while the engine is running and recharge the 12V battery",
+      "To cool the engine coolant using thermoelectric heat pumps",
+      "To ignite the spark plugs in diesel engines"
+    ],
+    "answer": 1,
+    "explanation": "The engine-driven alternator converts mechanical rotation into alternating current, rectifies it to DC via diodes, powers all vehicle electrical accessories during driving, and replenishes the battery."
+  },
+  {
+    "branch": "Automobile",
+    "subject": "Engine Systems",
+    "topic": "Supercharging & Turbocharging",
+    "difficulty": "Medium",
+    "question": "How does a turbocharger differ from a mechanical supercharger in its method of driving the intake air compressor?",
+    "options": [
+      "A turbocharger is driven by an electric motor; a supercharger uses hydraulic fluid",
+      "A turbocharger is powered by energy extracted from hot engine exhaust gases; a supercharger is driven mechanically from the engine crankshaft",
+      "A turbocharger cannot increase volumetric efficiency",
+      "A supercharger only works on two-stroke engines"
+    ],
+    "answer": 1,
+    "explanation": "Turbochargers harness waste kinetic and thermal energy in the exhaust manifold to spin a turbine linked to a compressor. Superchargers are belt- or gear-driven directly off the crankshaft, providing instant boost at the expense of parasitic mechanical drag."
+  },
+  {
+    "branch": "Automobile",
+    "subject": "Vehicle Dynamics",
+    "topic": "Suspension & Wheel Alignment",
+    "difficulty": "Medium",
+    "question": "What wheel alignment parameter represents the inward or outward tilt of the top of the wheels when viewed from the front of the vehicle?",
+    "options": [
+      "Caster Angle",
+      "Camber Angle",
+      "Toe-in / Toe-out",
+      "Kingpin Inclination"
+    ],
+    "answer": 1,
+    "explanation": "Camber is the angle of the wheel's vertical axis relative to the road surface when viewed from front/rear. Inward tilt at the top is negative camber; outward tilt is positive camber."
+  },
+  {
+    "branch": "Automobile",
+    "subject": "Automotive Transmission",
+    "topic": "Clutches & Automatic Gearboxes",
+    "difficulty": "Medium",
+    "question": "In an automatic transmission equipped with a hydraulic Torque Converter, what component multiplies torque at low vehicle speeds by redirecting fluid returning from the turbine back into the impeller?",
+    "options": [
+      "Lock-up Clutch",
+      "Stator with one-way sprag clutch",
+      "Planetary Sun Gear",
+      "Brake Band"
+    ],
+    "answer": 1,
+    "explanation": "The stator sits between the impeller and turbine. At low vehicle speeds when turbine speed is low, the stationary stator redirects fluid flow to assist impeller rotation, multiplying torque by up to 2.0-2.5x."
+  },
+  {
+    "branch": "Automobile",
+    "subject": "Electric & Hybrid Vehicles",
+    "topic": "EV Powertrains & Batteries",
+    "difficulty": "Hard",
+    "question": "In pure Battery Electric Vehicles (BEVs), why are Permanent Magnet Synchronous Motors (PMSM) widely chosen over induction motors for traction drives?",
+    "options": [
+      "PMSMs do not require electronic inverters",
+      "PMSMs deliver higher power density, higher torque-to-weight ratio, and higher peak efficiency across moderate RPM ranges",
+      "PMSMs operate without magnetic flux",
+      "PMSM motors eliminate the need for thermal management cooling jackets"
+    ],
+    "answer": 1,
+    "explanation": "Permanent Magnet Synchronous Motors (PMSMs) incorporate high-energy neodymium rare-earth magnets inside the rotor, eliminating rotor I^2*R copper losses and delivering industry-leading gravimetric power density and high regenerative efficiency."
+  },
+  {
+    "branch": "Automobile",
+    "subject": "Vehicle Emissions & Aftertreatment",
+    "topic": "Exhaust Systems",
+    "difficulty": "Hard",
+    "question": "In modern clean-diesel exhaust aftertreatment (Euro 6 / BS6 standards), what chemical reducing agent is injected into the Selective Catalytic Reduction (SCR) system to convert harmful Nitrogen Oxides (NOx) into harmless nitrogen and water?",
+    "options": [
+      "Anhydrous Carbon Dioxide",
+      "Aqueous Urea solution (Diesel Exhaust Fluid / AdBlue, 32.5% urea)",
+      "Methanol-gasoline blend",
+      "Activated Zeolite powder"
+    ],
+    "answer": 1,
+    "explanation": "Diesel Exhaust Fluid (DEF/AdBlue), a 32.5% high-purity aqueous urea solution, is injected upstream of the SCR catalyst. Thermal decomposition and hydrolysis produce ammonia (NH3), which reacts across the catalyst with NOx to form N2 and H2O."
+  },
+  {
+    "branch": "Aerospace",
+    "subject": "Flight Mechanics & Instruments",
+    "topic": "Pitot-Static System",
+    "difficulty": "Easy",
+    "question": "In an aircraft pitot-static flight instrument system, which flight instrument relies on BOTH pitot (total/ram) pressure and static pressure inputs?",
+    "options": [
+      "Altimeter",
+      "Vertical Speed Indicator (VSI)",
+      "Airspeed Indicator (ASI)",
+      "Turn Coordinator"
+    ],
+    "answer": 2,
+    "explanation": "The Airspeed Indicator measures dynamic pressure q = p_total - p_static (ram pressure minus ambient static pressure) to calculate indicated airspeed (IAS). The altimeter and VSI rely solely on static pressure."
+  },
+  {
+    "branch": "Aerospace",
+    "subject": "Aerodynamics",
+    "topic": "Induced Drag",
+    "difficulty": "Easy",
+    "question": "What physical aerodynamic phenomenon is the direct cause of 'Induced Drag' (drag due to lift) on a finite-span 3D aircraft wing?",
+    "options": [
+      "Boundary layer skin friction on the fuselage",
+      "Wingtip vortices generated by high-pressure air curling from the bottom to the top surface at the tips",
+      "Shock wave formation at subsonic speeds",
+      "Separation of flow over the landing gear"
+    ],
+    "answer": 1,
+    "explanation": "Spanwise pressure differential between lower (high pressure) and upper (low pressure) surfaces induces circular airflow around the wingtips, producing downwash that tilts the local lift vector backward, creating induced drag (C_Di = C_L^2 / (pi * e * AR))."
+  },
+  {
+    "branch": "Aerospace",
+    "subject": "Aircraft Structures",
+    "topic": "Materials & Loads",
+    "difficulty": "Medium",
+    "question": "In semi-monocoque aircraft fuselage and wing construction, what is the primary structural role of longitudinal stringers (stiffeners)?",
+    "options": [
+      "To seal internal cabin pressurization without skin panels",
+      "To carry axial tensile and compressive bending loads and prevent thin skin wrinkling/buckling",
+      "To provide attachment points for passenger seats only",
+      "To channel lightning strikes away from avionics"
+    ],
+    "answer": 1,
+    "explanation": "In semi-monocoque design, thin skin panels resist shear loads, while longitudinal stringers and longerons resist axial compressive and tensile bending moments, stiffening the skin against premature buckling."
+  },
+  {
+    "branch": "Aerospace",
+    "subject": "Propulsion & Rocketry",
+    "topic": "Rocket Performance",
+    "difficulty": "Medium",
+    "question": "According to Tsiolkovsky's Rocket Equation (Delta V = I_sp * g_0 * ln(m_0 / m_f)), what metric measures the effective propellant thrust efficiency (thrust generated per unit weight flow rate of propellant consumed)?",
+    "options": [
+      "Thrust-to-Weight Ratio",
+      "Specific Impulse (I_sp, measured in seconds)",
+      "Characteristic Velocity (C*)",
+      "Volumetric Expansion Ratio"
+    ],
+    "answer": 1,
+    "explanation": "Specific impulse (I_sp = F / (m_dot * g_0)) represents the time in seconds for which 1 pound (or kg) of propellant can produce 1 pound (or kg-f) of thrust, serving as the benchmark efficiency of rocket engines."
+  },
+  {
+    "branch": "Aerospace",
+    "subject": "High-Speed Aerodynamics",
+    "topic": "Supersonic Flow & Shocks",
+    "difficulty": "Medium",
+    "question": "When a supersonic aircraft flies at Mach numbers exceeding unity (M > 1), what happens to static pressure, temperature, and Mach number across an Oblique Shock Wave?",
+    "options": [
+      "Pressure drops, temperature drops, Mach number increases",
+      "Static pressure increases, temperature increases, Mach number decreases (downstream M < upstream M)",
+      "Pressure and temperature remain constant while velocity doubles",
+      "Mach number downstream is always subsonic (< 1) regardless of shock angle"
+    ],
+    "answer": 1,
+    "explanation": "Across any shock wave (normal or oblique), gas compression is irreversible, causing static pressure, density, and temperature to increase abruptly, while the flow slows down (Mach number decreases, although downstream of an oblique shock M can remain > 1)."
+  },
+  {
+    "branch": "Aerospace",
+    "subject": "Orbital Mechanics",
+    "topic": "Keplerian Orbits",
+    "difficulty": "Hard",
+    "question": "What is the orbital maneuver that transfers a spacecraft between two coplanar circular orbits of different radii using the minimum possible total velocity change (Delta V) via an elliptical transfer trajectory?",
+    "options": [
+      "Bi-elliptic Transfer",
+      "Hohmann Transfer Orbit",
+      "Low-Thrust Spiral Trajectory",
+      "Geostationary Slingshot"
+    ],
+    "answer": 1,
+    "explanation": "A Hohmann transfer orbit is an elliptical orbit tangent to both the initial inner circular orbit (periapsis) and the destination outer circular orbit (apoapsis), requiring two impulsive burns and minimizing Delta V for radius ratios < 11.94."
+  },
+  {
+    "branch": "Aerospace",
+    "subject": "Aeroelasticity & Dynamics",
+    "topic": "Flutter & Divergence",
+    "difficulty": "Hard",
+    "question": "What catastrophic dynamic aeroelastic instability occurs when aerodynamic forces, structural elasticity, and inertial forces couple together to produce self-excited, diverging oscillations of an aircraft wing?",
+    "options": [
+      "Wing Divergence",
+      "Control Reversal",
+      "Classical Flutter",
+      "Buffeting"
+    ],
+    "answer": 2,
+    "explanation": "Flutter is a dangerous self-sustaining oscillatory instability arising from the phase coupling of wing bending and torsional vibration modes, leading to rapid, catastrophic structural destruction if the flutter speed V_f is exceeded."
+  },
+  {
+    "branch": "Robotics & Automation",
+    "subject": "Robot Anatomy & Geometry",
+    "topic": "Degrees of Freedom",
+    "difficulty": "Easy",
+    "question": "How many independent degrees of freedom (DOF) are required for a spatial robot manipulator end-effector to achieve arbitrary position (x, y, z) and arbitrary orientation (roll, pitch, yaw) in 3D space?",
+    "options": [
+      "3 DOF",
+      "4 DOF",
+      "6 DOF",
+      "12 DOF"
+    ],
+    "answer": 2,
+    "explanation": "Arbitrary spatial manipulation requires 6 degrees of freedom: 3 translational DOF (positioning in x, y, z) plus 3 rotational DOF (orientation via roll, pitch, and yaw)."
+  },
+  {
+    "branch": "Robotics & Automation",
+    "subject": "Sensors in Robotics",
+    "topic": "Proximity & Range Sensors",
+    "difficulty": "Easy",
+    "question": "Which sensor utilizes laser light pulses to measure time-of-flight to target surfaces, generating high-density 2D or 3D point cloud maps for autonomous robot navigation?",
+    "options": [
+      "Ultrasonic Sonar Sensor",
+      "Light Detection and Ranging (LiDAR)",
+      "Infrared Hall Effect Sensor",
+      "Capacitive Proximity Sensor"
+    ],
+    "answer": 1,
+    "explanation": "LiDAR illuminates targets with pulsed laser beams and measures reflection time-of-flight, constructing precise millimeter-accuracy 2D and 3D spatial point clouds used in mobile robot SLAM."
+  },
+  {
+    "branch": "Robotics & Automation",
+    "subject": "Robot Kinematics",
+    "topic": "Inverse Kinematics",
+    "difficulty": "Medium",
+    "question": "In robot arm manipulation, what mathematical matrix maps joint velocities (theta_dot) to the Cartesian linear and angular velocities (v, omega) of the end-effector?",
+    "options": [
+      "Inertia Matrix",
+      "Jacobian Matrix (J)",
+      "Stiffness Matrix",
+      "Transformation Rotation Matrix (SO(3))"
+    ],
+    "answer": 1,
+    "explanation": "The geometric Jacobian J(theta) relates joint rates to operational space velocities: x_dot = J(theta) * theta_dot. Its transpose and pseudo-inverse are also central to singularity analysis and static force mapping."
+  },
+  {
+    "branch": "Robotics & Automation",
+    "subject": "Industrial Automation",
+    "topic": "PLC Programming",
+    "difficulty": "Medium",
+    "question": "Under the international IEC 61131-3 standard for Programmable Logic Controllers (PLCs), which graphical language models control logic using rungs, normally-open (NO) contacts, normally-closed (NC) contacts, and relay coils?",
+    "options": [
+      "Structured Text (ST)",
+      "Ladder Diagram (LD)",
+      "Instruction List (IL)",
+      "Sequential Function Chart (SFC)"
+    ],
+    "answer": 1,
+    "explanation": "Ladder Diagram (LD) is the most widely adopted graphical PLC programming language, designed to mimic hardwired electromechanical relay logic rungs with contacts (inputs) and coils (outputs)."
+  },
+  {
+    "branch": "Robotics & Automation",
+    "subject": "Robot Trajectory Planning",
+    "topic": "Motion Control",
+    "difficulty": "Medium",
+    "question": "In trajectory generation for industrial pick-and-place robots, why are 'S-curve' (jerk-limited) velocity profiles preferred over simple trapezoidal velocity profiles?",
+    "options": [
+      "Trapezoidal profiles require double the motor voltage",
+      "S-curve profiles eliminate step discontinuities in acceleration by bounding 'jerk' (da/dt), preventing structural vibration and motor wear",
+      "S-curve profiles do not require positional feedback",
+      "Trapezoidal profiles cannot be computed in real time"
+    ],
+    "answer": 1,
+    "explanation": "Trapezoidal velocity profiles have instantaneous jumps in acceleration (infinite jerk), inducing mechanical shock and resonant vibration in robot linkages. S-curve trajectories limit the derivative of acceleration (jerk), ensuring smooth motion."
+  },
+  {
+    "branch": "Robotics & Automation",
+    "subject": "Mobile Robotics",
+    "topic": "SLAM & Localization",
+    "difficulty": "Hard",
+    "question": "In autonomous mobile robotics, what fundamental problem addresses concurrently building a map of an unknown environment while keeping track of the robot's location within that emerging map?",
+    "options": [
+      "Extended Kalman Filter Dead Reckoning",
+      "Simultaneous Localization and Mapping (SLAM)",
+      "A* Pathfinding Algorithm",
+      "Inverse Perspective Mapping"
+    ],
+    "answer": 1,
+    "explanation": "Simultaneous Localization and Mapping (SLAM) is the computational problem of constructing or updating a map of an unknown environment while simultaneously estimating an agent's location within it."
+  },
+  {
+    "branch": "Robotics & Automation",
+    "subject": "Robot Dynamics & Control",
+    "topic": "Computed Torque Control",
+    "difficulty": "Hard",
+    "question": "In the computed torque (inverse dynamics) control of robotic manipulators (tau = M(q)*q_ddot_cmd + C(q, q_dot)*q_dot + G(q)), what is the primary theoretical purpose of feedforward compensation?",
+    "options": [
+      "To replace feedback position sensors",
+      "To cancel out non-linear inertial, Coriolis/centripetal, and gravitational forces, linearizing and decoupling the manipulator dynamics into independent second-order systems",
+      "To eliminate back-EMF in brushless servo motors",
+      "To reduce the degrees of freedom of the robot arm"
+    ],
+    "answer": 1,
+    "explanation": "Computed torque control uses the robot's dynamic model M(q), C(q, q_dot), and G(q) to cancel the non-linear coupling terms algebraically, transforming a non-linear multivariable robotic arm into decoupled linear second-order systems for standard PD/PID tracking."
+  }
+]

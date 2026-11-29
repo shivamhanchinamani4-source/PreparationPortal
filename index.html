@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PrepLaunch | Student Placement Preparation Portal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-brand">
+        <div class="brand-icon">P</div>
+        <div>Prep<span>Launch</span></div>
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">☰</button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="aptitude.html" class="nav-link">Aptitude</a>
+        <a href="technical.html" class="nav-link">Technical</a>
+        <a href="coding.html" class="nav-link">Coding</a>
+        <a href="interview.html" class="nav-link">Interview</a>
+        <a href="companies.html" class="nav-link">Companies</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+      </div>
+
+      <div class="nav-auth" id="navAuth">
+        <!-- Injected dynamically by main.js -->
+        <a href="login.html" class="btn btn-sm btn-outline">Login</a>
+        <a href="register.html" class="btn btn-sm btn-primary">Sign Up</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-pill">
+        <span>🚀 Built for CSE & Engineering Students</span>
+      </div>
+      <h1 class="hero-title">
+        Ace Your Campus Placements With <span>Confidence & Mastery</span>
+      </h1>
+      <p class="hero-subtitle">
+        A comprehensive, all-in-one placement portal featuring 500+ verified aptitude questions, subject-wise coding practice, company-specific guides, interview archives, and an ATS resume builder.
+      </p>
+      <div class="hero-actions">
+        <a href="aptitude.html" class="btn btn-lg btn-primary">Start Aptitude Practice →</a>
+        <a href="coding.html" class="btn btn-lg btn-secondary">Explore Coding Bank</a>
+        <a href="resume.html" class="btn btn-lg btn-outline">Build ATS Resume</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Quick Stats Ribbon -->
+  <section class="stats-ribbon">
+    <div class="container">
+      <div class="grid-4">
+        <div class="stat-item">
+          <div class="stat-num">500+</div>
+          <div class="stat-label">Verified Aptitude MCQs</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">7</div>
+          <div class="stat-label">Core CSE Subjects</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">10</div>
+          <div class="stat-label">Top Tier MNC Guides</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Free Frontend Platform</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Platform Modules Overview -->
+  <section class="section">
+    <div class="container">
+      <div style="text-align: center; max-width: 650px; margin: 0 auto 3rem;">
+        <h2 class="section-title">Everything You Need To Get Hired</h2>
+        <p class="section-subtitle">Structured preparation designed to guide you step-by-step from foundational aptitude to top-tier technical and HR interviews.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Module 1: Aptitude -->
+        <div class="feature-box">
+          <div class="feature-icon-wrapper icon-blue">🧠</div>
+          <h3 style="font-size: 1.25rem; font-weight: 700;">Aptitude Preparation</h3>
+          <p style="color: var(--text-muted); font-size: 0.925rem; line-height: 1.6;">
+            500+ questions across Quantitative Aptitude, Logical Reasoning, Verbal Ability, Data Interpretation, and Analytical Ability with full explanations.
+          </p>
+          <a href="aptitude.html" style="font-weight: 600; margin-top: auto; display: inline-flex; align-items: center; gap: 0.35rem;">
+            Practice Aptitude &rarr;
+          </a>
+        </div>
+
+        <!-- Module 2: Coding Practice -->
+        <div class="feature-box">
+          <div class="feature-icon-wrapper icon-emerald">💻</div>
+          <h3 style="font-size: 1.25rem; font-weight: 700;">Coding & CSE Core</h3>
+          <p style="color: var(--text-muted); font-size: 0.925rem; line-height: 1.6;">
+            Subject-wise MCQs and programming challenges for C, C++, Java, Python, DBMS, SQL, and core CSE subjects (OS, Networks, DSA).
+          </p>
+          <a href="coding.html" style="font-weight: 600; margin-top: auto; display: inline-flex; align-items: center; gap: 0.35rem;">
+            Solve Code Challenges &rarr;
+          </a>
+        </div>
+
+        <!-- Module 3: Interview Archive -->
+        <div class="feature-box">
+          <div class="feature-icon-wrapper icon-purple">🎯</div>
+          <h3 style="font-size: 1.25rem; font-weight: 700;">Interview Preparation</h3>
+          <p style="color: var(--text-muted); font-size: 0.925rem; line-height: 1.6;">
+            Standard HR situational questions using the STAR framework, alongside deep-dive technical questions on OOP, Memory, and System Design.
+          </p>
+          <a href="interview.html" style="font-weight: 600; margin-top: auto; display: inline-flex; align-items: center; gap: 0.35rem;">
+            Review Questions &rarr;
+          </a>
+        </div>
+
+        <!-- Module 4: Company Guides -->
+        <div class="feature-box">
+          <div class="feature-icon-wrapper icon-amber">🏢</div>
+          <h3 style="font-size: 1.25rem; font-weight: 700;">Company Information</h3>
+          <p style="color: var(--text-muted); font-size: 0.925rem; line-height: 1.6;">
+            In-depth guides for TCS, Infosys, Wipro, Accenture, Cognizant, Capgemini, IBM, HCL, Tech Mahindra, and Deloitte with syllabus & patterns.
+          </p>
+          <a href="companies.html" style="font-weight: 600; margin-top: auto; display: inline-flex; align-items: center; gap: 0.35rem;">
+            View Company Profiles &rarr;
+          </a>
+        </div>
+
+        <!-- Module 5: Resume Builder -->
+        <div class="feature-box">
+          <div class="feature-icon-wrapper icon-rose">📄</div>
+          <h3 style="font-size: 1.25rem; font-weight: 700;">ATS Resume Preparation</h3>
+          <p style="color: var(--text-muted); font-size: 0.925rem; line-height: 1.6;">
+            Interactive builder with instant preview, customizable templates, ATS readability score algorithm, and one-click PDF printing.
+          </p>
+          <a href="resume.html" style="font-weight: 600; margin-top: auto; display: inline-flex; align-items: center; gap: 0.35rem;">
+            Create Your Resume &rarr;
+          </a>
+        </div>
+
+        <!-- Module 6: Progress Tracking -->
+        <div class="feature-box">
+          <div class="feature-icon-wrapper icon-cyan">📈</div>
+          <h3 style="font-size: 1.25rem; font-weight: 700;">Progress & Analytics</h3>
+          <p style="color: var(--text-muted); font-size: 0.925rem; line-height: 1.6;">
+            Track test history, subject-wise strengths and weaknesses, daily learning streaks, and view accuracy trends on custom visual charts.
+          </p>
+          <a href="progress.html" style="font-weight: 600; margin-top: auto; display: inline-flex; align-items: center; gap: 0.35rem;">
+            Check Progress &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Company Logos Banner -->
+  <section style="background: var(--bg-card); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); padding: 3rem 0;">
+    <div class="container" style="text-align: center;">
+      <h3 style="font-size: 1rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 1.5rem;">
+        Prepare For Top Campus Hiring Drives
+      </h3>
+      <div style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 2rem; font-weight: 700; font-size: 1.1rem; color: #475569;">
+        <span>TCS</span> • <span>Infosys</span> • <span>Wipro</span> • <span>Accenture</span> • <span>Cognizant</span> • <span>Capgemini</span> • <span>IBM</span> • <span>Deloitte</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Banner -->
+  <section class="section" style="background: linear-gradient(135deg, #1e3a8a, #2563eb); color: white; text-align: center;">
+    <div class="container" style="max-width: 700px;">
+      <h2 style="font-size: 2.25rem; font-weight: 800; margin-bottom: 1rem;">Ready To Accelerate Your Placement Prep?</h2>
+      <p style="font-size: 1.1rem; color: #bfdbfe; margin-bottom: 2rem; line-height: 1.6;">
+        Create your free student profile today, track your daily learning streak, and practice tests designed specifically for engineering placement exams.
+      </p>
+      <a href="register.html" class="btn btn-lg btn-success" style="padding: 1rem 2.25rem; font-size: 1.1rem;">
+        Get Started For Free &rarr;
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <div class="brand-icon" style="width: 2rem; height: 2rem; font-size: 0.95rem;">P</div>
+            <span>PrepLaunch Portal</span>
+          </div>
+          <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
+            A modern, comprehensive placement preparation platform crafted specifically for Computer Science and Engineering students.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Modules</h4>
+          <div class="footer-links">
+            <a href="aptitude.html">Aptitude Practice</a>
+            <a href="coding.html">Coding Question Bank</a>
+            <a href="interview.html">Interview Q&A</a>
+            <a href="companies.html">Company Guides</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Tools</h4>
+          <div class="footer-links">
+            <a href="resume.html">ATS Resume Builder</a>
+            <a href="dashboard.html">Student Dashboard</a>
+            <a href="progress.html">Performance Tracking</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Account</h4>
+          <div class="footer-links">
+            <a href="login.html">Student Login</a>
+            <a href="register.html">Student Registration</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2026 PrepLaunch Portal. Designed for Computer Science & Engineering Students. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

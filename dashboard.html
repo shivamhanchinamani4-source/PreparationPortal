@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard | PrepLaunch Portal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-brand">
+        <div class="brand-icon">P</div>
+        <div>Prep<span>Launch</span></div>
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">☰</button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="aptitude.html" class="nav-link">Aptitude</a>
+        <a href="technical.html" class="nav-link">Technical</a>
+        <a href="coding.html" class="nav-link">Coding</a>
+        <a href="interview.html" class="nav-link">Interview</a>
+        <a href="companies.html" class="nav-link">Companies</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="dashboard.html" class="nav-link active">Dashboard</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+      </div>
+
+      <div class="nav-auth" id="navAuth">
+        <!-- Dynamic -->
+      </div>
+    </div>
+  </nav>
+
+  <main style="flex: 1; padding: 2.5rem 0;">
+    <div class="container">
+      
+      <!-- Welcome Header Banner -->
+      <div class="card" style="margin-bottom: 2rem; background: linear-gradient(135deg, #1e3a8a, #2563eb); color: white; border: none; padding: 2rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
+          <div>
+            <div style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: #93c5fd; font-weight: 700; margin-bottom: 0.25rem;">
+              Placement Command Center
+            </div>
+            <h1 style="font-size: 2rem; font-weight: 800; margin-bottom: 0.25rem;">
+              Welcome back, <span id="dashStudentName">Student</span>! 👋
+            </h1>
+            <p style="color: #bfdbfe; font-size: 0.95rem;" id="dashStudentMeta">
+              Computer Science & Engineering • Batch of 2026
+            </p>
+          </div>
+          <div style="display: flex; gap: 0.75rem;">
+            <a href="aptitude.html" class="btn btn-success" style="padding: 0.65rem 1.25rem;">⚡ Start Aptitude Test</a>
+            <a href="resume.html" class="btn btn-secondary" style="background: rgba(255,255,255,0.15); color: white; border-color: rgba(255,255,255,0.3);">
+              📄 Edit Resume
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Stats Ribbon (4 metric cards) -->
+      <div class="grid-4" style="margin-bottom: 2rem;">
+        <!-- Stat 1: Aptitude -->
+        <div class="card card-hover">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem;">
+            <span style="font-size: 0.85rem; font-weight: 600; color: var(--text-muted);">Aptitude Tests</span>
+            <div class="feature-icon-wrapper icon-blue" style="width: 2rem; height: 2rem; font-size: 1rem;">🧠</div>
+          </div>
+          <div style="font-size: 1.85rem; font-weight: 800; color: var(--text-main);" id="statAptAttempted">0</div>
+          <div style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.35rem;" id="statAptSubtitle">
+            Accuracy: <strong id="statAptAccuracy" style="color: var(--primary);">0%</strong>
+          </div>
+        </div>
+
+        <!-- Stat 2: Coding Solved -->
+        <div class="card card-hover">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem;">
+            <span style="font-size: 0.85rem; font-weight: 600; color: var(--text-muted);">Coding Solved</span>
+            <div class="feature-icon-wrapper icon-emerald" style="width: 2rem; height: 2rem; font-size: 1rem;">💻</div>
+          </div>
+          <div style="font-size: 1.85rem; font-weight: 800; color: var(--text-main);" id="statCodingSolved">0</div>
+          <div style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.35rem;">
+            Across 7 Core Subjects
+          </div>
+        </div>
+
+        <!-- Stat 3: Interview Qs -->
+        <div class="card card-hover">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem;">
+            <span style="font-size: 0.85rem; font-weight: 600; color: var(--text-muted);">Interview Reviewed</span>
+            <div class="feature-icon-wrapper icon-purple" style="width: 2rem; height: 2rem; font-size: 1rem;">🎯</div>
+          </div>
+          <div style="font-size: 1.85rem; font-weight: 800; color: var(--text-main);" id="statInterviewRead">0</div>
+          <div style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.35rem;">
+            HR & Technical Questions
+          </div>
+        </div>
+
+        <!-- Stat 4: Daily Streak -->
+        <div class="card card-hover">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem;">
+            <span style="font-size: 0.85rem; font-weight: 600; color: var(--text-muted);">Daily Streak</span>
+            <div class="feature-icon-wrapper icon-amber" style="width: 2rem; height: 2rem; font-size: 1rem;">🔥</div>
+          </div>
+          <div style="font-size: 1.85rem; font-weight: 800; color: #b45309;" id="statStreakCount">1 Day</div>
+          <div style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.35rem;">
+            Keep learning daily!
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Dashboard Grid (Readiness Score & Today's Goals) -->
+      <div class="grid-2" style="margin-bottom: 2rem;">
+        <!-- Left: Overall Readiness Progress Ring -->
+        <div class="card" style="text-align: center; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+          <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.5rem;">
+            Overall Placement Readiness
+          </h3>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">
+            Weighted score based on Aptitude, Coding, Interview, and Resume ATS health
+          </p>
+
+          <div class="score-circle" id="overallScoreCircle" style="--score-pct: 45;">
+            <div class="score-circle-inner">
+              <span class="score-val" id="overallScoreText">45%</span>
+              <span class="score-sub">Readiness</span>
+            </div>
+          </div>
+
+          <div style="display: flex; justify-content: center; gap: 1.25rem; font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem;">
+            <span>Aptitude: 30%</span> • <span>Coding: 30%</span> • <span>Interview: 20%</span> • <span>Resume: 20%</span>
+          </div>
+        </div>
+
+        <!-- Right: Today's Learning Goals -->
+        <div class="card">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+            <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-main);">
+              🎯 Today's Learning Goals
+            </h3>
+            <span class="badge badge-primary">Daily Checklist</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">
+            Small daily goals compound into campus placement offers. Check off your milestones:
+          </p>
+
+          <div id="dailyGoalsList">
+            <!-- Injected by dashboard.js -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Aptitude Preparation Summary Section -->
+      <div class="card" style="margin-bottom: 2rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.75rem;">
+          <div>
+            <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.2rem;">
+              <div class="feature-icon-wrapper icon-blue" style="width: 1.75rem; height: 1.75rem; font-size: 0.9rem;">🧠</div>
+              <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-main); margin: 0;">
+                Aptitude Assessment Summary
+              </h3>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">
+              Verified scores across Quantitative, Logical, Verbal, DI, and Analytical categories
+            </p>
+          </div>
+          <a href="aptitude.html" class="btn btn-sm btn-primary">Start Aptitude Test &rarr;</a>
+        </div>
+
+        <div id="dashAptitudeContainer">
+          <!-- Dynamically loaded by js/dashboard.js -->
+        </div>
+      </div>
+
+      <!-- Coding Practice Summary Section -->
+      <div class="card" style="margin-bottom: 2rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.75rem;">
+          <div>
+            <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.2rem;">
+              <div class="feature-icon-wrapper icon-emerald" style="width: 1.75rem; height: 1.75rem; font-size: 0.9rem;">💻</div>
+              <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-main); margin: 0;">
+                Coding Practice Summary
+              </h3>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">
+              Live problem solving progress, difficulty breakdown, and recent submission records
+            </p>
+          </div>
+          <a href="coding.html" class="btn btn-sm btn-primary">Open Coding Workspace &rarr;</a>
+        </div>
+
+        <div id="dashCodingContainer">
+          <!-- Dynamically loaded by js/dashboard.js -->
+        </div>
+      </div>
+
+      <!-- Branch Technical Assessment Summary Section -->
+      <div class="card" style="margin-bottom: 2rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.75rem;">
+          <div>
+            <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.2rem;">
+              <div class="feature-icon-wrapper icon-purple" style="width: 1.75rem; height: 1.75rem; font-size: 0.9rem;">🔬</div>
+              <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-main); margin: 0;">
+                Branch Technical Preparation Summary
+              </h3>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">
+              Discipline-specific question scores, latest evaluation accuracy, and test history
+            </p>
+          </div>
+          <a href="technical.html" class="btn btn-sm btn-primary">Take Technical Test &rarr;</a>
+        </div>
+
+        <div id="dashTechnicalContainer">
+          <!-- Dynamically loaded by js/dashboard.js -->
+        </div>
+      </div>
+
+      <!-- Recent Test Activity -->
+      <div class="card" style="margin-bottom: 2rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem;">
+          <div>
+            <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.2rem;">
+              🕒 Recent Test Activities
+            </h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Your latest performance records and practice tests</p>
+          </div>
+          <a href="progress.html" class="btn btn-sm btn-outline">View Full History &rarr;</a>
+        </div>
+
+        <div style="overflow-x: auto;">
+          <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
+            <thead>
+              <tr style="background: var(--bg-subtle); border-bottom: 2px solid var(--border-color); text-align: left;">
+                <th style="padding: 0.75rem 1rem;">Test Title</th>
+                <th style="padding: 0.75rem 1rem;">Category</th>
+                <th style="padding: 0.75rem 1rem;">Score</th>
+                <th style="padding: 0.75rem 1rem;">Accuracy</th>
+                <th style="padding: 0.75rem 1rem;">Date</th>
+              </tr>
+            </thead>
+            <tbody id="recentActivityTable">
+              <!-- Injected by dashboard.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Quick Action Cards -->
+      <div class="grid-4">
+        <a href="aptitude.html" class="card card-hover" style="display: flex; align-items: center; gap: 1rem; text-decoration: none;">
+          <div class="feature-icon-wrapper icon-blue" style="width: 2.75rem; height: 2.75rem;">⚡</div>
+          <div>
+            <h4 style="font-weight: 700; color: var(--text-main); margin-bottom: 0.2rem;">Aptitude Test</h4>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Timed test with score analytics</p>
+          </div>
+        </a>
+
+        <a href="technical.html" class="card card-hover" style="display: flex; align-items: center; gap: 1rem; text-decoration: none;">
+          <div class="feature-icon-wrapper icon-purple" style="width: 2.75rem; height: 2.75rem;">🔬</div>
+          <div>
+            <h4 style="font-weight: 700; color: var(--text-main); margin-bottom: 0.2rem;">Technical Test</h4>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Branch-specific assessment (10 Qs)</p>
+          </div>
+        </a>
+
+        <a href="coding.html" class="card card-hover" style="display: flex; align-items: center; gap: 1rem; text-decoration: none;">
+          <div class="feature-icon-wrapper icon-emerald" style="width: 2.75rem; height: 2.75rem;">⌨️</div>
+          <div>
+            <h4 style="font-weight: 700; color: var(--text-main); margin-bottom: 0.2rem;">Coding Challenges</h4>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Live workspace & compiler</p>
+          </div>
+        </a>
+
+        <a href="companies.html" class="card card-hover" style="display: flex; align-items: center; gap: 1rem; text-decoration: none;">
+          <div class="feature-icon-wrapper icon-amber" style="width: 2.75rem; height: 2.75rem;">🏢</div>
+          <div>
+            <h4 style="font-weight: 700; color: var(--text-main); margin-bottom: 0.2rem;">Company Guides</h4>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Check patterns for TCS & more</p>
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="text-align: center; font-size: 0.825rem; color: var(--text-light);">
+      &copy; 2026 PrepLaunch Portal. Designed for Computer Science & Engineering Students.
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
