@@ -56,33 +56,61 @@ async function initTechnicalModule() {
 
   currentStudent = window.api.getUser();
 
-  // If user profile is missing branch, attempt to fetch fresh profile from API
-  if (!currentStudent || !currentStudent.branch) {
-    try {
-      const profileData = await window.api.get('/student/profile');
-      if (profileData && profileData.user && profileData.user.branch) {
-        currentStudent = { ...currentStudent, ...profileData.user };
-        window.api.setUser(currentStudent);
-      }
-    } catch (e) {
-      // Ignore profile fetch failure
+  // Always refresh student profile from backend so branch updates take effect immediately
+  try {
+    const profileData = await window.api.get('/student/profile');
+    if (profileData && profileData.user) {
+      currentStudent = { ...currentStudent, ...profileData.user };
+      window.api.setUser(currentStudent);
     }
+  } catch (e) {
+    // Fallback to cached profile only when offline/transient network error occurs
   }
 
-  if (!currentStudent || !currentStudent.branch) {
-    showErrorState('No engineering branch configured for your profile. Please update your profile in the Dashboard.');
+  if (!currentStudent || !currentStudent.branch || !BRANCH_LABELS[currentStudent.branch]) {
+    showErrorState('No valid engineering branch is configured on your profile. Please update your branch in the Dashboard Profile section.');
     return;
   }
 
   updateHeroHeader();
+  await loadBranchSubjects();
   loadTechnicalAssessment();
+}
+
+/**
+ * Load available branch subjects from GET /api/technical/subjects
+ */
+async function loadBranchSubjects() {
+  const select = document.getElementById('techSubjectFilter');
+  if (!select) return;
+
+  try {
+    const res = await window.api.get('/technical/subjects');
+    select.innerHTML = '';
+    const defaultOpt = document.createElement('option');
+    defaultOpt.value = 'all';
+    defaultOpt.textContent = 'All Branch Subjects';
+    select.appendChild(defaultOpt);
+
+    if (res && res.success && Array.isArray(res.subjects)) {
+      res.subjects.forEach((subj) => {
+        const opt = document.createElement('option');
+        opt.value = subj;
+        opt.textContent = subj;
+        select.appendChild(opt);
+      });
+    }
+  } catch (e) {
+    // Keep default option safely
+  }
 }
 
 /**
  * Update Hero Header with student's active branch
  */
 function updateHeroHeader() {
-  const branchCode = currentStudent?.branch || 'CSE';
+  const branchCode = currentStudent?.branch;
+  if (!branchCode) return;
   const branchName = BRANCH_LABELS[branchCode] || branchCode;
 
   const heroBranchBadge = document.getElementById('heroBranchBadge');
@@ -112,8 +140,14 @@ async function loadTechnicalAssessment() {
 
   try {
     const branch = currentStudent.branch;
-    // The backend automatically detects student's branch from JWT, but passing query parameter is also supported
-    const response = await window.api.get(`/technical/questions?limit=10`);
+    const params = new URLSearchParams({ limit: '10' });
+    const selectedSubj = document.getElementById('techSubjectFilter')?.value || 'all';
+    const selectedDiff = document.getElementById('techDifficultyFilter')?.value || 'all';
+    if (selectedSubj !== 'all') params.set('subject', selectedSubj);
+    if (selectedDiff !== 'all') params.set('difficulty', selectedDiff);
+
+    // Backend derives student branch strictly from JWT user record
+    const response = await window.api.get(`/technical/questions?${params.toString()}`);
 
     if (!response || !response.success || !Array.isArray(response.data)) {
       throw new Error(response?.message || 'Failed to retrieve technical questions.');
@@ -122,6 +156,23 @@ async function loadTechnicalAssessment() {
     currentQuestions = response.data;
 
     if (currentQuestions.length === 0) {
+      if (selectedSubj !== 'all' || selectedDiff !== 'all') {
+        const container = document.getElementById('questionsContainer');
+        if (container) {
+          container.innerHTML = `
+            <div class="card" style="text-align: center; padding: 2.5rem 1.5rem;">
+              <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1rem;">
+                No questions match the selected subject and difficulty filter for ${escapeHtml(branch)}.
+              </p>
+              <button class="btn btn-sm btn-primary" onclick="resetTechnicalFilters()">Reset Filters</button>
+            </div>
+          `;
+        }
+        document.getElementById('progressTotalCount').textContent = '0';
+        updateProgressUI();
+        showAssessmentState();
+        return;
+      }
       showErrorState(`No questions currently available for branch '${branch}'. Please check back soon.`);
       return;
     }
@@ -132,6 +183,14 @@ async function loadTechnicalAssessment() {
     console.error('Error loading technical questions:', err);
     showErrorState(err.message || 'Could not load branch technical questions from server.');
   }
+}
+
+function resetTechnicalFilters() {
+  const subj = document.getElementById('techSubjectFilter');
+  const diff = document.getElementById('techDifficultyFilter');
+  if (subj) subj.value = 'all';
+  if (diff) diff.value = 'all';
+  loadTechnicalAssessment();
 }
 
 /**

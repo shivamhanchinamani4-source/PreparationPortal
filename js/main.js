@@ -211,27 +211,48 @@ function showToast(message, type = 'info') {
     document.body.appendChild(container);
   }
 
-  const toast = document.createElement('div');
-  toast.className = `toast toast-${type}`;
-  
-  let icon = 'ℹ️';
-  if (type === 'success') icon = '✅';
-  if (type === 'error') icon = '❌';
-  if (type === 'warning') icon = '⚠️';
+  const allowedTypes = ['info', 'success', 'error', 'warning'];
+  const safeType = allowedTypes.includes(type) ? type : 'info';
 
-  toast.innerHTML = `<span>${icon}</span> <span>${message}</span>`;
+  const toast = document.createElement('div');
+  toast.className = `toast toast-${safeType}`;
+
+  let icon = 'ℹ️';
+  if (safeType === 'success') icon = '✅';
+  if (safeType === 'error') icon = '❌';
+  if (safeType === 'warning') icon = '⚠️';
+
+  const iconSpan = document.createElement('span');
+  iconSpan.textContent = icon;
+  const msgSpan = document.createElement('span');
+  msgSpan.textContent = String(message ?? '');
+
+  toast.appendChild(iconSpan);
+  toast.appendChild(document.createTextNode(' '));
+  toast.appendChild(msgSpan);
   container.appendChild(toast);
 
   setTimeout(() => {
     toast.style.opacity = '0';
     toast.style.transform = 'translateY(10px)';
-    setTimeout(() => toast.remove(), 300);
+    setTimeout(() => {
+      if (typeof toast.remove === 'function') toast.remove();
+    }, 300);
   }, 3200);
 }
 
 // ==========================================
 // 4. NAVBAR CONTROLLER
 // ==========================================
+function escapeNavText(text) {
+  return String(text || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#039;');
+}
+
 function renderNavAuth() {
   const authContainer = document.getElementById('navAuth');
   if (!authContainer) return;
@@ -240,11 +261,11 @@ function renderNavAuth() {
   if (user) {
     const initials = user.name ? user.name.split(' ').map(n => n[0]).join('').substring(0, 2).toUpperCase() : 'ST';
     const targetDashboard = user.role === 'admin' ? 'admin-dashboard.html' : 'dashboard.html';
-    const badgeLabel = user.role === 'admin' ? '👑 Admin' : user.name.split(' ')[0];
+    const badgeLabel = user.role === 'admin' ? '👑 Admin' : (user.name ? user.name.trim().split(/\s+/)[0] : 'Student');
     authContainer.innerHTML = `
       <a href="${targetDashboard}" class="user-badge" title="Go to ${user.role === 'admin' ? 'Admin ' : ''}Dashboard">
-        <div class="user-avatar-mini">${initials}</div>
-        <span>${badgeLabel}</span>
+        <div class="user-avatar-mini">${escapeNavText(initials)}</div>
+        <span class="user-badge-name">${escapeNavText(badgeLabel)}</span>
       </a>
       <button class="btn btn-sm btn-secondary" onclick="logoutUser()">Logout</button>
     `;
@@ -288,8 +309,18 @@ function formatTime(seconds) {
 }
 
 // Initialize on DOM load
-document.addEventListener('DOMContentLoaded', () => {
-  ensureDefaultUsers();
-  updateStreak();
-  initNavigation();
-});
+if (typeof document !== 'undefined' && typeof document.addEventListener === 'function') {
+  document.addEventListener('DOMContentLoaded', () => {
+    ensureDefaultUsers();
+    updateStreak();
+    initNavigation();
+  });
+}
+
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = {
+    showToast,
+    renderNavAuth,
+    escapeNavText
+  };
+}

@@ -3,28 +3,95 @@
  * js/api.js - Centralized Frontend API Client
  *
  * Responsibilities:
- * - Centralizes HTTP requests to the backend server (default: http://localhost:5000/api)
+ * - Resolves environment-aware API base URL via js/config.js (local dev: http://localhost:5000/api)
  * - Automatically injects JWT Bearer token into Authorization header
  * - Handles JSON serialization and parsing
- * - Handles HTTP status codes and detailed backend error messages
+ * - Handles HTTP status codes, missing production config errors, and backend error messages
  * - Gracefully captures network disconnects and server outages
  * - Handles 401 Unauthorized responses consistently by invalidating expired sessions
  * - Ensures security: never prints passwords or JWT tokens to the console
  */
 
-const DEFAULT_API_BASE_URL = 'http://localhost:5000/api';
 const AUTH_TOKEN_KEY = 'placement_auth_token';
 const AUTH_USER_KEY = 'placement_current_user';
 
+function getConfigHelper() {
+  if (typeof window !== 'undefined' && window.PREPLAUNCH_CONFIG) {
+    return window.PREPLAUNCH_CONFIG;
+  }
+  if (typeof require === 'function') {
+    try {
+      return require('./config.js');
+    } catch (e) {
+      return null;
+    }
+  }
+  return null;
+}
+
 const api = {
   /**
-   * Get configured base URL
+   * Inspect full environment API configuration state
    */
-  getBaseUrl() {
-    if (typeof window !== 'undefined' && window.API_BASE_URL) {
-      return window.API_BASE_URL;
+  resolveConfig(options = {}) {
+    const configHelper = getConfigHelper();
+    if (configHelper && typeof configHelper.resolveApiConfig === 'function') {
+      return configHelper.resolveApiConfig(options);
     }
-    return DEFAULT_API_BASE_URL;
+
+    // Minimal safe fallback only if js/config.js failed to load directly
+    const hostname =
+      options.hostname !== undefined
+        ? String(options.hostname || '')
+        : typeof window !== 'undefined' && window.location
+          ? window.location.hostname
+          : '';
+    const isLocal = !hostname || ['localhost', '127.0.0.1', '0.0.0.0', '::1', '[::1]'].includes(hostname.toLowerCase());
+    if (typeof window !== 'undefined' && typeof window.API_BASE_URL === 'string' && window.API_BASE_URL.trim()) {
+      return {
+        environment: isLocal ? 'development' : 'production',
+        isLocal,
+        apiBaseUrl: window.API_BASE_URL.trim().replace(/\/+$/, ''),
+        isConfigured: true,
+        source: 'override',
+        error: null
+      };
+    }
+    if (isLocal) {
+      return {
+        environment: 'development',
+        isLocal: true,
+        apiBaseUrl: 'http://localhost:5000/api',
+        isConfigured: true,
+        source: 'local_default',
+        error: null
+      };
+    }
+    return {
+      environment: 'production',
+      isLocal: false,
+      apiBaseUrl: null,
+      isConfigured: false,
+      source: 'unconfigured',
+      error: 'Production backend API URL is not configured. Ensure js/config.js is loaded and PRODUCTION_API_URL is set.'
+    };
+  },
+
+  /**
+   * Get configured base URL or throw a configuration error if production URL is missing
+   */
+  getBaseUrl(options = {}) {
+    const cfg = this.resolveConfig(options);
+    if (!cfg.isConfigured || !cfg.apiBaseUrl) {
+      const configError = new Error(
+        cfg.error || 'Backend API URL is not configured for this environment.'
+      );
+      configError.isConfigError = true;
+      configError.status = 0;
+      configError.environment = cfg.environment;
+      throw configError;
+    }
+    return cfg.apiBaseUrl;
   },
 
   /**
@@ -123,10 +190,10 @@ const api = {
    * @param {object} options - Fetch options (method, headers, body, etc.)
    */
   async request(endpoint, options = {}) {
-    const baseUrl = this.getBaseUrl();
+    const cfg = this.resolveConfig();
     const url = endpoint.startsWith('http')
       ? endpoint
-      : `${baseUrl}${endpoint.startsWith('/') ? '' : '/'}${endpoint}`;
+      : `${this.getBaseUrl()}${endpoint.startsWith('/') ? '' : '/'}${endpoint}`;
 
     const headers = {
       'Content-Type': 'application/json',
@@ -178,15 +245,16 @@ const api = {
 
       return data;
     } catch (err) {
-      // Differentiate between HTTP response errors and network connectivity failures
-      if (err.status !== undefined) {
+      // Preserve intentional request aborts, config errors, and HTTP response errors
+      if (err && (err.name === 'AbortError' || err.isConfigError || err.status !== undefined)) {
         throw err;
       }
 
       // Network connection error (server offline, port blocked, or no connection)
-      const networkError = new Error(
-        'Unable to connect to the backend server. Please verify that the API server is running on http://localhost:5000.'
-      );
+      const message = cfg.isLocal
+        ? 'Unable to connect to the backend server. Please verify that the API server is running on http://localhost:5000.'
+        : 'Unable to connect to the configured backend API server. Please verify that the backend service is online.';
+      const networkError = new Error(message);
       networkError.isNetworkError = true;
       networkError.status = 0;
       throw networkError;

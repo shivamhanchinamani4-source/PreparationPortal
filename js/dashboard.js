@@ -3,21 +3,41 @@
  * js/dashboard.js - Student Dashboard Controller with Live Coding Practice Integration
  */
 
+const dashBackendState = {
+  aptitudeLoaded: false,
+  aptitudeTestsCount: 0,
+  aptitudeQuestionsCount: 0,
+  codingLoaded: false,
+  codingSolvedCount: 0,
+  codingTotalCount: 8,
+  interviewLoaded: false,
+  interviewCompletedCount: 0,
+  technicalLoaded: false,
+  technicalTestsCount: 0,
+  aptitudeRecords: [],
+  technicalRecords: [],
+  codingRecords: []
+};
+
 if (typeof document !== 'undefined' && typeof document.addEventListener === 'function') {
   document.addEventListener('DOMContentLoaded', () => {
     renderDashboard();
+    initDashboardProfile();
     loadDashboardAptitudeProgress();
     loadDashboardCodingProgress();
     loadDashboardTechnicalProgress();
+    loadDashboardInterviewProgress();
   });
 }
 
 function renderDashboard() {
+  const apiClient = (typeof window !== 'undefined' && window.api) ? window.api : (typeof api !== 'undefined' ? api : null);
+  const isAuthed = Boolean(apiClient && apiClient.isAuthenticated());
   const user = getCurrentUser() || {
     name: 'Student',
-    college: 'Engineering Institute',
-    branch: 'CSE',
-    gradYear: '2026'
+    college: null,
+    branch: null,
+    semester: null
   };
 
   const progress = getUserProgress();
@@ -26,36 +46,51 @@ function renderDashboard() {
   // 1. Welcome Message
   const nameEl = document.getElementById('dashStudentName');
   const metaEl = document.getElementById('dashStudentMeta');
-  if (nameEl) nameEl.textContent = user.name;
-  if (metaEl) metaEl.textContent = `${user.branch} • ${user.college} (Batch of ${user.gradYear})`;
+  if (nameEl) nameEl.textContent = user.name || 'Student';
+  if (metaEl) {
+    const branchLabel = user.branch || 'Branch not set';
+    const collegeLabel = user.college || 'College not specified';
+    const semLabel = user.semester ? `Semester ${user.semester}` : 'Semester not set';
+    metaEl.textContent = `${branchLabel} • ${collegeLabel} • ${semLabel}`;
+  }
 
-  // 2. Metrics
-  const aptAttempted = progress.aptitude?.attempted || 0;
-  const aptCorrect = progress.aptitude?.correct || 0;
-  const aptAccuracy = aptAttempted > 0 ? Math.round((aptCorrect / aptAttempted) * 100) : 0;
-  
-  const codingSolved = progress.coding?.solved || 0;
-  const interviewRead = progress.interview?.readQuestions?.length || 0;
-  
-  // Calculate Resume score
+  // 2. Metrics: when authenticated, avoid overwriting live counts with stale localStorage defaults
+  if (isAuthed) {
+    if (!dashBackendState.aptitudeLoaded) {
+      setElemText('statAptAttempted', '...');
+      const aptSub = document.getElementById('statAptSubtitle');
+      if (aptSub) aptSub.textContent = 'Loading accuracy...';
+    }
+    if (!dashBackendState.codingLoaded) {
+      setElemText('statCodingSolved', '...');
+      setElemText('statCodingSolvedSub', 'Loading progress...');
+    }
+    if (!dashBackendState.interviewLoaded) {
+      setElemText('statInterviewRead', '...');
+    }
+  } else {
+    const aptAttempted = progress.aptitude?.attempted || 0;
+    const aptCorrect = progress.aptitude?.correct || 0;
+    const aptAccuracy = aptAttempted > 0 ? Math.round((aptCorrect / aptAttempted) * 100) : 0;
+    setElemText('statAptAttempted', aptAttempted);
+    setElemText('statAptAccuracy', `${aptAccuracy}%`);
+    setElemText('statCodingSolved', progress.coding?.solved || 0);
+    setElemText('statInterviewRead', progress.interview?.readQuestions?.length || 0);
+    renderRecentActivities(progress);
+  }
+
   const resumeScore = resume?.atsScore || 0;
-
-  // Set counter elements
-  setElemText('statAptAttempted', aptAttempted);
-  setElemText('statAptAccuracy', `${aptAccuracy}%`);
-  setElemText('statCodingSolved', codingSolved);
-  setElemText('statInterviewRead', interviewRead);
   setElemText('statResumeScore', `${resumeScore}%`);
   setElemText('statStreakCount', `${progress.streak?.count || 1} Days`);
 
   // 3. Overall Readiness Score
-  updateOverallReadiness(codingSolved, 15);
+  updateOverallReadiness(
+    isAuthed ? dashBackendState.codingSolvedCount : (progress.coding?.solved || 0),
+    isAuthed ? dashBackendState.codingTotalCount : 8
+  );
 
   // 4. Daily Goals
   renderDailyGoals(progress);
-
-  // 5. Recent Test Activities
-  renderRecentActivities(progress);
 }
 
 function setElemText(id, text) {
@@ -64,15 +99,21 @@ function setElemText(id, text) {
 }
 
 function updateOverallReadiness(codingSolved, totalProblems) {
+  const apiClient = (typeof window !== 'undefined' && window.api) ? window.api : (typeof api !== 'undefined' ? api : null);
+  const isAuthed = Boolean(apiClient && apiClient.isAuthenticated());
   const progress = getUserProgress();
   const resume = getStoredData(STORAGE_KEYS.RESUME, null);
-  const aptAttempted = progress.aptitude?.attempted || 0;
-  const interviewRead = progress.interview?.readQuestions?.length || 0;
+
+  const aptQuestions = isAuthed ? dashBackendState.aptitudeQuestionsCount : (progress.aptitude?.attempted || 0);
+  const interviewRead = isAuthed ? dashBackendState.interviewCompletedCount : (progress.interview?.readQuestions?.length || 0);
+  const activeCodingSolved = typeof codingSolved === 'number'
+    ? codingSolved
+    : (isAuthed ? dashBackendState.codingSolvedCount : (progress.coding?.solved || 0));
+  const maxCoding = Math.max(1, totalProblems || dashBackendState.codingTotalCount || 8);
   const resumeScore = resume?.atsScore || 0;
 
-  const aptPct = Math.min(100, (aptAttempted / 100) * 100);
-  const maxCoding = Math.max(1, totalProblems || 10);
-  const codePct = Math.min(100, (codingSolved / maxCoding) * 100);
+  const aptPct = Math.min(100, (aptQuestions / 100) * 100);
+  const codePct = Math.min(100, (activeCodingSolved / maxCoding) * 100);
   const intPct = Math.min(100, (interviewRead / 15) * 100);
   const resPct = resumeScore;
 
@@ -180,7 +221,7 @@ function renderRecentActivities(progress) {
       <td style="padding: 0.75rem 1rem;"><span class="badge badge-primary">${escapeHtml(t.category)}</span></td>
       <td style="padding: 0.75rem 1rem;">${t.score} / ${t.total}</td>
       <td style="padding: 0.75rem 1rem;"><span class="badge ${t.accuracy >= 70 ? 'badge-success' : (t.accuracy >= 40 ? 'badge-warning' : 'badge-danger')}">${t.accuracy}%</span></td>
-      <td style="padding: 0.75rem 1rem; color: var(--text-muted); font-size: 0.85rem;">${t.date}</td>
+      <td style="padding: 0.75rem 1rem; color: var(--text-muted); font-size: 0.85rem;">${escapeHtml(String(t.date || ''))}</td>
     </tr>
   `).join('');
 }
@@ -220,16 +261,23 @@ async function loadDashboardAptitudeProgress() {
   }
 
   try {
-    const response = await apiClient.get('/aptitude/history');
+    const response = await apiClient.get('/aptitude/history?limit=50');
 
     if (!response || !response.success || !Array.isArray(response.data)) {
       throw new Error(response?.message || 'Failed to retrieve aptitude assessment history.');
     }
 
     const records = response.data;
-    const totalAttempts = records.length;
+    const totalAttempts = response.pagination?.total ?? records.length;
+    dashBackendState.aptitudeLoaded = true;
+    dashBackendState.aptitudeTestsCount = totalAttempts;
+    dashBackendState.aptitudeRecords = records;
 
-    if (totalAttempts === 0) {
+    if (records.length === 0) {
+      dashBackendState.aptitudeQuestionsCount = 0;
+      updateOverallReadiness(dashBackendState.codingSolvedCount, dashBackendState.codingTotalCount);
+      renderUnifiedRecentActivities();
+
       if (ribbonCount) ribbonCount.textContent = '0 Tests';
       if (ribbonSubtitle) {
         ribbonSubtitle.innerHTML = 'Accuracy: <strong style="color: var(--primary);">0%</strong>';
@@ -250,16 +298,6 @@ async function loadDashboardAptitudeProgress() {
               Start First Aptitude Test &rarr;
             </a>
           </div>
-        `;
-      }
-
-      if (recentTable) {
-        recentTable.innerHTML = `
-          <tr>
-            <td colspan="5" style="text-align: center; padding: 2rem; color: var(--text-muted);">
-              No tests taken yet. Start with an <a href="aptitude.html" style="font-weight: 600;">Aptitude Test</a> to see your performance!
-            </td>
-          </tr>
         `;
       }
       return;
@@ -284,7 +322,11 @@ async function loadDashboardAptitudeProgress() {
       }
     });
 
-    const avgAccuracy = Math.round(totalAccuracySum / totalAttempts);
+    dashBackendState.aptitudeQuestionsCount = totalQuestionsSum;
+    updateOverallReadiness(dashBackendState.codingSolvedCount, dashBackendState.codingTotalCount);
+    renderUnifiedRecentActivities();
+
+    const avgAccuracy = Math.round(totalAccuracySum / records.length);
     const latestScoreText = `${latest.score} / ${latest.totalQuestions}`;
     const latestAccuracy = latest.accuracy !== undefined ? latest.accuracy : Math.round((latest.score / latest.totalQuestions) * 100);
     const bestScoreText = `${bestRecord.score} / ${bestRecord.totalQuestions}`;
@@ -299,31 +341,6 @@ async function loadDashboardAptitudeProgress() {
     if (ribbonCount) ribbonCount.textContent = `${totalAttempts} ${totalAttempts === 1 ? 'Test' : 'Tests'}`;
     if (ribbonSubtitle) {
       ribbonSubtitle.innerHTML = `Avg Accuracy: <strong style="color: var(--primary);">${avgAccuracy}%</strong>`;
-    }
-
-    // Update Recent Activities Table with actual aptitude tests
-    if (recentTable) {
-      recentTable.innerHTML = records.slice(0, 5).map(r => {
-        const dateStr = r.createdAt ? new Date(r.createdAt).toLocaleDateString(undefined, {
-          month: 'short',
-          day: 'numeric',
-          year: 'numeric'
-        }) : 'Recent';
-        const acc = r.accuracy !== undefined ? r.accuracy : Math.round((r.score / r.totalQuestions) * 100);
-        let badgeClass = 'badge-success';
-        if (acc < 50) badgeClass = 'badge-danger';
-        else if (acc < 80) badgeClass = 'badge-primary';
-
-        return `
-          <tr>
-            <td style="padding: 0.75rem 1rem; font-weight: 600;">${escapeHtml(r.category)} Assessment</td>
-            <td style="padding: 0.75rem 1rem;"><span class="badge badge-primary">${escapeHtml(r.category)}</span></td>
-            <td style="padding: 0.75rem 1rem;">${r.score} / ${r.totalQuestions}</td>
-            <td style="padding: 0.75rem 1rem;"><span class="badge ${badgeClass}">${acc}%</span></td>
-            <td style="padding: 0.75rem 1rem; color: var(--text-muted); font-size: 0.85rem;">${dateStr}</td>
-          </tr>
-        `;
-      }).join('');
     }
 
     // Render Aptitude Summary Card
@@ -382,6 +399,8 @@ async function loadDashboardAptitudeProgress() {
     }
   } catch (err) {
     console.error('Error loading dashboard aptitude progress:', err);
+    if (ribbonCount) ribbonCount.textContent = '—';
+    if (ribbonSubtitle) ribbonSubtitle.textContent = 'Accuracy unavailable';
     if (container) {
       container.innerHTML = `
         <div style="text-align: center; padding: 1rem; background: #fef2f2; border: 1px solid #fecaca; border-radius: var(--radius-md); color: #991b1b;">
@@ -444,6 +463,11 @@ async function loadDashboardCodingProgress() {
     }
 
     // Update Ribbon metrics with actual authoritative backend values
+    dashBackendState.codingLoaded = true;
+    dashBackendState.codingSolvedCount = progData.uniqueSolvedCount;
+    dashBackendState.codingTotalCount = progData.totalAvailableProblems;
+    dashBackendState.codingRecords = history;
+
     setElemText('statCodingSolved', progData.uniqueSolvedCount);
     const solvedSub = document.getElementById('statCodingSolvedSub');
     if (solvedSub) {
@@ -452,6 +476,7 @@ async function loadDashboardCodingProgress() {
 
     // Update Overall Readiness Score taking authoritative solved count into account
     updateOverallReadiness(progData.uniqueSolvedCount, progData.totalAvailableProblems);
+    renderUnifiedRecentActivities();
 
     // Calculate percentage solved
     const solvedPct = progData.totalAvailableProblems > 0
@@ -503,7 +528,7 @@ async function loadDashboardCodingProgress() {
                 return `
                   <tr style="border-bottom: 1px solid var(--border-color);">
                     <td style="padding: 0.65rem 0.85rem; font-weight: 600;">
-                      <a href="coding.html?problem=${item.problem}" style="color: var(--text-main); text-decoration: none;">
+                      <a href="coding.html?problem=${encodeURIComponent(String(item.problem || ''))}" style="color: var(--text-main); text-decoration: none;">
                         ${escapeHtml(item.problemTitle || 'Coding Problem')}
                       </a>
                     </td>
@@ -621,6 +646,8 @@ async function loadDashboardCodingProgress() {
     `;
   } catch (err) {
     console.error('Error loading dashboard coding progress:', err);
+    setElemText('statCodingSolved', '—');
+    setElemText('statCodingSolvedSub', 'Unavailable');
     container.innerHTML = `
       <div style="text-align: center; padding: 1.5rem; background: #fef2f2; border: 1px solid #fecaca; border-radius: var(--radius-md); color: #991b1b;">
         <p style="margin: 0 0 0.75rem 0; font-weight: 600; font-size: 0.9rem;">
@@ -666,6 +693,10 @@ async function loadDashboardTechnicalProgress() {
     }
 
     const records = response.data;
+    dashBackendState.technicalLoaded = true;
+    dashBackendState.technicalTestsCount = records.length;
+    dashBackendState.technicalRecords = records;
+    renderUnifiedRecentActivities();
     const user = (typeof window.api.getUser === 'function' && window.api.getUser()) || {};
     const branchCode = user.branch || (records[0] && records[0].branch) || 'Engineering';
 
@@ -763,6 +794,342 @@ async function loadDashboardTechnicalProgress() {
   }
 }
 
+const PROFILE_FALLBACK_BRANCHES = [
+  'CSE',
+  'ISE',
+  'ECE',
+  'EEE',
+  'Mechanical',
+  'Civil',
+  'AI & ML',
+  'AI & DS',
+  'Chemical',
+  'Biotechnology',
+  'Automobile',
+  'Aerospace',
+  'Robotics & Automation'
+];
+
+const PROFILE_BRANCH_DISPLAY_NAMES = {
+  CSE: 'Computer Science & Engineering (CSE)',
+  ISE: 'Information Science & Engineering (ISE)',
+  ECE: 'Electronics & Communication Engineering (ECE)',
+  EEE: 'Electrical & Electronics Engineering (EEE)',
+  Mechanical: 'Mechanical Engineering (Mechanical)',
+  Civil: 'Civil Engineering (Civil)',
+  'AI & ML': 'Artificial Intelligence & Machine Learning (AI & ML)',
+  'AI & DS': 'Artificial Intelligence & Data Science (AI & DS)',
+  Chemical: 'Chemical Engineering (Chemical)',
+  Biotechnology: 'Biotechnology (Biotechnology)',
+  Automobile: 'Automobile Engineering (Automobile)',
+  Aerospace: 'Aerospace Engineering (Aerospace)',
+  'Robotics & Automation': 'Robotics & Automation (Robotics & Automation)'
+};
+
+let availableProfileBranches = [...PROFILE_FALLBACK_BRANCHES];
+
+function populateProfileBranchSelect(branches, currentBranch) {
+  const select = document.getElementById('profileBranch');
+  if (!select) return;
+
+  select.innerHTML = '';
+  const placeholder = document.createElement('option');
+  placeholder.value = '';
+  placeholder.textContent = '-- Select Engineering Branch --';
+  placeholder.disabled = true;
+  select.appendChild(placeholder);
+
+  branches.forEach((branchCode) => {
+    const opt = document.createElement('option');
+    opt.value = branchCode;
+    opt.textContent = PROFILE_BRANCH_DISPLAY_NAMES[branchCode] || branchCode;
+    select.appendChild(opt);
+  });
+
+  if (currentBranch && branches.includes(currentBranch)) {
+    select.value = currentBranch;
+  } else {
+    placeholder.selected = true;
+    select.value = '';
+  }
+}
+
+function setProfileFormAlert(message, type) {
+  const alertEl = document.getElementById('profileFormAlert');
+  if (!alertEl) return;
+  if (!message) {
+    alertEl.style.display = 'none';
+    alertEl.textContent = '';
+    alertEl.className = 'alert';
+    return;
+  }
+  alertEl.className = `alert ${type === 'error' ? 'alert-error' : 'alert-success'}`;
+  alertEl.textContent = message;
+  alertEl.style.display = 'block';
+}
+
+function focusProfileEditor(e) {
+  if (e && typeof e.preventDefault === 'function') e.preventDefault();
+  const section = document.getElementById('profileSection');
+  if (section && typeof section.scrollIntoView === 'function') {
+    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  const nameInput = document.getElementById('profileName');
+  if (nameInput && typeof nameInput.focus === 'function') {
+    setTimeout(() => nameInput.focus(), 250);
+  }
+}
+
+async function initDashboardProfile() {
+  const form = document.getElementById('studentProfileForm');
+  const guestBox = document.getElementById('profileGuestState');
+  const badgeEl = document.getElementById('profileBranchSummaryBadge');
+  if (!form && !guestBox) return;
+
+  const apiClient = (typeof window !== 'undefined' && window.api) ? window.api : (typeof api !== 'undefined' ? api : null);
+  if (!apiClient || !apiClient.isAuthenticated()) {
+    if (form) form.style.display = 'none';
+    if (guestBox) guestBox.style.display = 'block';
+    if (badgeEl) badgeEl.textContent = 'Sign In Required';
+    return;
+  }
+
+  if (guestBox) guestBox.style.display = 'none';
+  if (form) form.style.display = 'block';
+
+  // Fetch supported branches from public API (with safe fallback)
+  try {
+    const branchRes = await apiClient.get('/student/branches');
+    if (branchRes && branchRes.success && Array.isArray(branchRes.branches) && branchRes.branches.length > 0) {
+      availableProfileBranches = branchRes.branches;
+    }
+  } catch (e) {
+    availableProfileBranches = [...PROFILE_FALLBACK_BRANCHES];
+  }
+
+  // Fetch authoritative student profile from protected endpoint
+  let profileUser = apiClient.getUser();
+  try {
+    const res = await apiClient.get('/student/profile');
+    if (res && res.success && res.user) {
+      profileUser = res.user;
+      apiClient.setUser(profileUser);
+      if (typeof window.renderNavAuth === 'function') {
+        window.renderNavAuth();
+      }
+      renderDashboard();
+    }
+  } catch (err) {
+    setProfileFormAlert(err.message || 'Could not load latest profile from server.', 'error');
+  }
+
+  const nameInput = document.getElementById('profileName');
+  const collegeInput = document.getElementById('profileCollege');
+  const semesterSelect = document.getElementById('profileSemester');
+  const emailReadonly = document.getElementById('profileEmailReadonly');
+
+  if (nameInput) nameInput.value = profileUser?.name || '';
+  if (collegeInput) collegeInput.value = profileUser?.college || '';
+  populateProfileBranchSelect(availableProfileBranches, profileUser?.branch || '');
+
+  if (semesterSelect) {
+    const semVal = profileUser?.semester ? String(profileUser.semester) : '';
+    semesterSelect.value = /^[1-8]$/.test(semVal) ? semVal : '';
+  }
+
+  if (emailReadonly) {
+    emailReadonly.textContent = profileUser?.email ? `Account Email: ${profileUser.email}` : '';
+  }
+  if (badgeEl) {
+    badgeEl.textContent = profileUser?.branch ? `Branch: ${profileUser.branch}` : 'Branch: Not Set';
+  }
+}
+
+async function handleProfileUpdate(event) {
+  if (event && typeof event.preventDefault === 'function') {
+    event.preventDefault();
+  }
+
+  const apiClient = (typeof window !== 'undefined' && window.api) ? window.api : (typeof api !== 'undefined' ? api : null);
+  if (!apiClient || !apiClient.isAuthenticated()) {
+    setProfileFormAlert('Please sign in again to update your profile.', 'error');
+    return;
+  }
+
+  const name = (document.getElementById('profileName')?.value || '').trim();
+  const college = (document.getElementById('profileCollege')?.value || '').trim();
+  const branch = document.getElementById('profileBranch')?.value || '';
+  const semesterRaw = (document.getElementById('profileSemester')?.value || '').trim();
+  const saveBtn = document.getElementById('saveProfileBtn');
+
+  setProfileFormAlert('', '');
+
+  if (!name || name.length > 100) {
+    setProfileFormAlert('Please enter a valid full name (1–100 characters).', 'error');
+    return;
+  }
+  if (!college || college.length > 150) {
+    setProfileFormAlert('Please enter a valid college name (1–150 characters).', 'error');
+    return;
+  }
+  if (!availableProfileBranches.includes(branch)) {
+    setProfileFormAlert('Please select one of the 13 supported engineering branches.', 'error');
+    return;
+  }
+  if (!/^[1-8]$/.test(semesterRaw)) {
+    setProfileFormAlert('Please select a valid semester between 1 and 8.', 'error');
+    return;
+  }
+
+  const semester = Number.parseInt(semesterRaw, 10);
+  const originalText = saveBtn ? saveBtn.textContent : '💾 Save Profile Changes';
+  if (saveBtn) {
+    saveBtn.disabled = true;
+    saveBtn.textContent = '⏳ Saving...';
+  }
+
+  try {
+    const res = await apiClient.put('/student/profile', {
+      name,
+      branch,
+      semester,
+      college
+    });
+
+    if (!res || !res.success || !res.user) {
+      throw new Error(res?.message || 'Unable to update student profile.');
+    }
+
+    apiClient.setUser(res.user);
+    if (typeof window.renderNavAuth === 'function') {
+      window.renderNavAuth();
+    }
+    renderDashboard();
+    loadDashboardTechnicalProgress();
+
+    const badgeEl = document.getElementById('profileBranchSummaryBadge');
+    if (badgeEl) {
+      badgeEl.textContent = `Branch: ${res.user.branch}`;
+    }
+
+    setProfileFormAlert('Profile updated and saved successfully.', 'success');
+    if (typeof showToast === 'function') {
+      showToast('Student profile updated successfully!', 'success');
+    }
+  } catch (err) {
+    const errMsg = err.message || 'Could not update student profile.';
+    setProfileFormAlert(errMsg, 'error');
+    if (typeof showToast === 'function') {
+      showToast(errMsg, 'error');
+    }
+  } finally {
+    if (saveBtn) {
+      saveBtn.disabled = false;
+      saveBtn.textContent = originalText;
+    }
+  }
+}
+
+async function loadDashboardInterviewProgress() {
+  const apiClient = (typeof window !== 'undefined' && window.api) ? window.api : (typeof api !== 'undefined' ? api : null);
+  if (!apiClient || !apiClient.isAuthenticated()) return;
+
+  try {
+    const res = await apiClient.get('/interview/progress');
+    if (!res || !res.success || !res.data) {
+      throw new Error(res?.message || 'Failed to retrieve interview progress.');
+    }
+    const completedList = Array.isArray(res.data.completedQuestions) ? res.data.completedQuestions : [];
+    dashBackendState.interviewLoaded = true;
+    dashBackendState.interviewCompletedCount = completedList.length;
+    setElemText('statInterviewRead', completedList.length);
+    updateOverallReadiness(dashBackendState.codingSolvedCount, dashBackendState.codingTotalCount);
+  } catch (err) {
+    console.error('Error loading dashboard interview progress:', err);
+    setElemText('statInterviewRead', '—');
+  }
+}
+
+function renderUnifiedRecentActivities() {
+  const recentTable = document.getElementById('recentActivityTable');
+  if (!recentTable) return;
+
+  const combined = [];
+  (dashBackendState.aptitudeRecords || []).forEach(r => {
+    const acc = r.accuracy !== undefined ? r.accuracy : Math.round(((r.score || 0) / (r.totalQuestions || 1)) * 100);
+    combined.push({
+      id: `apt:${r._id || r.createdAt}`,
+      title: `${r.category || 'Aptitude'} Assessment`,
+      category: r.category || 'Aptitude',
+      scoreText: `${r.score || 0} / ${r.totalQuestions || 0}`,
+      accuracy: acc,
+      createdAt: r.createdAt ? new Date(r.createdAt).getTime() : 0
+    });
+  });
+
+  (dashBackendState.technicalRecords || []).forEach(r => {
+    const acc = r.accuracy !== undefined ? r.accuracy : Math.round(((r.score || 0) / (r.totalQuestions || 1)) * 100);
+    combined.push({
+      id: `tech:${r._id || r.createdAt}`,
+      title: `${r.subject || 'Technical'} (${r.branch || 'Core'})`,
+      category: 'Technical',
+      scoreText: `${r.score || 0} / ${r.totalQuestions || 0}`,
+      accuracy: acc,
+      createdAt: r.createdAt ? new Date(r.createdAt).getTime() : 0
+    });
+  });
+
+  (dashBackendState.codingRecords || []).forEach(s => {
+    const totalTc = s.totalTestCases || 0;
+    const passedTc = s.passedTestCases || 0;
+    const acc = totalTc > 0 ? Math.round((passedTc / totalTc) * 100) : (s.status === 'Accepted' ? 100 : 0);
+    combined.push({
+      id: `code:${s._id || s.createdAt}`,
+      title: s.problemTitle || 'Coding Challenge',
+      category: `Coding (${(s.language || '').toUpperCase() || 'Code'})`,
+      scoreText: `${passedTc} / ${totalTc}`,
+      accuracy: acc,
+      createdAt: s.createdAt ? new Date(s.createdAt).getTime() : 0
+    });
+  });
+
+  const deduped = Array.from(new Map(combined.map(item => [item.id, item])).values())
+    .sort((a, b) => b.createdAt - a.createdAt)
+    .slice(0, 5);
+
+  if (deduped.length === 0) {
+    recentTable.innerHTML = `
+      <tr>
+        <td colspan="5" style="text-align: center; padding: 2rem; color: var(--text-muted);">
+          No tests or coding submissions recorded yet. Start with an <a href="aptitude.html" style="font-weight: 600;">Aptitude Test</a> or <a href="coding.html" style="font-weight: 600;">Coding Challenge</a>!
+        </td>
+      </tr>
+    `;
+    return;
+  }
+
+  recentTable.innerHTML = deduped.map(item => {
+    const dateStr = item.createdAt ? new Date(item.createdAt).toLocaleDateString(undefined, {
+      month: 'short',
+      day: 'numeric',
+      year: 'numeric'
+    }) : 'Recent';
+    let badgeClass = 'badge-success';
+    if (item.accuracy < 50) badgeClass = 'badge-danger';
+    else if (item.accuracy < 80) badgeClass = 'badge-primary';
+
+    return `
+      <tr>
+        <td style="padding: 0.75rem 1rem; font-weight: 600;">${escapeHtml(item.title)}</td>
+        <td style="padding: 0.75rem 1rem;"><span class="badge badge-primary">${escapeHtml(item.category)}</span></td>
+        <td style="padding: 0.75rem 1rem;">${escapeHtml(item.scoreText)}</td>
+        <td style="padding: 0.75rem 1rem;"><span class="badge ${badgeClass}">${item.accuracy}%</span></td>
+        <td style="padding: 0.75rem 1rem; color: var(--text-muted); font-size: 0.85rem;">${escapeHtml(dateStr)}</td>
+      </tr>
+    `;
+  }).join('');
+}
+
 function escapeHtml(text) {
   if (typeof text !== 'string') return '';
   return text
@@ -781,6 +1148,12 @@ if (typeof module !== 'undefined' && module.exports) {
     loadDashboardAptitudeProgress,
     loadDashboardCodingProgress,
     loadDashboardTechnicalProgress,
+    loadDashboardInterviewProgress,
+    renderUnifiedRecentActivities,
+    dashBackendState,
+    initDashboardProfile,
+    handleProfileUpdate,
+    focusProfileEditor,
     renderDailyGoals,
     renderRecentActivities,
     toggleManualGoal

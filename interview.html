@@ -3,11 +3,287 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Interview Preparation | PrepLaunch Portal</title>
+  <title>Interview Preparation (491 Questions) | Student Placement Preparation Portal</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-size='28' font-weight='800' fill='white'%3ESP%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* Scoped Interview Upgrade Styles matching Portal Design System */
+    .interview-section-tabs {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 2px solid var(--border-color);
+      padding-bottom: 0.65rem;
+      flex-wrap: wrap;
+    }
+    .sec-tab-btn {
+      padding: 0.7rem 1.15rem;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      transition: var(--transition);
+    }
+    .sec-tab-btn:hover {
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+    .sec-tab-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+      box-shadow: var(--shadow-sm);
+    }
+    .sec-tab-count {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.15rem 0.5rem;
+      border-radius: var(--radius-full);
+      background: rgba(100, 116, 139, 0.15);
+      color: inherit;
+    }
+    .sec-tab-btn.active .sec-tab-count {
+      background: rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+    }
+    .interview-progress-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-top: 1.25rem;
+      padding: 0.85rem 1.15rem;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(4px);
+    }
+    .progress-track {
+      flex: 1;
+      min-width: 160px;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.22);
+      border-radius: var(--radius-full);
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: #34d399;
+      border-radius: var(--radius-full);
+      transition: width 0.3s ease;
+    }
+    .interview-q-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem 1.65rem;
+      margin-bottom: 1.35rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      min-width: 0;
+    }
+    .interview-q-card:hover {
+      border-color: #cbd5e1;
+      box-shadow: var(--shadow-md);
+    }
+    .interview-q-card.is-completed {
+      border-left: 4px solid var(--success);
+    }
+    .q-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.85rem;
+    }
+    .q-card-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      min-width: 0;
+    }
+    .q-card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .q-id-pill {
+      font-family: 'Fira Code', monospace;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--radius-sm);
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      border: 1px solid var(--border-color);
+    }
+    .badge-type-direct {
+      background: #e0f2fe;
+      color: #0369a1;
+    }
+    .badge-type-usecase {
+      background: #f3e8ff;
+      color: #7e22ce;
+    }
+    .badge-type-archive {
+      background: #f1f5f9;
+      color: #334155;
+    }
+    .badge-diff-easy {
+      background: #dcfce7;
+      color: #15803d;
+    }
+    .badge-diff-medium {
+      background: #fef3c7;
+      color: #b45309;
+    }
+    .badge-diff-hard {
+      background: #fee2e2;
+      color: #b91c1c;
+    }
+    .scenario-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 4px solid #6366f1;
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 1rem;
+      margin-bottom: 0.85rem;
+      font-size: 0.9rem;
+      color: var(--text-main);
+      line-height: 1.55;
+      overflow-wrap: anywhere;
+    }
+    .q-prompt-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 0.95rem 0;
+      line-height: 1.55;
+      overflow-wrap: anywhere;
+    }
+    .q-inline-label {
+      color: var(--primary);
+      font-weight: 800;
+      margin-right: 0.25rem;
+    }
+    .answer-panel {
+      margin-top: 1.1rem;
+      padding-top: 1.1rem;
+      border-top: 1px dashed var(--border-color);
+      display: flex;
+      flex-direction: column;
+      gap: 0.95rem;
+      min-width: 0;
+    }
+    .answer-block {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.15rem;
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: var(--text-main);
+      overflow-wrap: anywhere;
+    }
+    .answer-block-simple {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--primary);
+    }
+    .answer-block-example {
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      border-left: 4px solid #10b981;
+    }
+    .answer-block-points {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-left: 4px solid #f59e0b;
+    }
+    .answer-block-expects {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-left: 4px solid #3b82f6;
+    }
+    .answer-block h5 {
+      margin: 0 0 0.45rem 0;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--text-main);
+      font-weight: 700;
+    }
+    .answer-list {
+      margin: 0.25rem 0 0 1.25rem;
+      padding: 0;
+    }
+    .answer-list li {
+      margin-bottom: 0.35rem;
+      line-height: 1.6;
+    }
+    .concept-chip {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--radius-full);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      color: var(--text-muted);
+    }
+    .interview-pagination-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1.5rem;
+      padding: 1rem 1.25rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+    }
+    .filter-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    @media (max-width: 960px) {
+      .filter-grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 600px) {
+      .filter-grid-4 {
+        grid-template-columns: 1fr;
+      }
+      .interview-q-card {
+        padding: 1rem;
+      }
+      .sec-tab-btn {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .interview-pagination-bar {
+        flex-direction: column;
+        align-items: stretch;
+      }
+    }
+  </style>
 </head>
 <body>
 
@@ -15,8 +291,8 @@
   <nav class="navbar">
     <div class="container nav-container">
       <a href="index.html" class="nav-brand">
-        <div class="brand-icon">P</div>
-        <div>Prep<span>Launch</span></div>
+        <div class="brand-icon">SP</div>
+        <div>Student <span>Placement Portal</span></div>
       </a>
 
       <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">☰</button>
@@ -34,64 +310,169 @@
       </div>
 
       <div class="nav-auth" id="navAuth">
-        <!-- Dynamic -->
+        <!-- Dynamic via main.js -->
       </div>
     </div>
   </nav>
 
-  <main style="flex: 1; padding: 2.5rem 0;">
+  <main style="flex: 1; padding: 2.25rem 0;">
     <div class="container">
 
-      <!-- Header Banner -->
-      <div class="card" style="margin-bottom: 2rem; background: linear-gradient(135deg, #312e81, #4338ca); color: white; border: none; padding: 2rem;">
-        <span class="badge" style="background: rgba(255,255,255,0.15); color: #c7d2fe; margin-bottom: 0.5rem;">
-          HR, Behavioral & Technical Interview Mastery
-        </span>
-        <h1 style="font-size: 2rem; font-weight: 800; margin-bottom: 0.35rem;">
-          Campus Interview Question Archive
-        </h1>
-        <p style="color: #e0e7ff; font-size: 0.95rem;">
-          Curated answers using the STAR technique for HR rounds, paired with high-frequency technical questions across C, C++, Java, Python, DBMS, OS, Networks, and DSA.
-        </p>
-      </div>
-
-      <!-- Controls: Category Tabs, Search Bar, Bookmark Filter -->
-      <div class="card" style="margin-bottom: 2rem;">
-        <!-- Category Filters -->
-        <div class="tabs-header" style="margin-bottom: 1rem;">
-          <button class="tab-btn interview-tab-btn active" data-category="all">All Questions</button>
-          <button class="tab-btn interview-tab-btn" data-category="hr">🤝 HR & Behavioral</button>
-          <button class="tab-btn interview-tab-btn" data-category="technical">💡 Core Tech (OOP/Web)</button>
-          <button class="tab-btn interview-tab-btn" data-category="c_interview">⚡ C Programming</button>
-          <button class="tab-btn interview-tab-btn" data-category="cpp_interview">🧱 C++ & OOP</button>
-          <button class="tab-btn interview-tab-btn" data-category="java_interview">☕ Java</button>
-          <button class="tab-btn interview-tab-btn" data-category="python_interview">🐍 Python</button>
-          <button class="tab-btn interview-tab-btn" data-category="dbms_sql_interview">🗄️ DBMS & SQL</button>
-          <button class="tab-btn interview-tab-btn" data-category="os_cn_interview">🖥️ OS & Networks</button>
-          <button class="tab-btn interview-tab-btn" data-category="dsa_interview">🌳 DSA</button>
+      <!-- Header Banner & Student Progress Tracker -->
+      <div class="card" style="margin-bottom: 1.75rem; background: linear-gradient(135deg, #312e81, #4338ca); color: white; border: none; padding: 1.85rem;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 0.75rem;">
+          <div>
+            <span class="badge" id="interviewTotalBadge" style="background: rgba(255,255,255,0.18); color: #e0e7ff; margin-bottom: 0.6rem;">
+              Loading Question Bank...
+            </span>
+            <h1 style="font-size: 1.9rem; font-weight: 800; margin-bottom: 0.35rem; color: #ffffff;">
+              Interview &amp; Real-World Use-Case Mastery
+            </h1>
+            <p style="color: #e0e7ff; font-size: 0.94rem; max-width: 780px; margin: 0;">
+              Prepare across 12 CS technical subjects (direct concepts + scenario challenges), 100 real-world engineering &amp; HR use cases, and the curated classic campus placement archive.
+            </p>
+          </div>
+          <span class="badge" id="syncStatusBadge" style="background: rgba(255,255,255,0.15); color: #e0e7ff; font-size: 0.8rem;">
+            Checking sync...
+          </span>
         </div>
 
-        <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
-          <div style="flex: 1; min-width: 250px;">
-            <input type="text" id="searchInterview" class="form-control" placeholder="Search questions, keywords, concepts (e.g. STAR, ACID, vtable, deadlock)...">
+        <div class="interview-progress-strip">
+          <div style="font-size: 0.88rem; font-weight: 700;" id="progressCompletedText">
+            0 / 491 Completed (0%)
           </div>
-          <div>
-            <button class="btn btn-outline" id="btnFilterBookmarks">
+          <div class="progress-track" aria-label="Interview completion progress">
+            <div class="progress-fill" id="interviewProgressBar"></div>
+          </div>
+          <div style="font-size: 0.85rem; font-weight: 600; color: #fde68a;" id="progressBookmarkedText">
+            ★ 0 Bookmarked
+          </div>
+        </div>
+      </div>
+
+      <!-- Section Switcher: Three Clearly Separated Sections + All Option -->
+      <div class="interview-section-tabs" id="sectionTabBar" role="tablist" aria-label="Interview Question Sections">
+        <button type="button" class="sec-tab-btn active" role="tab" aria-selected="true" data-section="Technical Interview Questions" id="tabSecTechnical">
+          <span>💻 Technical Interview Questions</span>
+          <span class="sec-tab-count" id="countSecTechnical">360</span>
+        </button>
+        <button type="button" class="sec-tab-btn" role="tab" aria-selected="false" data-section="Real-World Use Case Questions" id="tabSecUseCase">
+          <span>🧩 Real-World Use Case Questions</span>
+          <span class="sec-tab-count" id="countSecUseCase">100</span>
+        </button>
+        <button type="button" class="sec-tab-btn" role="tab" aria-selected="false" data-section="Classic Interview Archive" id="tabSecArchive">
+          <span>📚 Classic Interview Archive</span>
+          <span class="sec-tab-count" id="countSecArchive">31</span>
+        </button>
+        <button type="button" class="sec-tab-btn" role="tab" aria-selected="false" data-section="all" id="tabSecAll">
+          <span>🌐 All Sections</span>
+          <span class="sec-tab-count" id="countSecAll">491</span>
+        </button>
+      </div>
+
+      <!-- Filter & Search Controls -->
+      <div class="card" style="margin-bottom: 1.75rem;">
+        <div class="filter-grid-4">
+          <div class="form-group" style="margin-bottom: 0;">
+            <label class="form-label" for="filterCategory" id="filterCategoryLabel">Subject / Category</label>
+            <select id="filterCategory" class="form-control">
+              <option value="all">All Subjects (12)</option>
+            </select>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 0;" id="questionTypeGroup">
+            <label class="form-label" for="filterQuestionType">Question Type</label>
+            <select id="filterQuestionType" class="form-control">
+              <option value="all">All Types (Direct + Use-Case)</option>
+              <option value="direct">Direct Technical Questions</option>
+              <option value="use_case">Use-Case Based Questions</option>
+            </select>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 0;">
+            <label class="form-label" for="filterDifficulty">Difficulty</label>
+            <select id="filterDifficulty" class="form-control">
+              <option value="all">All Difficulties</option>
+              <option value="Easy">Easy</option>
+              <option value="Medium">Medium</option>
+              <option value="Hard">Hard</option>
+            </select>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 0;">
+            <label class="form-label" for="filterProgressStatus">Progress Filter</label>
+            <select id="filterProgressStatus" class="form-control">
+              <option value="all">All Questions</option>
+              <option value="bookmarked">★ Bookmarked Only</option>
+              <option value="completed">✓ Completed Only</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+          <div style="flex: 1; min-width: 220px; display: flex; gap: 0.5rem;">
+            <input type="text" id="searchInterview" class="form-control" placeholder="Search questions, scenarios, keywords, or IDs (e.g. malloc, SQL, deadlock, UC-DB-001)...">
+            <button type="button" class="btn btn-primary btn-sm" id="btnSearchInterview" style="white-space: nowrap;">🔍 Search</button>
+          </div>
+          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+            <button type="button" class="btn btn-outline btn-sm" id="btnFilterBookmarks">
               ★ View Bookmarked Only
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm" id="btnResetInterviewFilters">
+              ↺ Reset Filters
             </button>
           </div>
         </div>
       </div>
 
-      <!-- Status Bar -->
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
-        <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-main);">Interview Questions</h2>
-        <span class="badge badge-primary" id="interviewCountBadge">Loading...</span>
+      <!-- Active Section Header & Pagination Per-Page Selector -->
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.85rem; margin-bottom: 1rem;">
+        <div>
+          <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-main); margin: 0 0 0.15rem 0;" id="activeSectionTitle">
+            Technical Interview Questions
+          </h2>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;" id="activeSectionDesc">
+            20 direct concept questions and 10 real-world use-case questions across 12 core subjects. Click "Show Answer" when ready.
+          </p>
+        </div>
+
+        <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+          <span class="badge badge-primary" id="interviewCountBadge">Loading...</span>
+          <div style="display: inline-flex; align-items: center; gap: 0.4rem;">
+            <label for="interviewPerPage" style="font-size: 0.82rem; font-weight: 600; color: var(--text-muted);">Per Page:</label>
+            <select id="interviewPerPage" class="form-control" style="width: auto; padding: 0.3rem 0.55rem; font-size: 0.85rem;">
+              <option value="10" selected>10</option>
+              <option value="20">20</option>
+              <option value="50">50</option>
+            </select>
+          </div>
+        </div>
       </div>
 
-      <!-- Accordion List -->
-      <div class="accordion" id="interviewQuestionsList">
-        <!-- Injected dynamically by interview.js -->
+      <!-- Questions List Container (Loading / Empty / Error / Paginated Cards) -->
+      <div id="interviewQuestionsList" aria-live="polite">
+        <!-- Populated dynamically via /api/interview/questions -->
+      </div>
+
+      <!-- Pagination Controls -->
+      <div class="interview-pagination-bar" id="interviewPaginationBar" style="display: none;">
+        <div id="interviewPageInfo" style="font-size: 0.875rem; font-weight: 600; color: var(--text-muted);">
+          Page 1 of 1
+        </div>
+
+        <div style="display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap;">
+          <button type="button" class="btn btn-sm btn-secondary" id="intFirstBtn">⏮ First</button>
+          <button type="button" class="btn btn-sm btn-secondary" id="intPrevBtn">&larr; Prev</button>
+
+          <div style="display: inline-flex; align-items: center; gap: 0.35rem; margin: 0 0.2rem;">
+            <label for="interviewPageJumpInput" style="font-size: 0.8rem; color: var(--text-muted);">Page:</label>
+            <input type="number" id="interviewPageJumpInput" min="1" value="1" class="form-control" style="width: 72px; padding: 0.28rem 0.45rem; font-size: 0.85rem;">
+            <button type="button" class="btn btn-sm btn-primary" id="intGoBtn">Go</button>
+          </div>
+
+          <button type="button" class="btn btn-sm btn-secondary" id="intNextBtn">Next &rarr;</button>
+          <button type="button" class="btn btn-sm btn-secondary" id="intLastBtn">Last ⏭</button>
+        </div>
       </div>
 
     </div>
@@ -99,11 +480,13 @@
 
   <footer class="footer">
     <div class="container" style="text-align: center; font-size: 0.825rem; color: var(--text-light);">
-      &copy; 2026 PrepLaunch Portal. Designed for Computer Science & Engineering Students.
+      &copy; 2026 Student Placement Preparation Portal. Designed for Computer Science &amp; Engineering Students.
     </div>
   </footer>
 
+  <!-- Archive Fallback Dataset (Preserved for offline fallback & guest sync compatibility) -->
   <script src="data/interview/interview_data.js"></script>
+  <script src="js/config.js"></script>
   <script src="js/api.js"></script>
   <script src="js/main.js"></script>
   <script src="js/interview.js"></script>

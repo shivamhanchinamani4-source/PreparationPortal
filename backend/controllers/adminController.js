@@ -6,6 +6,7 @@ const TechnicalQuestion = require('../models/TechnicalQuestion');
 const TechnicalResult = require('../models/TechnicalResult');
 const CodingProblem = require('../models/CodingProblem');
 const CodingSubmission = require('../models/CodingSubmission');
+const InterviewQuestion = require('../models/InterviewQuestion');
 
 /**
  * Check if MongoDB connection is ready
@@ -16,6 +17,18 @@ const isDatabaseConnected = () => mongoose.connection.readyState === 1;
  * Escape regular expression special characters to avoid ReDoS or regex injection
  */
 const escapeRegex = (string) => string.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/**
+ * Matches only explicit 'student' accounts and legacy pre-role student records
+ * (missing or null role). Strictly excludes 'admin' and any unexpected roles.
+ */
+const STUDENT_ROLE_FILTER = {
+  $or: [
+    { role: 'student' },
+    { role: { $exists: false } },
+    { role: null }
+  ]
+};
 
 /**
  * @desc    Get portal overview metrics
@@ -37,15 +50,17 @@ exports.getOverview = async (req, res) => {
       aptitudeQuestionCount,
       technicalQuestionCount,
       codingProblemCount,
+      interviewQuestionCount,
       aptitudeTestCount,
       technicalTestCount,
       codingSubmissionCount
     ] = await Promise.all([
-      User.countDocuments({ role: 'student' }),
+      User.countDocuments(STUDENT_ROLE_FILTER),
       User.countDocuments({ role: 'admin' }),
       AptitudeQuestion.countDocuments(),
       TechnicalQuestion.countDocuments(),
       CodingProblem.countDocuments(),
+      InterviewQuestion.countDocuments(),
       AptitudeResult.countDocuments(),
       TechnicalResult.countDocuments(),
       CodingSubmission.countDocuments()
@@ -62,7 +77,8 @@ exports.getOverview = async (req, res) => {
           aptitudeQuestions: aptitudeQuestionCount,
           technicalQuestions: technicalQuestionCount,
           codingProblems: codingProblemCount,
-          totalQuestions: aptitudeQuestionCount + technicalQuestionCount
+          interviewQuestions: interviewQuestionCount,
+          totalQuestions: aptitudeQuestionCount + technicalQuestionCount + interviewQuestionCount
         },
         activity: {
           aptitudeTestsCompleted: aptitudeTestCount,
@@ -99,17 +115,19 @@ exports.getStudents = async (req, res) => {
     const limit = Math.min(100, Math.max(1, parseInt(req.query.limit, 10) || 10));
     const skip = (page - 1) * limit;
 
-    const query = { role: 'student' };
+    const conditions = [STUDENT_ROLE_FILTER];
 
     // Search filter (name or email)
     if (req.query.search && typeof req.query.search === 'string') {
       const cleanSearch = req.query.search.trim();
       if (cleanSearch) {
         const regex = new RegExp(escapeRegex(cleanSearch), 'i');
-        query.$or = [
-          { name: regex },
-          { email: regex }
-        ];
+        conditions.push({
+          $or: [
+            { name: regex },
+            { email: regex }
+          ]
+        });
       }
     }
 
@@ -117,9 +135,11 @@ exports.getStudents = async (req, res) => {
     if (req.query.branch && typeof req.query.branch === 'string') {
       const cleanBranch = req.query.branch.trim();
       if (cleanBranch) {
-        query.branch = cleanBranch;
+        conditions.push({ branch: cleanBranch });
       }
     }
+
+    const query = conditions.length === 1 ? STUDENT_ROLE_FILTER : { $and: conditions };
 
     const [total, students] = await Promise.all([
       User.countDocuments(query),
@@ -131,12 +151,17 @@ exports.getStudents = async (req, res) => {
         .lean()
     ]);
 
+    const normalizedStudents = students.map(s => ({
+      ...s,
+      role: s.role || 'student'
+    }));
+
     const totalPages = Math.ceil(total / limit) || 1;
 
     return res.status(200).json({
       success: true,
       data: {
-        students,
+        students: normalizedStudents,
         pagination: {
           total,
           page,
@@ -179,7 +204,9 @@ exports.getStudentDetails = async (req, res) => {
   }
 
   try {
-    const student = await User.findById(id).select('-password -__v').lean();
+    const student = await User.findOne({ $and: [{ _id: id }, STUDENT_ROLE_FILTER] })
+      .select('-password -__v')
+      .lean();
 
     if (!student) {
       return res.status(404).json({
@@ -188,21 +215,23 @@ exports.getStudentDetails = async (req, res) => {
       });
     }
 
+    student.role = student.role || 'student';
+
     // Retrieve assessment and test history in parallel
     const [aptitudeResults, technicalResults, codingSubmissions] = await Promise.all([
       AptitudeResult.find({ student: id })
         .select('-details')
-        .sort({ completedAt: -1, createdAt: -1 })
+        .sort({ createdAt: -1 })
         .limit(50)
         .lean(),
       TechnicalResult.find({ student: id })
         .select('-details')
-        .sort({ completedAt: -1, createdAt: -1 })
+        .sort({ createdAt: -1 })
         .limit(50)
         .lean(),
       CodingSubmission.find({ student: id })
         .select('-code')
-        .sort({ submittedAt: -1, createdAt: -1 })
+        .sort({ createdAt: -1 })
         .limit(50)
         .lean()
     ]);

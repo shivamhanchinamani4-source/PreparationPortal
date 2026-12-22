@@ -1,9 +1,12 @@
 [
   {
-    "id": "apt_0360",
+    "questionId": "APT-0360",
+    "legacyId": "apt_0360",
     "category": "Data Interpretation",
-    "topic": "Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhat was the total revenue of all four companies in 2021?",
     "options": [
       "500 Lakhs",
@@ -15,10 +18,13 @@
     "explanation": "Sum = 120 + 80 + 200 + 150 = 550 Lakhs."
   },
   {
-    "id": "apt_0361",
+    "questionId": "APT-0361",
+    "legacyId": "apt_0361",
     "category": "Data Interpretation",
-    "topic": "Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhat was the percentage growth in Beta's revenue from 2021 to 2022?",
     "options": [
       "20%",
@@ -30,10 +36,13 @@
     "explanation": "Growth = (100 - 80) / 80 * 100 = 20 / 80 * 100 = 25%."
   },
   {
-    "id": "apt_0362",
+    "questionId": "APT-0362",
+    "legacyId": "apt_0362",
     "category": "Data Interpretation",
-    "topic": "Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhich company generated the highest total revenue over the three years?",
     "options": [
       "Alpha",
@@ -45,10 +54,13 @@
     "explanation": "Gamma = 200 + 220 + 250 = 670 Lakhs, which is the highest."
   },
   {
-    "id": "apt_0363",
+    "questionId": "APT-0363",
+    "legacyId": "apt_0363",
     "category": "Data Interpretation",
-    "topic": "Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhat is the average revenue of Delta over the three years?",
     "options": [
       "170 Lakhs",
@@ -60,10 +72,13 @@
     "explanation": "Average = (150 + 180 + 210) / 3 = 540 / 3 = 180 Lakhs."
   },
   {
-    "id": "apt_0364",
+    "questionId": "APT-0364",
+    "legacyId": "apt_0364",
     "category": "Data Interpretation",
-    "topic": "Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhat is the ratio of Alpha's revenue in 2021 to Gamma's revenue in 2023?",
     "options": [
       "12:25",
@@ -75,10 +90,13 @@
     "explanation": "Ratio = 120 / 250 = 12 : 25."
   },
   {
-    "id": "apt_0365",
+    "questionId": "APT-0365",
+    "legacyId": "apt_0365",
     "category": "Data Interpretation",
-    "topic": "Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhat is the difference between total revenue of Gamma and total revenue of Beta over 3 years?",
     "options": [
       "320 Lakhs",
@@ -90,10 +108,13 @@
     "explanation": "Gamma total = 670. Beta total = 80 + 100 + 140 = 320. Difference = 670 - 320 = 350 Lakhs."
   },
   {
-    "id": "apt_0366",
+    "questionId": "APT-0366",
+    "legacyId": "apt_0366",
     "category": "Data Interpretation",
-    "topic": "Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhat was the percentage increase in total revenue of all four companies from 2021 to 2023?",
     "options": [
       "35.5%",
@@ -102,13 +123,16 @@
       "50.0%"
     ],
     "answer": 1,
-    "explanation": "2021 total = 550. 2023 total = 180 + 140 + 250 + 210 = 780. Growth = (780 - 550)/550 * 100 = 230/550 * 100 \u2248 41.82%."
+    "explanation": "2021 total = 550. 2023 total = 180 + 140 + 250 + 210 = 780. Growth = (780 - 550)/550 * 100 = 230/550 * 100 ≈ 41.82%."
   },
   {
-    "id": "apt_0367",
+    "questionId": "APT-0367",
+    "legacyId": "apt_0367",
     "category": "Data Interpretation",
-    "topic": "Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhich company had the highest percentage growth from 2021 to 2023?",
     "options": [
       "Alpha",
@@ -120,10 +144,13 @@
     "explanation": "Alpha: 60/120 = 50%. Beta: (140-80)/80 = 75%. Gamma: 50/200 = 25%. Delta: 60/150 = 40%. Beta is highest at 75%."
   },
   {
-    "id": "apt_0368",
+    "questionId": "APT-0368",
+    "legacyId": "apt_0368",
     "category": "Data Interpretation",
-    "topic": "Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nIn 2022, what percentage of total revenue was contributed by Gamma?",
     "options": [
       "30.5%",
@@ -132,13 +159,16 @@
       "38.0%"
     ],
     "answer": 1,
-    "explanation": "2022 Total = 150 + 100 + 220 + 180 = 650. Gamma = 220. Share = (220/650) * 100 \u2248 33.85%."
+    "explanation": "2022 Total = 150 + 100 + 220 + 180 = 650. Gamma = 220. Share = (220/650) * 100 ≈ 33.85%."
   },
   {
-    "id": "apt_0369",
+    "questionId": "APT-0369",
+    "legacyId": "apt_0369",
     "category": "Data Interpretation",
-    "topic": "Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nIf Alpha's revenue grows by the same percentage in 2024 as it did from 2022 to 2023, what will be its 2024 revenue?",
     "options": [
       "210 Lakhs",
@@ -150,10 +180,13 @@
     "explanation": "Growth 2022 to 2023 = (180 - 150)/150 = 20%. In 2024: 180 * 1.20 = 216 Lakhs."
   },
   {
-    "id": "apt_0370",
+    "questionId": "APT-0370",
+    "legacyId": "apt_0370",
     "category": "Data Interpretation",
-    "topic": "Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhat is the ratio of average revenue of Beta to that of Gamma over the 3 years?",
     "options": [
       "32:67",
@@ -165,10 +198,13 @@
     "explanation": "Beta avg = 320/3. Gamma avg = 670/3. Ratio = 320:670 = 32:67."
   },
   {
-    "id": "apt_0371",
+    "questionId": "APT-0371",
+    "legacyId": "apt_0371",
     "category": "Data Interpretation",
-    "topic": "Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nBy what percent is Delta's 2023 revenue higher than Beta's 2022 revenue?",
     "options": [
       "90%",
@@ -180,10 +216,13 @@
     "explanation": "Delta 2023 = 210, Beta 2022 = 100. Percentage higher = (210 - 100) / 100 * 100 = 110%."
   },
   {
-    "id": "apt_0372",
+    "questionId": "APT-0372",
+    "legacyId": "apt_0372",
     "category": "Data Interpretation",
-    "topic": "Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nIf expenses for Alpha, Beta, Gamma, Delta in 2023 were 60%, 70%, 50%, and 65% of revenue respectively, which company earned the highest profit in 2023?",
     "options": [
       "Alpha",
@@ -195,10 +234,13 @@
     "explanation": "Profits: Alpha = 180*0.4 = 72; Beta = 140*0.3 = 42; Gamma = 250*0.5 = 125; Delta = 210*0.35 = 73.5. Gamma is highest."
   },
   {
-    "id": "apt_0373",
+    "questionId": "APT-0373",
+    "legacyId": "apt_0373",
     "category": "Data Interpretation",
-    "topic": "Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nWhat was the overall compounded annual growth rate (CAGR approx) of Beta from 2021 (80 Lakhs) to 2023 (140 Lakhs)?",
     "options": [
       "28%",
@@ -207,13 +249,16 @@
       "40%"
     ],
     "answer": 1,
-    "explanation": "CAGR = sqrt(140/80) - 1 = sqrt(1.75) - 1 \u2248 1.3228 - 1 = 32.3%."
+    "explanation": "CAGR = sqrt(140/80) - 1 = sqrt(1.75) - 1 ≈ 1.3228 - 1 = 32.3%."
   },
   {
-    "id": "apt_0374",
+    "questionId": "APT-0374",
+    "legacyId": "apt_0374",
     "category": "Data Interpretation",
-    "topic": "Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nIf each company paid 25% corporate tax on profit (profit = 40% of revenue in 2023), find total tax paid by all four companies in 2023.",
     "options": [
       "78 Lakhs",
@@ -225,10 +270,13 @@
     "explanation": "Total 2023 revenue = 780. Total profit = 40% of 780 = 312. Tax = 25% of 312 = 78 Lakhs."
   },
   {
-    "id": "apt_0375",
+    "questionId": "APT-0375",
+    "legacyId": "apt_0375",
     "category": "Data Interpretation",
-    "topic": "Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Data Table: Annual revenue (in Lakhs INR) of 4 IT companies over 3 years:\nCompany | 2021 | 2022 | 2023\nAlpha   |  120 |  150 |  180\nBeta    |   80 |  100 |  140\nGamma   |  200 |  220 |  250\nDelta   |  150 |  180 |  210\n\nSuppose Gamma's 2021 revenue was misreported as 200 Lakhs instead of 240 Lakhs. By how much would the 3-year average revenue of Gamma increase?",
     "options": [
       "10.00 Lakhs",
@@ -237,13 +285,16 @@
       "16.67 Lakhs"
     ],
     "answer": 1,
-    "explanation": "Difference = 240 - 200 = 40 Lakhs. Increase in 3-year average = 40 / 3 \u2248 13.33 Lakhs."
+    "explanation": "Difference = 240 - 200 = 40 Lakhs. Increase in 3-year average = 40 / 3 ≈ 13.33 Lakhs."
   },
   {
-    "id": "apt_0376",
+    "questionId": "APT-0376",
+    "legacyId": "apt_0376",
     "category": "Data Interpretation",
-    "topic": "Bar Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nWhat was the total production of smartphones across all 5 years?",
     "options": [
       "300 thousand",
@@ -255,10 +306,13 @@
     "explanation": "Total = 40 + 60 + 50 + 80 + 100 = 330 thousand."
   },
   {
-    "id": "apt_0377",
+    "questionId": "APT-0377",
+    "legacyId": "apt_0377",
     "category": "Data Interpretation",
-    "topic": "Bar Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nWhat was the percentage increase in production from 2018 to 2019?",
     "options": [
       "40%",
@@ -270,10 +324,13 @@
     "explanation": "Increase = (60 - 40)/40 * 100 = 50%."
   },
   {
-    "id": "apt_0378",
+    "questionId": "APT-0378",
+    "legacyId": "apt_0378",
     "category": "Data Interpretation",
-    "topic": "Bar Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nIn which year did production show a decline compared to previous year?",
     "options": [
       "2019",
@@ -285,10 +342,13 @@
     "explanation": "Production dropped from 60 in 2019 to 50 in 2020."
   },
   {
-    "id": "apt_0379",
+    "questionId": "APT-0379",
+    "legacyId": "apt_0379",
     "category": "Data Interpretation",
-    "topic": "Bar Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nWhat is the average annual production from 2018 to 2022?",
     "options": [
       "62 thousand",
@@ -300,10 +360,13 @@
     "explanation": "Average = 330 / 5 = 66 thousand."
   },
   {
-    "id": "apt_0380",
+    "questionId": "APT-0380",
+    "legacyId": "apt_0380",
     "category": "Data Interpretation",
-    "topic": "Bar Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nWhat is the ratio of production in 2020 to production in 2022?",
     "options": [
       "1:2",
@@ -315,10 +378,13 @@
     "explanation": "Ratio = 50 / 100 = 1 : 2."
   },
   {
-    "id": "apt_0381",
+    "questionId": "APT-0381",
+    "legacyId": "apt_0381",
     "category": "Data Interpretation",
-    "topic": "Bar Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nProduction in 2021 was what percentage of the total 5-year production?",
     "options": [
       "22.5%",
@@ -327,13 +393,16 @@
       "28.5%"
     ],
     "answer": 1,
-    "explanation": "Percentage = (80 / 330) * 100 \u2248 24.24%."
+    "explanation": "Percentage = (80 / 330) * 100 ≈ 24.24%."
   },
   {
-    "id": "apt_0382",
+    "questionId": "APT-0382",
+    "legacyId": "apt_0382",
     "category": "Data Interpretation",
-    "topic": "Bar Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nWhat was the percentage increase in production from 2020 to 2021?",
     "options": [
       "50%",
@@ -345,10 +414,13 @@
     "explanation": "Growth = (80 - 50)/50 * 100 = 30/50 * 100 = 60%."
   },
   {
-    "id": "apt_0383",
+    "questionId": "APT-0383",
+    "legacyId": "apt_0383",
     "category": "Data Interpretation",
-    "topic": "Bar Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nHow many years had production above the 5-year average?",
     "options": [
       "1",
@@ -360,10 +432,13 @@
     "explanation": "Average is 66 thousand. Years with production > 66 are 2021 (80) and 2022 (100) -> 2 years."
   },
   {
-    "id": "apt_0384",
+    "questionId": "APT-0384",
+    "legacyId": "apt_0384",
     "category": "Data Interpretation",
-    "topic": "Bar Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nIf production cost per unit was Rs. 8000 in 2022, what was the total production cost in 2022?",
     "options": [
       "Rs. 60 Crores",
@@ -375,10 +450,13 @@
     "explanation": "100,000 units * Rs. 8,000 = Rs. 80,00,00,000 = Rs. 80 Crores."
   },
   {
-    "id": "apt_0385",
+    "questionId": "APT-0385",
+    "legacyId": "apt_0385",
     "category": "Data Interpretation",
-    "topic": "Bar Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nWhat is the absolute difference in production between the peak year and the lowest year?",
     "options": [
       "40 thousand",
@@ -390,10 +468,13 @@
     "explanation": "Peak = 100 (2022), Lowest = 40 (2018). Difference = 100 - 40 = 60 thousand."
   },
   {
-    "id": "apt_0386",
+    "questionId": "APT-0386",
+    "legacyId": "apt_0386",
     "category": "Data Interpretation",
-    "topic": "Bar Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nIf the company exported 30% of its smartphones in 2021 and 40% in 2022, what was the total number of smartphones exported in these two years?",
     "options": [
       "56 thousand",
@@ -405,10 +486,13 @@
     "explanation": "2021: 30% of 80 = 24 thousand. 2022: 40% of 100 = 40 thousand. Total = 24 + 40 = 64 thousand."
   },
   {
-    "id": "apt_0387",
+    "questionId": "APT-0387",
+    "legacyId": "apt_0387",
     "category": "Data Interpretation",
-    "topic": "Bar Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nWhat was the ratio of total production in even years (2018, 2020, 2022) to odd years (2019, 2021)?",
     "options": [
       "19:14",
@@ -420,10 +504,13 @@
     "explanation": "Even years = 40 + 50 + 100 = 190. Odd years = 60 + 80 = 140. Ratio = 190:140 = 19:14."
   },
   {
-    "id": "apt_0388",
+    "questionId": "APT-0388",
+    "legacyId": "apt_0388",
     "category": "Data Interpretation",
-    "topic": "Bar Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nIf production in 2023 increases by 25% over 2022, but 5% of units are defective, how many non-defective units are produced in 2023?",
     "options": [
       "115.50 thousand",
@@ -435,10 +522,13 @@
     "explanation": "Total 2023 = 100 * 1.25 = 125 thousand. Non-defective = 125 * 0.95 = 118.75 thousand."
   },
   {
-    "id": "apt_0389",
+    "questionId": "APT-0389",
+    "legacyId": "apt_0389",
     "category": "Data Interpretation",
-    "topic": "Bar Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nIf the sale price per phone in 2018 was Rs. 12,000 and increased by 10% each year consecutively, what was the approximate sale price in 2020?",
     "options": [
       "Rs. 13,200",
@@ -450,10 +540,13 @@
     "explanation": "2018 = 12,000. 2019 = 12,000 * 1.1 = 13,200. 2020 = 13,200 * 1.1 = 14,520."
   },
   {
-    "id": "apt_0390",
+    "questionId": "APT-0390",
+    "legacyId": "apt_0390",
     "category": "Data Interpretation",
-    "topic": "Bar Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nWhat was the compound annual growth rate (CAGR) of production from 2018 (40k) to 2022 (100k) over the 4-year period?",
     "options": [
       "22.5%",
@@ -462,13 +555,16 @@
       "30.0%"
     ],
     "answer": 1,
-    "explanation": "CAGR = (100/40)^(1/4) - 1 = (2.5)^0.25 - 1 \u2248 1.2574 - 1 = 25.74%."
+    "explanation": "CAGR = (100/40)^(1/4) - 1 = (2.5)^0.25 - 1 ≈ 1.2574 - 1 = 25.74%."
   },
   {
-    "id": "apt_0391",
+    "questionId": "APT-0391",
+    "legacyId": "apt_0391",
     "category": "Data Interpretation",
-    "topic": "Bar Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Bar Graph Info: Units of smartphones manufactured (in thousands) by Company X from 2018 to 2022:\n2018: 40 | 2019: 60 | 2020: 50 | 2021: 80 | 2022: 100\n\nIf in 2019 15% were model Pro, in 2020 20% were model Pro, and in 2021 25% were model Pro, what was total Pro production in those 3 years?",
     "options": [
       "35 thousand",
@@ -480,10 +576,13 @@
     "explanation": "2019: 0.15*60 = 9k; 2020: 0.20*50 = 10k; 2021: 0.25*80 = 20k. Total = 9 + 10 + 20 = 39 thousand."
   },
   {
-    "id": "apt_0392",
+    "questionId": "APT-0392",
+    "legacyId": "apt_0392",
     "category": "Data Interpretation",
-    "topic": "Pie Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nHow much money does the family spend on Food each month?",
     "options": [
       "Rs. 15,000",
@@ -495,25 +594,31 @@
     "explanation": "Food = 30% of 60,000 = Rs. 18,000."
   },
   {
-    "id": "apt_0393",
+    "questionId": "APT-0393",
+    "legacyId": "apt_0393",
     "category": "Data Interpretation",
-    "topic": "Pie Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nWhat is the central angle corresponding to Education in the pie chart?",
     "options": [
-      "45\u00b0",
-      "54\u00b0",
-      "60\u00b0",
-      "72\u00b0"
+      "45°",
+      "54°",
+      "60°",
+      "72°"
     ],
     "answer": 1,
-    "explanation": "Angle = (15 / 100) * 360\u00b0 = 54\u00b0."
+    "explanation": "Angle = (15 / 100) * 360° = 54°."
   },
   {
-    "id": "apt_0394",
+    "questionId": "APT-0394",
+    "legacyId": "apt_0394",
     "category": "Data Interpretation",
-    "topic": "Pie Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nWhat is the total amount saved by the family in one year?",
     "options": [
       "Rs. 1,20,000",
@@ -525,10 +630,13 @@
     "explanation": "Monthly savings = 20% of 60,000 = Rs. 12,000. Annual savings = 12,000 * 12 = Rs. 1,44,000."
   },
   {
-    "id": "apt_0395",
+    "questionId": "APT-0395",
+    "legacyId": "apt_0395",
     "category": "Data Interpretation",
-    "topic": "Pie Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nWhat is the ratio of expenditure on Rent to expenditure on Miscellaneous?",
     "options": [
       "5:2",
@@ -540,10 +648,13 @@
     "explanation": "Ratio = 25% : 10% = 5 : 2."
   },
   {
-    "id": "apt_0396",
+    "questionId": "APT-0396",
+    "legacyId": "apt_0396",
     "category": "Data Interpretation",
-    "topic": "Pie Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nHow much more is spent on Food than on Rent per month?",
     "options": [
       "Rs. 2,000",
@@ -555,25 +666,31 @@
     "explanation": "Food - Rent = (30% - 25%) = 5% of 60,000 = Rs. 3,000."
   },
   {
-    "id": "apt_0397",
+    "questionId": "APT-0397",
+    "legacyId": "apt_0397",
     "category": "Data Interpretation",
-    "topic": "Pie Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nWhat is the central angle for Rent and Food combined?",
     "options": [
-      "180\u00b0",
-      "198\u00b0",
-      "200\u00b0",
-      "210\u00b0"
+      "180°",
+      "198°",
+      "200°",
+      "210°"
     ],
     "answer": 1,
-    "explanation": "Combined % = 25% + 30% = 55%. Angle = 0.55 * 360\u00b0 = 198\u00b0."
+    "explanation": "Combined % = 25% + 30% = 55%. Angle = 0.55 * 360° = 198°."
   },
   {
-    "id": "apt_0398",
+    "questionId": "APT-0398",
+    "legacyId": "apt_0398",
     "category": "Data Interpretation",
-    "topic": "Pie Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nBy what percent is the expenditure on Food greater than that on Education?",
     "options": [
       "50%",
@@ -585,10 +702,13 @@
     "explanation": "Food = 30%, Education = 15%. Percent greater = (30 - 15) / 15 * 100 = 100%."
   },
   {
-    "id": "apt_0399",
+    "questionId": "APT-0399",
+    "legacyId": "apt_0399",
     "category": "Data Interpretation",
-    "topic": "Pie Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nIf the family income increases by 20% and the savings percentage increases to 25%, what will be the new monthly savings?",
     "options": [
       "Rs. 16,000",
@@ -600,10 +720,13 @@
     "explanation": "New income = 60,000 * 1.20 = Rs. 72,000. New savings = 25% of 72,000 = Rs. 18,000."
   },
   {
-    "id": "apt_0400",
+    "questionId": "APT-0400",
+    "legacyId": "apt_0400",
     "category": "Data Interpretation",
-    "topic": "Pie Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nWhat fraction of total expenditure (excluding savings) is spent on Rent?",
     "options": [
       "5/16",
@@ -615,25 +738,31 @@
     "explanation": "Total expenditure excluding savings = 100% - 20% = 80%. Fraction for rent = 25 / 80 = 5 / 16."
   },
   {
-    "id": "apt_0401",
+    "questionId": "APT-0401",
+    "legacyId": "apt_0401",
     "category": "Data Interpretation",
-    "topic": "Pie Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nIf Rs. 3,000 from Miscellaneous is shifted to Education, what will be the new central angle for Education?",
     "options": [
-      "65\u00b0",
-      "70\u00b0",
-      "72\u00b0",
-      "75\u00b0"
+      "65°",
+      "70°",
+      "72°",
+      "75°"
     ],
     "answer": 2,
-    "explanation": "Original education = 15% of 60,000 = Rs. 9,000. New education = 9,000 + 3,000 = Rs. 12,000. New share = 12,000 / 60,000 = 20%. Angle = 20% of 360\u00b0 = 72\u00b0."
+    "explanation": "Original education = 15% of 60,000 = Rs. 9,000. New education = 9,000 + 3,000 = Rs. 12,000. New share = 12,000 / 60,000 = 20%. Angle = 20% of 360° = 72°."
   },
   {
-    "id": "apt_0402",
+    "questionId": "APT-0402",
+    "legacyId": "apt_0402",
     "category": "Data Interpretation",
-    "topic": "Pie Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nIf the family invests 60% of their savings in mutual funds, how much do they invest in mutual funds each month?",
     "options": [
       "Rs. 6,000",
@@ -645,25 +774,31 @@
     "explanation": "Savings = Rs. 12,000. Mutual funds = 60% of 12,000 = Rs. 7,200."
   },
   {
-    "id": "apt_0403",
+    "questionId": "APT-0403",
+    "legacyId": "apt_0403",
     "category": "Data Interpretation",
-    "topic": "Pie Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nWhat is the difference in central angles between Food and Miscellaneous?",
     "options": [
-      "60\u00b0",
-      "72\u00b0",
-      "80\u00b0",
-      "90\u00b0"
+      "60°",
+      "72°",
+      "80°",
+      "90°"
     ],
     "answer": 1,
-    "explanation": "Difference in percentage = 30% - 10% = 20%. Angle = 20% of 360\u00b0 = 72\u00b0."
+    "explanation": "Difference in percentage = 30% - 10% = 20%. Angle = 20% of 360° = 72°."
   },
   {
-    "id": "apt_0404",
+    "questionId": "APT-0404",
+    "legacyId": "apt_0404",
     "category": "Data Interpretation",
-    "topic": "Pie Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nIf inflation causes Food cost to rise by 20% and Rent to rise by 10% without change in income, what percentage of income remains for other categories?",
     "options": [
       "35.0%",
@@ -675,10 +810,13 @@
     "explanation": "New Food = 30% * 1.2 = 36%. New Rent = 25% * 1.1 = 27.5%. Combined = 63.5%. Remaining = 100% - 63.5% = 36.5%."
   },
   {
-    "id": "apt_0405",
+    "questionId": "APT-0405",
+    "legacyId": "apt_0405",
     "category": "Data Interpretation",
-    "topic": "Pie Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nIf the family's annual savings earn 8% compound interest annually, what will the first year's savings of Rs. 1,44,000 grow to after 2 years?",
     "options": [
       "Rs. 1,65,542",
@@ -687,13 +825,16 @@
       "Rs. 1,72,500"
     ],
     "answer": 1,
-    "explanation": "Amount = 144,000 * (1.08)^2 = 144,000 * 1.1664 = Rs. 1,67,961.60 \u2248 Rs. 1,67,962."
+    "explanation": "Amount = 144,000 * (1.08)^2 = 144,000 * 1.1664 = Rs. 1,67,961.60 ≈ Rs. 1,67,962."
   },
   {
-    "id": "apt_0406",
+    "questionId": "APT-0406",
+    "legacyId": "apt_0406",
     "category": "Data Interpretation",
-    "topic": "Pie Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nWhat is the ratio of total necessary expenses (Rent + Food) to discretionary/future allocations (Education + Savings)?",
     "options": [
       "11:7",
@@ -705,10 +846,13 @@
     "explanation": "Rent + Food = 25 + 30 = 55%. Education + Savings = 15 + 20 = 35%. Ratio = 55 : 35 = 11 : 7."
   },
   {
-    "id": "apt_0407",
+    "questionId": "APT-0407",
+    "legacyId": "apt_0407",
     "category": "Data Interpretation",
-    "topic": "Pie Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Pie Chart Distribution: Monthly expenditure breakdown of a family with total monthly income of Rs. 60,000:\nRent: 25% | Food: 30% | Education: 15% | Savings: 20% | Miscellaneous: 10%\n\nSuppose a special medical emergency takes 50% of monthly savings and 50% of miscellaneous for 3 months. How much emergency expense occurred in total?",
     "options": [
       "Rs. 24,000",
@@ -720,10 +864,13 @@
     "explanation": "Per month: 50% of 12,000 = 6,000 (savings); 50% of 6,000 = 3,000 (misc). Monthly total = 9,000. Over 3 months = 9,000 * 3 = Rs. 27,000."
   },
   {
-    "id": "apt_0408",
+    "questionId": "APT-0408",
+    "legacyId": "apt_0408",
     "category": "Data Interpretation",
-    "topic": "Line Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nIn which month was the stock price the highest?",
     "options": [
       "Mar",
@@ -735,10 +882,13 @@
     "explanation": "June recorded the highest price at Rs. 600."
   },
   {
-    "id": "apt_0409",
+    "questionId": "APT-0409",
+    "legacyId": "apt_0409",
     "category": "Data Interpretation",
-    "topic": "Line Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nWhat was the absolute increase in stock price from Jan to Jun?",
     "options": [
       "Rs. 100",
@@ -750,10 +900,13 @@
     "explanation": "Increase = 600 - 450 = Rs. 150."
   },
   {
-    "id": "apt_0410",
+    "questionId": "APT-0410",
+    "legacyId": "apt_0410",
     "category": "Data Interpretation",
-    "topic": "Line Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nIn which month did the stock price register a decrease compared to previous month?",
     "options": [
       "Feb",
@@ -765,10 +918,13 @@
     "explanation": "In April, stock price dropped from 520 to 500."
   },
   {
-    "id": "apt_0411",
+    "questionId": "APT-0411",
+    "legacyId": "apt_0411",
     "category": "Data Interpretation",
-    "topic": "Line Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nWhat was the percentage increase from Jan to Mar?",
     "options": [
       "12.5%",
@@ -777,13 +933,16 @@
       "20.0%"
     ],
     "answer": 1,
-    "explanation": "Increase = (520 - 450) / 450 * 100 = 70 / 450 * 100 \u2248 15.56%."
+    "explanation": "Increase = (520 - 450) / 450 * 100 = 70 / 450 * 100 ≈ 15.56%."
   },
   {
-    "id": "apt_0412",
+    "questionId": "APT-0412",
+    "legacyId": "apt_0412",
     "category": "Data Interpretation",
-    "topic": "Line Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nWhat was the average stock price over the 6-month period?",
     "options": [
       "510 INR",
@@ -792,13 +951,16 @@
       "530 INR"
     ],
     "answer": 1,
-    "explanation": "Sum = 450 + 480 + 520 + 500 + 550 + 600 = 3100. Average = 3100 / 6 \u2248 516.67 INR."
+    "explanation": "Sum = 450 + 480 + 520 + 500 + 550 + 600 = 3100. Average = 3100 / 6 ≈ 516.67 INR."
   },
   {
-    "id": "apt_0413",
+    "questionId": "APT-0413",
+    "legacyId": "apt_0413",
     "category": "Data Interpretation",
-    "topic": "Line Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nWhat is the ratio of the stock price in Feb to that in Jun?",
     "options": [
       "4:5",
@@ -810,10 +972,13 @@
     "explanation": "Ratio = 480 / 600 = 4 / 5."
   },
   {
-    "id": "apt_0414",
+    "questionId": "APT-0414",
+    "legacyId": "apt_0414",
     "category": "Data Interpretation",
-    "topic": "Line Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nWhat was the percentage decline in stock price from Mar to Apr?",
     "options": [
       "3.85%",
@@ -822,13 +987,16 @@
       "5.00%"
     ],
     "answer": 0,
-    "explanation": "Decline = (520 - 500)/520 * 100 = 20 / 520 * 100 \u2248 3.85%."
+    "explanation": "Decline = (520 - 500)/520 * 100 = 20 / 520 * 100 ≈ 3.85%."
   },
   {
-    "id": "apt_0415",
+    "questionId": "APT-0415",
+    "legacyId": "apt_0415",
     "category": "Data Interpretation",
-    "topic": "Line Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nWhat was the overall percentage return from Jan to Jun?",
     "options": [
       "25.0%",
@@ -840,10 +1008,13 @@
     "explanation": "Return = (600 - 450)/450 * 100 = 150/450 * 100 = 33.33%."
   },
   {
-    "id": "apt_0416",
+    "questionId": "APT-0416",
+    "legacyId": "apt_0416",
     "category": "Data Interpretation",
-    "topic": "Line Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nHow many months had a stock price above the 6-month average (516.67 INR)?",
     "options": [
       "2",
@@ -855,10 +1026,13 @@
     "explanation": "Months > 516.67 are Mar (520), May (550), Jun (600) -> 3 months."
   },
   {
-    "id": "apt_0417",
+    "questionId": "APT-0417",
+    "legacyId": "apt_0417",
     "category": "Data Interpretation",
-    "topic": "Line Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nAn investor bought 100 shares in Jan and sold them in Jun. What was his gross profit?",
     "options": [
       "Rs. 12,000",
@@ -870,10 +1044,13 @@
     "explanation": "Profit = 100 * (600 - 450) = 100 * 150 = Rs. 15,000."
   },
   {
-    "id": "apt_0418",
+    "questionId": "APT-0418",
+    "legacyId": "apt_0418",
     "category": "Data Interpretation",
-    "topic": "Line Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nIn which month-to-month interval was the maximum percentage growth recorded?",
     "options": [
       "Jan-Feb",
@@ -885,10 +1062,13 @@
     "explanation": "Jan-Feb: 30/450=6.67%. Feb-Mar: 40/480=8.33%. Apr-May: 50/500=10.0%. May-Jun: 50/550=9.09%. Apr-May is highest at 10.0%."
   },
   {
-    "id": "apt_0419",
+    "questionId": "APT-0419",
+    "legacyId": "apt_0419",
     "category": "Data Interpretation",
-    "topic": "Line Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nWhat was the median stock price over the 6 months?",
     "options": [
       "505 INR",
@@ -900,10 +1080,13 @@
     "explanation": "Sorted prices: 450, 480, 500, 520, 550, 600. Median = (500 + 520) / 2 = 510 INR."
   },
   {
-    "id": "apt_0420",
+    "questionId": "APT-0420",
+    "legacyId": "apt_0420",
     "category": "Data Interpretation",
-    "topic": "Line Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nIf an investor invested Rs. 45,000 in Jan and sold at the end of May, what was his percentage profit?",
     "options": [
       "18.5%",
@@ -915,10 +1098,13 @@
     "explanation": "Shares bought = 45,000 / 450 = 100 shares. Value in May = 100 * 550 = Rs. 55,000. Profit % = (55,000 - 45,000) / 45,000 * 100 = 22.22%."
   },
   {
-    "id": "apt_0421",
+    "questionId": "APT-0421",
+    "legacyId": "apt_0421",
     "category": "Data Interpretation",
-    "topic": "Line Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nWhat was the average monthly rate of price increase from Jan to Jun?",
     "options": [
       "Rs. 25/month",
@@ -930,10 +1116,13 @@
     "explanation": "Total change over 5 monthly intervals = 600 - 450 = 150 INR. Average increase per month = 150 / 5 = Rs. 30/month."
   },
   {
-    "id": "apt_0422",
+    "questionId": "APT-0422",
+    "legacyId": "apt_0422",
     "category": "Data Interpretation",
-    "topic": "Line Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nIf broker charges 0.5% brokerage on buying in Jan and 0.5% on selling in Jun for 200 shares, find the net profit.",
     "options": [
       "Rs. 28,950",
@@ -945,10 +1134,13 @@
     "explanation": "Buy cost = 200 * 450 = 90,000; Brokerage = 450; Total buy = 90,450. Sell value = 200 * 600 = 120,000; Brokerage = 600; Net sell = 119,400. Net profit = 119,400 - 90,450 = Rs. 28,950."
   },
   {
-    "id": "apt_0423",
+    "questionId": "APT-0423",
+    "legacyId": "apt_0423",
     "category": "Data Interpretation",
-    "topic": "Line Graphs",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Line Graph Data: Average monthly stock price (in INR) of TechCorp over 6 months:\nJan: 450 | Feb: 480 | Mar: 520 | Apr: 500 | May: 550 | Jun: 600\n\nAssuming linear projection from May to Jun (+50 INR) continues, what would be the projected price in Aug?",
     "options": [
       "650 INR",
@@ -960,10 +1152,13 @@
     "explanation": "Jun = 600. Jul = 600 + 50 = 650. Aug = 650 + 50 = 700 INR."
   },
   {
-    "id": "apt_0424",
+    "questionId": "APT-0424",
+    "legacyId": "apt_0424",
     "category": "Data Interpretation",
-    "topic": "Caselets",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nHow many students play only Cricket?",
     "options": [
       "350",
@@ -975,10 +1170,13 @@
     "explanation": "Only Cricket = Total Cricket - Both = 600 - 200 = 400."
   },
   {
-    "id": "apt_0425",
+    "questionId": "APT-0425",
+    "legacyId": "apt_0425",
     "category": "Data Interpretation",
-    "topic": "Caselets",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nHow many students play only Football?",
     "options": [
       "150",
@@ -990,10 +1188,13 @@
     "explanation": "Only Football = Total Football - Both = 400 - 200 = 200."
   },
   {
-    "id": "apt_0426",
+    "questionId": "APT-0426",
+    "legacyId": "apt_0426",
     "category": "Data Interpretation",
-    "topic": "Caselets",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nHow many students play at least one of the two sports?",
     "options": [
       "700",
@@ -1002,13 +1203,16 @@
       "850"
     ],
     "answer": 2,
-    "explanation": "n(C \u222a F) = n(C) + n(F) - n(C \u2229 F) = 600 + 400 - 200 = 800."
+    "explanation": "n(C ∪ F) = n(C) + n(F) - n(C ∩ F) = 600 + 400 - 200 = 800."
   },
   {
-    "id": "apt_0427",
+    "questionId": "APT-0427",
+    "legacyId": "apt_0427",
     "category": "Data Interpretation",
-    "topic": "Caselets",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nHow many students play neither Cricket nor Football?",
     "options": [
       "100",
@@ -1017,13 +1221,16 @@
       "250"
     ],
     "answer": 2,
-    "explanation": "Neither = Total students - n(C \u222a F) = 1000 - 800 = 200."
+    "explanation": "Neither = Total students - n(C ∪ F) = 1000 - 800 = 200."
   },
   {
-    "id": "apt_0428",
+    "questionId": "APT-0428",
+    "legacyId": "apt_0428",
     "category": "Data Interpretation",
-    "topic": "Caselets",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nWhat is the ratio of students who play only Cricket to students who play only Football?",
     "options": [
       "2:1",
@@ -1035,10 +1242,13 @@
     "explanation": "Ratio = 400 : 200 = 2 : 1."
   },
   {
-    "id": "apt_0429",
+    "questionId": "APT-0429",
+    "legacyId": "apt_0429",
     "category": "Data Interpretation",
-    "topic": "Caselets",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nWhat percentage of the total student body plays both sports?",
     "options": [
       "15%",
@@ -1050,10 +1260,13 @@
     "explanation": "Both = 200 / 1000 * 100 = 20%."
   },
   {
-    "id": "apt_0430",
+    "questionId": "APT-0430",
+    "legacyId": "apt_0430",
     "category": "Data Interpretation",
-    "topic": "Caselets",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nWhat percentage of Cricket players also play Football?",
     "options": [
       "25%",
@@ -1065,10 +1278,13 @@
     "explanation": "Percentage = (200 / 600) * 100 = 33.33%."
   },
   {
-    "id": "apt_0431",
+    "questionId": "APT-0431",
+    "legacyId": "apt_0431",
     "category": "Data Interpretation",
-    "topic": "Caselets",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nWhat percentage of Football players also play Cricket?",
     "options": [
       "35%",
@@ -1080,10 +1296,13 @@
     "explanation": "Percentage = (200 / 400) * 100 = 50%."
   },
   {
-    "id": "apt_0432",
+    "questionId": "APT-0432",
+    "legacyId": "apt_0432",
     "category": "Data Interpretation",
-    "topic": "Caselets",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nIf a student is chosen at random, what is the probability that he/she plays exactly one sport?",
     "options": [
       "0.4",
@@ -1095,10 +1314,13 @@
     "explanation": "Exactly one sport = Only Cricket (400) + Only Football (200) = 600. P = 600 / 1000 = 0.6."
   },
   {
-    "id": "apt_0433",
+    "questionId": "APT-0433",
+    "legacyId": "apt_0433",
     "category": "Data Interpretation",
-    "topic": "Caselets",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nWhat is the ratio of students playing at least one sport to those playing neither?",
     "options": [
       "3:1",
@@ -1110,10 +1332,13 @@
     "explanation": "At least one = 800, Neither = 200. Ratio = 800 : 200 = 4 : 1."
   },
   {
-    "id": "apt_0434",
+    "questionId": "APT-0434",
+    "legacyId": "apt_0434",
     "category": "Data Interpretation",
-    "topic": "Caselets",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nIf 60% of students who play neither sport are female, how many male students play neither sport?",
     "options": [
       "60",
@@ -1125,10 +1350,13 @@
     "explanation": "Neither = 200. Male = (100 - 60)% of 200 = 40% of 200 = 80."
   },
   {
-    "id": "apt_0435",
+    "questionId": "APT-0435",
+    "legacyId": "apt_0435",
     "category": "Data Interpretation",
-    "topic": "Caselets",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nIf 50 new students join the college and all of them play only Cricket, what is the new percentage of students playing only Cricket?",
     "options": [
       "40.5%",
@@ -1137,13 +1365,16 @@
       "46.2%"
     ],
     "answer": 1,
-    "explanation": "New total students = 1050. Only cricket = 400 + 50 = 450. Percentage = (450 / 1050) * 100 \u2248 42.86%."
+    "explanation": "New total students = 1050. Only cricket = 400 + 50 = 450. Percentage = (450 / 1050) * 100 ≈ 42.86%."
   },
   {
-    "id": "apt_0436",
+    "questionId": "APT-0436",
+    "legacyId": "apt_0436",
     "category": "Data Interpretation",
-    "topic": "Caselets",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nIf each Cricket player pays Rs. 500 sports fee and each Football player pays Rs. 600 sports fee (students playing both pay both), find total fees collected.",
     "options": [
       "Rs. 4,80,000",
@@ -1155,10 +1386,13 @@
     "explanation": "Cricket fees = 600 * 500 = Rs. 300,000. Football fees = 400 * 600 = Rs. 240,000. Total = 300,000 + 240,000 = Rs. 5,40,000."
   },
   {
-    "id": "apt_0437",
+    "questionId": "APT-0437",
+    "legacyId": "apt_0437",
     "category": "Data Interpretation",
-    "topic": "Caselets",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nAmong students playing only Cricket, the ratio of boys to girls is 3:1. How many girls play only Cricket?",
     "options": [
       "80",
@@ -1170,10 +1404,13 @@
     "explanation": "Only Cricket = 400. Girls = (1/4) * 400 = 100."
   },
   {
-    "id": "apt_0438",
+    "questionId": "APT-0438",
+    "legacyId": "apt_0438",
     "category": "Data Interpretation",
-    "topic": "Caselets",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nIf 25% of students playing only Football drop the sport, how many students now play only Football?",
     "options": [
       "130",
@@ -1185,10 +1422,13 @@
     "explanation": "Only Football = 200. After 25% drop: 200 * 0.75 = 150."
   },
   {
-    "id": "apt_0439",
+    "questionId": "APT-0439",
+    "legacyId": "apt_0439",
     "category": "Data Interpretation",
-    "topic": "Caselets",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Caselet Scenario: In an engineering college with 1000 students, 600 students play Cricket, 400 play Football, and 200 play both Cricket and Football. No student plays any other sport, but some students play neither.\nIf college introduces Basketball and all 200 students who played neither sport start playing Basketball, what fraction of the college plays Basketball?",
     "options": [
       "1/6",
@@ -1200,10 +1440,13 @@
     "explanation": "Fraction = 200 / 1000 = 1 / 5."
   },
   {
-    "id": "apt_0544",
+    "questionId": "APT-0544",
+    "legacyId": "apt_0544",
     "category": "Data Interpretation",
-    "topic": "Radar and Web Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Easy",
+    "marks": 1,
     "question": "Data Table: Employee Skill Ratings (out of 10) in 4 technical competencies:\nCandidate | Coding | System Design | Problem Solving | Communication\nAman      |    9   |       7       |        8        |       6\nBhavna    |    7   |       9       |        8        |       8\nChetan    |    8   |       6       |        9        |       7\n\nWhich candidate achieved the highest aggregate score across all four competencies?",
     "options": [
       "Aman",
@@ -1215,10 +1458,13 @@
     "explanation": "Aman = 9+7+8+6 = 30. Bhavna = 7+9+8+8 = 32. Chetan = 8+6+9+7 = 30. Bhavna is highest with 32."
   },
   {
-    "id": "apt_0545",
+    "questionId": "APT-0545",
+    "legacyId": "apt_0545",
     "category": "Data Interpretation",
-    "topic": "Radar and Web Charts",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Data Table: Employee Skill Ratings (out of 10) in 4 technical competencies:\nCandidate | Coding | System Design | Problem Solving | Communication\nAman      |    9   |       7       |        8        |       6\nBhavna    |    7   |       9       |        8        |       8\nChetan    |    8   |       6       |        9        |       7\n\nWhat is Bhavna's average rating percentage across all four competencies (out of 10)?",
     "options": [
       "75%",
@@ -1230,10 +1476,13 @@
     "explanation": "Bhavna's total = 32 out of 40. Average % = (32 / 40) * 100 = 80%."
   },
   {
-    "id": "apt_0546",
+    "questionId": "APT-0546",
+    "legacyId": "apt_0546",
     "category": "Data Interpretation",
-    "topic": "Missing Data Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Medium",
+    "marks": 1,
     "question": "Missing Data Context: Sales of laptops (in units) across 3 quarters:\nBrand | Q1  | Q2  | Q3  | Total\nDell  | 120 | [X] | 150 | 410\nHP    | 140 | 160 | [Y] | 480\n\nFind the missing value [X] for Dell's Q2 sales.",
     "options": [
       "130",
@@ -1245,10 +1494,13 @@
     "explanation": "120 + X + 150 = 410 => X = 410 - 270 = 140 units."
   },
   {
-    "id": "apt_0547",
+    "questionId": "APT-0547",
+    "legacyId": "apt_0547",
     "category": "Data Interpretation",
-    "topic": "Missing Data Tables",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
     "difficulty": "Hard",
+    "marks": 2,
     "question": "Missing Data Context: Sales of laptops (in units) across 3 quarters:\nBrand | Q1  | Q2  | Q3  | Total\nDell  | 120 | [X] | 150 | 410\nHP    | 140 | 160 | [Y] | 480\n\nWhat is the ratio of Dell's Q2 sales [X] to HP's Q3 sales [Y]?",
     "options": [
       "7:9",
@@ -1258,5 +1510,1297 @@
     ],
     "answer": 0,
     "explanation": "X = 140. For HP: 140 + 160 + Y = 480 => Y = 480 - 300 = 180. Ratio X:Y = 140:180 = 7:9."
+  },
+  {
+    "questionId": "APT-3531",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Pie Chart (Total Annual Budget = ₹2000k): R&D: 20%, Marketing: 10%, Operations: 15%, HR: 30%, IT: 25%.\n\nHow much budget is allocated to IT?",
+    "options": [
+      "₹500k",
+      "₹600k",
+      "₹550k",
+      "₹450k"
+    ],
+    "answer": 0,
+    "explanation": "25% of ₹2000k = ₹500k."
+  },
+  {
+    "questionId": "APT-3532",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Data Table (Sales in Thousands):\nCompany | 2022 | 2023 | 2024\nGamma   |  290 |  200 |  170\nOmega   |  130 |  210 |  110\nAlpha   |  200 |  270 |  260\nEpsilon |  220 |  300 |  160\n\nWhat is the positive difference between the sales of Gamma and Epsilon in 2023?",
+    "options": [
+      "110k",
+      "90k",
+      "100k",
+      "120k"
+    ],
+    "answer": 2,
+    "explanation": "In 2023, Gamma = 200k and Epsilon = 300k. Difference = |200 - 300| = 100k."
+  },
+  {
+    "questionId": "APT-3533",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Pie Chart (Total Annual Budget = ₹8000k): R&D: 20%, Marketing: 25%, Operations: 15%, HR: 30%, IT: 10%.\n\nHow much budget is allocated to Marketing?",
+    "options": [
+      "₹2000k",
+      "₹2050k",
+      "₹1950k",
+      "₹2100k"
+    ],
+    "answer": 0,
+    "explanation": "25% of ₹8000k = ₹2000k."
+  },
+  {
+    "questionId": "APT-3534",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Data Table (Units Sold):\nCompany | 2022 | 2023 | 2024\nGamma   |   90 |  230 |  300\nEpsilon |  110 |  170 |  210\nAlpha   |  140 |  160 |  180\nOmega   |  190 |  110 |  280\n\nFind the total units sold by Alpha across all three years.",
+    "options": [
+      "480 units",
+      "470 units",
+      "490 units",
+      "500 units"
+    ],
+    "answer": 0,
+    "explanation": "Total for Alpha = 140 + 160 + 180 = 480 units."
+  },
+  {
+    "questionId": "APT-3535",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Data Table (Revenue in ₹ Lakhs):\nCompany | 2022 | 2023 | 2024\nDelta   |  220 |  150 |  240\nAlpha   |  260 |  160 |  280\nBeta    |  270 |  130 |  120\nOmega   |  210 |  160 |  280\n\nWhat was the combined revenue of all four companies in 2024?",
+    "options": [
+      "₹920 Lakhs",
+      "₹940 Lakhs",
+      "₹960 Lakhs",
+      "₹900 Lakhs"
+    ],
+    "answer": 0,
+    "explanation": "Sum for 2024 = 240 + 280 + 120 + 280 = ₹920 Lakhs."
+  },
+  {
+    "questionId": "APT-3536",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Data Table (Sales in Thousands):\nCompany | 2022 | 2023 | 2024\nOmega   |  290 |  300 |  170\nAlpha   |  270 |  190 |  120\nBeta    |  250 |  280 |  200\nEpsilon |  180 |  220 |  300\n\nWhat is the positive difference between the sales of Omega and Epsilon in 2024?",
+    "options": [
+      "150k",
+      "140k",
+      "120k",
+      "130k"
+    ],
+    "answer": 3,
+    "explanation": "In 2024, Omega = 170k and Epsilon = 300k. Difference = |170 - 300| = 130k."
+  },
+  {
+    "questionId": "APT-3537",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Data Table (Units Sold):\nCompany | 2022 | 2023 | 2024\nAlpha   |  260 |  260 |  200\nDelta   |  120 |  150 |  220\nEpsilon |  210 |  110 |  180\nGamma   |  270 |  300 |  220\n\nFind the total units sold by Delta across all three years.",
+    "options": [
+      "490 units",
+      "480 units",
+      "500 units",
+      "510 units"
+    ],
+    "answer": 0,
+    "explanation": "Total for Delta = 120 + 150 + 220 = 490 units."
+  },
+  {
+    "questionId": "APT-3538",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Data Table (Units Sold):\nCompany | 2022 | 2023 | 2024\nEpsilon |  190 |  240 |  240\nOmega   |  170 |  110 |   80\nGamma   |  270 |  300 |  280\nDelta   |  180 |  180 |  250\n\nFind the total units sold by Gamma across all three years.",
+    "options": [
+      "840 units",
+      "850 units",
+      "860 units",
+      "870 units"
+    ],
+    "answer": 1,
+    "explanation": "Total for Gamma = 270 + 300 + 280 = 850 units."
+  },
+  {
+    "questionId": "APT-3539",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Data Table (Revenue in ₹ Lakhs):\nCompany | 2022 | 2023 | 2024\nGamma   |  280 |  210 |  250\nDelta   |  270 |  230 |  210\nEpsilon |   80 |  210 |  230\nAlpha   |  150 |  200 |  170\n\nWhat was the combined revenue of all four companies in 2023?",
+    "options": [
+      "₹870 Lakhs",
+      "₹830 Lakhs",
+      "₹890 Lakhs",
+      "₹850 Lakhs"
+    ],
+    "answer": 3,
+    "explanation": "Sum for 2023 = 210 + 230 + 210 + 200 = ₹850 Lakhs."
+  },
+  {
+    "questionId": "APT-3540",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Pie Chart (Total Annual Budget = ₹2000k): R&D: 25%, Marketing: 20%, Operations: 10%, HR: 15%, IT: 30%.\n\nHow much budget is allocated to IT?",
+    "options": [
+      "₹700k",
+      "₹650k",
+      "₹550k",
+      "₹600k"
+    ],
+    "answer": 3,
+    "explanation": "30% of ₹2000k = ₹600k."
+  },
+  {
+    "questionId": "APT-3541",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Data Table (Sales in Thousands):\nCompany | 2022 | 2023 | 2024\nOmega   |  200 |  260 |  170\nGamma   |   90 |  210 |  210\nBeta    |  120 |  100 |  280\nAlpha   |  200 |  210 |  120\n\nWhat is the positive difference between the sales of Alpha and Gamma in 2023?",
+    "options": [
+      "30k",
+      "10k",
+      "20k",
+      "0k"
+    ],
+    "answer": 3,
+    "explanation": "In 2023, Alpha = 210k and Gamma = 210k. Difference = |210 - 210| = 0k."
+  },
+  {
+    "questionId": "APT-3542",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Data Table (Units Sold):\nCompany | 2022 | 2023 | 2024\nOmega   |  230 |  100 |  300\nEpsilon |  160 |  280 |  100\nBeta    |  150 |  120 |  100\nAlpha   |  120 |  250 |  130\n\nFind the total units sold by Epsilon across all three years.",
+    "options": [
+      "540 units",
+      "560 units",
+      "530 units",
+      "550 units"
+    ],
+    "answer": 0,
+    "explanation": "Total for Epsilon = 160 + 280 + 100 = 540 units."
+  },
+  {
+    "questionId": "APT-3543",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Data Table (Units Sold):\nCompany | 2022 | 2023 | 2024\nBeta    |  230 |  260 |  230\nEpsilon |  150 |  130 |  190\nDelta   |  100 |  160 |  120\nAlpha   |  150 |  250 |   90\n\nFind the total units sold by Alpha across all three years.",
+    "options": [
+      "500 units",
+      "490 units",
+      "480 units",
+      "510 units"
+    ],
+    "answer": 1,
+    "explanation": "Total for Alpha = 150 + 250 + 90 = 490 units."
+  },
+  {
+    "questionId": "APT-3544",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Data Table (Units Sold):\nCompany | 2022 | 2023 | 2024\nDelta   |  210 |  210 |  100\nEpsilon |  200 |  230 |  150\nBeta    |  160 |  300 |   80\nAlpha   |  220 |  300 |  110\n\nFind the total units sold by Alpha across all three years.",
+    "options": [
+      "640 units",
+      "630 units",
+      "620 units",
+      "650 units"
+    ],
+    "answer": 1,
+    "explanation": "Total for Alpha = 220 + 300 + 110 = 630 units."
+  },
+  {
+    "questionId": "APT-3545",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Data Table (Units Sold):\nCompany | 2022 | 2023 | 2024\nOmega   |  120 |  110 |  120\nEpsilon |  300 |  300 |  150\nAlpha   |  140 |  250 |  160\nBeta    |  200 |  170 |   90\n\nFind the total units sold by Epsilon across all three years.",
+    "options": [
+      "760 units",
+      "770 units",
+      "740 units",
+      "750 units"
+    ],
+    "answer": 3,
+    "explanation": "Total for Epsilon = 300 + 300 + 150 = 750 units."
+  },
+  {
+    "questionId": "APT-3546",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Data Table (Units Sold):\nCompany | 2022 | 2023 | 2024\nDelta   |   80 |  110 |  180\nGamma   |  200 |  190 |  140\nAlpha   |  300 |  220 |  150\nEpsilon |  300 |  130 |  150\n\nFind the total units sold by Alpha across all three years.",
+    "options": [
+      "660 units",
+      "690 units",
+      "680 units",
+      "670 units"
+    ],
+    "answer": 3,
+    "explanation": "Total for Alpha = 300 + 220 + 150 = 670 units."
+  },
+  {
+    "questionId": "APT-3547",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Easy",
+    "marks": 1,
+    "question": "Data Table (Sales in Thousands):\nCompany | 2022 | 2023 | 2024\nAlpha   |  150 |  280 |  270\nGamma   |  210 |  210 |  290\nBeta    |  240 |  250 |   80\nEpsilon |  230 |  210 |  240\n\nWhat is the positive difference between the sales of Gamma and Beta in 2024?",
+    "options": [
+      "220k",
+      "230k",
+      "200k",
+      "210k"
+    ],
+    "answer": 3,
+    "explanation": "In 2024, Gamma = 290k and Beta = 80k. Difference = |290 - 80| = 210k."
+  },
+  {
+    "questionId": "APT-3548",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Bar Graph Data (Exports in $M):\nFirm | 2023 | 2024\nAlpha   |  120 |  240\nDelta   |  100 |  150\nBeta    |  150 |  150\nEpsilon |  250 |  300\n\nWhat is the percentage increase in Alpha's exports from 2023 to 2024?",
+    "options": [
+      "102%",
+      "100%",
+      "98%",
+      "105%"
+    ],
+    "answer": 1,
+    "explanation": "Change = 240 - 120 = 120. % change = (120/120) × 100 = 100%."
+  },
+  {
+    "questionId": "APT-3549",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Pie Chart (IT Sector Spend Share): Hardware: 15%, Cloud: 20%, Security: 30%, AI: 25%, Support: 10%.\n\nWhat is the central angle (in degrees) subtended by Security?",
+    "options": [
+      "108°",
+      "102°",
+      "120°",
+      "114°"
+    ],
+    "answer": 0,
+    "explanation": "Central angle = (30/100) × 360° = 108°."
+  },
+  {
+    "questionId": "APT-3550",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Pie Chart (IT Sector Spend Share): Hardware: 30%, Cloud: 25%, Security: 20%, AI: 15%, Support: 10%.\n\nWhat is the central angle (in degrees) subtended by Hardware?",
+    "options": [
+      "120°",
+      "114°",
+      "102°",
+      "108°"
+    ],
+    "answer": 3,
+    "explanation": "Central angle = (30/100) × 360° = 108°."
+  },
+  {
+    "questionId": "APT-3551",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Missing Data Table (Quarterly Units Produced):\nPlant A: Q1=120, Q2=[X], Q3=210, Q4=260, Annual Total=780.\n\nFind the missing production figure [X] for Q2.",
+    "options": [
+      "190",
+      "200",
+      "210",
+      "180"
+    ],
+    "answer": 0,
+    "explanation": "120 + [X] + 210 + 260 = 780 => [X] = 780 - 590 = 190."
+  },
+  {
+    "questionId": "APT-3552",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Bar Graph Data (Exports in $M):\nFirm | 2023 | 2024\nAlpha   |  100 |  180\nEpsilon |  150 |  240\nDelta   |  120 |  180\nOmega   |  200 |  180\n\nWhat is the percentage increase in Epsilon's exports from 2023 to 2024?",
+    "options": [
+      "62%",
+      "58%",
+      "60%",
+      "65%"
+    ],
+    "answer": 2,
+    "explanation": "Change = 240 - 150 = 90. % change = (90/150) × 100 = 60%."
+  },
+  {
+    "questionId": "APT-3553",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Bar Graph Data (Exports in $M):\nFirm | 2023 | 2024\nBeta    |  200 |  240\nAlpha   |  250 |  300\nGamma   |  100 |  240\nEpsilon |  160 |  150\n\nWhat is the percentage increase in Alpha's exports from 2023 to 2024?",
+    "options": [
+      "25%",
+      "20%",
+      "18%",
+      "22%"
+    ],
+    "answer": 1,
+    "explanation": "Change = 300 - 250 = 50. % change = (50/250) × 100 = 20%."
+  },
+  {
+    "questionId": "APT-3554",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Pie Chart (IT Sector Spend Share): Hardware: 15%, Cloud: 10%, Security: 20%, AI: 25%, Support: 30%.\n\nWhat is the central angle (in degrees) subtended by Support?",
+    "options": [
+      "102°",
+      "114°",
+      "120°",
+      "108°"
+    ],
+    "answer": 3,
+    "explanation": "Central angle = (30/100) × 360° = 108°."
+  },
+  {
+    "questionId": "APT-3555",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Missing Data Table (Quarterly Units Produced):\nPlant A: Q1=150, Q2=[X], Q3=230, Q4=200, Annual Total=710.\n\nFind the missing production figure [X] for Q2.",
+    "options": [
+      "120",
+      "140",
+      "130",
+      "150"
+    ],
+    "answer": 2,
+    "explanation": "150 + [X] + 230 + 200 = 710 => [X] = 710 - 580 = 130."
+  },
+  {
+    "questionId": "APT-3556",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Bar Graph Data (Exports in $M):\nFirm | 2023 | 2024\nGamma   |  150 |  240\nAlpha   |  120 |  150\nBeta    |  100 |  240\nDelta   |  150 |  150\n\nWhat is the percentage increase in Beta's exports from 2023 to 2024?",
+    "options": [
+      "142%",
+      "138%",
+      "145%",
+      "140%"
+    ],
+    "answer": 3,
+    "explanation": "Change = 240 - 100 = 140. % change = (140/100) × 100 = 140%."
+  },
+  {
+    "questionId": "APT-3557",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Missing Data Table (Quarterly Units Produced):\nPlant A: Q1=230, Q2=[X], Q3=270, Q4=280, Annual Total=1060.\n\nFind the missing production figure [X] for Q2.",
+    "options": [
+      "270",
+      "290",
+      "300",
+      "280"
+    ],
+    "answer": 3,
+    "explanation": "230 + [X] + 270 + 280 = 1060 => [X] = 1060 - 780 = 280."
+  },
+  {
+    "questionId": "APT-3558",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Bar Graph Data (Exports in $M):\nFirm | 2023 | 2024\nAlpha   |  100 |  240\nOmega   |  250 |  300\nEpsilon |  250 |  240\nBeta    |  120 |  300\n\nWhat is the percentage increase in Beta's exports from 2023 to 2024?",
+    "options": [
+      "152%",
+      "148%",
+      "155%",
+      "150%"
+    ],
+    "answer": 3,
+    "explanation": "Change = 300 - 120 = 180. % change = (180/120) × 100 = 150%."
+  },
+  {
+    "questionId": "APT-3559",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Sales Data Table:\nTeam | Jan | Feb | Mar\nAlpha   | 140 | 150 | 140\nEpsilon | 110 | 120 | 190\nGamma   | 220 | 190 | 210\nOmega   | 240 | 180 | 140\n\nFind the ratio of total 3-month sales of Alpha to Gamma.",
+    "options": [
+      "62:43",
+      "43:63",
+      "43:62",
+      "44:62"
+    ],
+    "answer": 2,
+    "explanation": "Alpha total = 430; Gamma total = 620. Ratio = 430:620 = 43:62."
+  },
+  {
+    "questionId": "APT-3560",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Sales Data Table:\nTeam | Jan | Feb | Mar\nBeta    | 100 | 110 | 200\nEpsilon | 230 | 110 | 210\nGamma   | 170 | 130 | 190\nOmega   | 160 | 190 | 110\n\nFind the ratio of total 3-month sales of Gamma to Beta.",
+    "options": [
+      "49:41",
+      "41:49",
+      "50:41",
+      "49:42"
+    ],
+    "answer": 0,
+    "explanation": "Gamma total = 490; Beta total = 410. Ratio = 490:410 = 49:41."
+  },
+  {
+    "questionId": "APT-3561",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Pie Chart (IT Sector Spend Share): Hardware: 30%, Cloud: 15%, Security: 10%, AI: 20%, Support: 25%.\n\nWhat is the central angle (in degrees) subtended by Hardware?",
+    "options": [
+      "114°",
+      "102°",
+      "120°",
+      "108°"
+    ],
+    "answer": 3,
+    "explanation": "Central angle = (30/100) × 360° = 108°."
+  },
+  {
+    "questionId": "APT-3562",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Bar Graph Data (Exports in $M):\nFirm | 2023 | 2024\nAlpha   |  200 |  150\nDelta   |  120 |  210\nOmega   |  250 |  300\nEpsilon |  250 |  210\n\nWhat is the percentage increase in Delta's exports from 2023 to 2024?",
+    "options": [
+      "73%",
+      "80%",
+      "77%",
+      "75%"
+    ],
+    "answer": 3,
+    "explanation": "Change = 210 - 120 = 90. % change = (90/120) × 100 = 75%."
+  },
+  {
+    "questionId": "APT-3563",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Missing Data Table (Quarterly Units Produced):\nPlant A: Q1=270, Q2=[X], Q3=200, Q4=180, Annual Total=880.\n\nFind the missing production figure [X] for Q2.",
+    "options": [
+      "240",
+      "220",
+      "250",
+      "230"
+    ],
+    "answer": 3,
+    "explanation": "270 + [X] + 200 + 180 = 880 => [X] = 880 - 650 = 230."
+  },
+  {
+    "questionId": "APT-3564",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Medium",
+    "marks": 1,
+    "question": "Pie Chart (IT Sector Spend Share): Hardware: 30%, Cloud: 15%, Security: 20%, AI: 25%, Support: 10%.\n\nWhat is the central angle (in degrees) subtended by AI?",
+    "options": [
+      "90°",
+      "96°",
+      "102°",
+      "84°"
+    ],
+    "answer": 0,
+    "explanation": "Central angle = (25/100) × 360° = 90°."
+  },
+  {
+    "questionId": "APT-3565",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Financial Performance Table:\nYear | Income (₹ Cr) | Expenditure (₹ Cr)\n2021 |           240 |                200\n2022 |           360 |                240\n2023 |           240 |                150\n2024 |           240 |                150\n\nProfit% = [(Income - Expenditure)/Expenditure] × 100. Find the profit percentage in 2023.",
+    "options": [
+      "65%",
+      "60%",
+      "70%",
+      "55%"
+    ],
+    "answer": 1,
+    "explanation": "In 2023, Income = 240, Expenditure = 150. Profit% = (90/150) × 100 = 60%."
+  },
+  {
+    "questionId": "APT-3566",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Caselet: An organization has 1000 employees across Tech (40%), Sales (35%), and Ops (25%). In Tech, 60% are men. In Sales, 50% are women. How many men work in Tech and Sales combined?",
+    "options": [
+      "435",
+      "395",
+      "415",
+      "455"
+    ],
+    "answer": 2,
+    "explanation": "Tech employees = 400, men = 60% of 400 = 240. Sales employees = 350, men = 50% of 350 = 175. Combined men = 240 + 175 = 415."
+  },
+  {
+    "questionId": "APT-3567",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Missing Data Table (Units):\nModel P: Jan=180, Feb=[X], Mar=100, Total=410\nModel Q: Jan=170, Feb=200, Mar=[Y], Total=510\n\nWhat percentage is [X] of [Y]?",
+    "options": [
+      "650/7%",
+      "685/7%",
+      "615/7%",
+      "720/7%"
+    ],
+    "answer": 0,
+    "explanation": "[X] = 410 - (180+100) = 130. [Y] = 510 - (170+200) = 140. Percentage = (130/140) × 100 = 650/7%."
+  },
+  {
+    "questionId": "APT-3568",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Missing Data Table (Units):\nModel P: Jan=140, Feb=[X], Mar=200, Total=500\nModel Q: Jan=130, Feb=120, Mar=[Y], Total=440\n\nWhat percentage is [X] of [Y]?",
+    "options": [
+      "1600/19%",
+      "1790/19%",
+      "1695/19%",
+      "1505/19%"
+    ],
+    "answer": 0,
+    "explanation": "[X] = 500 - (140+200) = 160. [Y] = 440 - (130+120) = 190. Percentage = (160/190) × 100 = 1600/19%."
+  },
+  {
+    "questionId": "APT-3569",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Shipment Volume (in Tons):\nCity | Q1 | Q2 | Q3\nAlpha   | 210 | 360 | 210\nDelta   | 270 | 330 | 400\nGamma   | 420 | 310 | 240\nEpsilon | 420 | 240 | 270\n\nWhat is the difference between the average quarterly shipment of Alpha and Delta?",
+    "options": [
+      "205/3 tons",
+      "250/3 tons",
+      "220/3 tons",
+      "235/3 tons"
+    ],
+    "answer": 2,
+    "explanation": "Avg(Alpha) = 780/3 = 260. Avg(Delta) = 1000/3 = 1000/3. Difference = 220/3 tons."
+  },
+  {
+    "questionId": "APT-3570",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Missing Data Table (Units):\nModel P: Jan=170, Feb=[X], Mar=200, Total=500\nModel Q: Jan=150, Feb=140, Mar=[Y], Total=490\n\nWhat percentage is [X] of [Y]?",
+    "options": [
+      "75%",
+      "65%",
+      "60%",
+      "70%"
+    ],
+    "answer": 1,
+    "explanation": "[X] = 500 - (170+200) = 130. [Y] = 490 - (150+140) = 200. Percentage = (130/200) × 100 = 65%."
+  },
+  {
+    "questionId": "APT-3571",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Missing Data Table (Units):\nModel P: Jan=170, Feb=[X], Mar=160, Total=490\nModel Q: Jan=190, Feb=200, Mar=[Y], Total=580\n\nWhat percentage is [X] of [Y]?",
+    "options": [
+      "1790/19%",
+      "1600/19%",
+      "1505/19%",
+      "1695/19%"
+    ],
+    "answer": 1,
+    "explanation": "[X] = 490 - (170+160) = 160. [Y] = 580 - (190+200) = 190. Percentage = (160/190) × 100 = 1600/19%."
+  },
+  {
+    "questionId": "APT-3572",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Shipment Volume (in Tons):\nCity | Q1 | Q2 | Q3\nEpsilon | 240 | 310 | 390\nBeta    | 220 | 320 | 430\nDelta   | 390 | 150 | 180\nGamma   | 440 | 230 | 260\n\nWhat is the difference between the average quarterly shipment of Beta and Epsilon?",
+    "options": [
+      "10 tons",
+      "5 tons",
+      "15 tons",
+      "20 tons"
+    ],
+    "answer": 0,
+    "explanation": "Avg(Beta) = 970/3 = 970/3. Avg(Epsilon) = 940/3 = 940/3. Difference = 10 tons."
+  },
+  {
+    "questionId": "APT-3573",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Caselet: An organization has 800 employees across Tech (35%), Sales (35%), and Ops (30%). In Tech, 40% are men. In Sales, 60% are women. How many men work in Tech and Sales combined?",
+    "options": [
+      "244",
+      "224",
+      "204",
+      "264"
+    ],
+    "answer": 1,
+    "explanation": "Tech employees = 280, men = 40% of 280 = 112. Sales employees = 280, men = 40% of 280 = 112. Combined men = 112 + 112 = 224."
+  },
+  {
+    "questionId": "APT-3574",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Caselet: An organization has 800 employees across Tech (35%), Sales (35%), and Ops (30%). In Tech, 50% are men. In Sales, 50% are women. How many men work in Tech and Sales combined?",
+    "options": [
+      "300",
+      "320",
+      "260",
+      "280"
+    ],
+    "answer": 3,
+    "explanation": "Tech employees = 280, men = 50% of 280 = 140. Sales employees = 280, men = 50% of 280 = 140. Combined men = 140 + 140 = 280."
+  },
+  {
+    "questionId": "APT-3575",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Missing Data Table (Units):\nModel P: Jan=140, Feb=[X], Mar=160, Total=510\nModel Q: Jan=140, Feb=180, Mar=[Y], Total=510\n\nWhat percentage is [X] of [Y]?",
+    "options": [
+      "2290/19%",
+      "2005/19%",
+      "2100/19%",
+      "2195/19%"
+    ],
+    "answer": 2,
+    "explanation": "[X] = 510 - (140+160) = 210. [Y] = 510 - (140+180) = 190. Percentage = (210/190) × 100 = 2100/19%."
+  },
+  {
+    "questionId": "APT-3576",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Financial Performance Table:\nYear | Income (₹ Cr) | Expenditure (₹ Cr)\n2021 |           360 |                240\n2022 |           480 |                200\n2023 |           480 |                150\n2024 |           420 |                300\n\nProfit% = [(Income - Expenditure)/Expenditure] × 100. Find the profit percentage in 2022.",
+    "options": [
+      "150%",
+      "145%",
+      "135%",
+      "140%"
+    ],
+    "answer": 3,
+    "explanation": "In 2022, Income = 480, Expenditure = 200. Profit% = (280/200) × 100 = 140%."
+  },
+  {
+    "questionId": "APT-3577",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Financial Performance Table:\nYear | Income (₹ Cr) | Expenditure (₹ Cr)\n2021 |           360 |                300\n2022 |           420 |                200\n2023 |           240 |                200\n2024 |           240 |                150\n\nProfit% = [(Income - Expenditure)/Expenditure] × 100. Find the profit percentage in 2021.",
+    "options": [
+      "15%",
+      "30%",
+      "20%",
+      "25%"
+    ],
+    "answer": 2,
+    "explanation": "In 2021, Income = 360, Expenditure = 300. Profit% = (60/300) × 100 = 20%."
+  },
+  {
+    "questionId": "APT-3578",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Caselet: An organization has 1200 employees across Tech (40%), Sales (35%), and Ops (25%). In Tech, 60% are men. In Sales, 50% are women. How many men work in Tech and Sales combined?",
+    "options": [
+      "498",
+      "478",
+      "518",
+      "538"
+    ],
+    "answer": 0,
+    "explanation": "Tech employees = 480, men = 60% of 480 = 288. Sales employees = 420, men = 50% of 420 = 210. Combined men = 288 + 210 = 498."
+  },
+  {
+    "questionId": "APT-3579",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Caselet: An organization has 1000 employees across Tech (40%), Sales (30%), and Ops (30%). In Tech, 40% are men. In Sales, 50% are women. How many men work in Tech and Sales combined?",
+    "options": [
+      "310",
+      "350",
+      "330",
+      "290"
+    ],
+    "answer": 0,
+    "explanation": "Tech employees = 400, men = 40% of 400 = 160. Sales employees = 300, men = 50% of 300 = 150. Combined men = 160 + 150 = 310."
+  },
+  {
+    "questionId": "APT-3580",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Missing Data Table (Units):\nModel P: Jan=130, Feb=[X], Mar=120, Total=460\nModel Q: Jan=180, Feb=120, Mar=[Y], Total=510\n\nWhat percentage is [X] of [Y]?",
+    "options": [
+      "110%",
+      "100%",
+      "105%",
+      "95%"
+    ],
+    "answer": 1,
+    "explanation": "[X] = 460 - (130+120) = 210. [Y] = 510 - (180+120) = 210. Percentage = (210/210) × 100 = 100%."
+  },
+  {
+    "questionId": "APT-3581",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Missing Data Table (Units):\nModel P: Jan=160, Feb=[X], Mar=190, Total=560\nModel Q: Jan=140, Feb=100, Mar=[Y], Total=390\n\nWhat percentage is [X] of [Y]?",
+    "options": [
+      "145%",
+      "140%",
+      "135%",
+      "150%"
+    ],
+    "answer": 1,
+    "explanation": "[X] = 560 - (160+190) = 210. [Y] = 390 - (140+100) = 150. Percentage = (210/150) × 100 = 140%."
+  },
+  {
+    "questionId": "APT-3582",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Missing Data Table (Units):\nModel P: Jan=200, Feb=[X], Mar=190, Total=540\nModel Q: Jan=130, Feb=100, Mar=[Y], Total=410\n\nWhat percentage is [X] of [Y]?",
+    "options": [
+      "235/3%",
+      "280/3%",
+      "250/3%",
+      "265/3%"
+    ],
+    "answer": 2,
+    "explanation": "[X] = 540 - (200+190) = 150. [Y] = 410 - (130+100) = 180. Percentage = (150/180) × 100 = 250/3%."
+  },
+  {
+    "questionId": "APT-3583",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Hard",
+    "marks": 2,
+    "question": "Financial Performance Table:\nYear | Income (₹ Cr) | Expenditure (₹ Cr)\n2021 |           360 |                150\n2022 |           360 |                200\n2023 |           480 |                200\n2024 |           360 |                240\n\nProfit% = [(Income - Expenditure)/Expenditure] × 100. Find the profit percentage in 2024.",
+    "options": [
+      "60%",
+      "45%",
+      "50%",
+      "55%"
+    ],
+    "answer": 2,
+    "explanation": "In 2024, Income = 360, Expenditure = 240. Profit% = (120/240) × 100 = 50%."
+  },
+  {
+    "questionId": "APT-3584",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "Industry Revenue Table (₹ Cr):\nFirm | 2021 | 2024\nOmega   |  400 |  580\nGamma   |  420 |  420\nEpsilon |  240 |  300\nDelta   |  420 |  600\n\nCalculate the aggregate percentage growth across all four firms combined from 2021 to 2024.",
+    "options": [
+      "1272/37%",
+      "939/37%",
+      "1050/37%",
+      "1161/37%"
+    ],
+    "answer": 2,
+    "explanation": "Total 2021 = 1480; Total 2024 = 1900. Net change = 420. Aggregate % growth = (420/1480)×100 = 1050/37%."
+  },
+  {
+    "questionId": "APT-3585",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "Industry Revenue Table (₹ Cr):\nFirm | 2021 | 2024\nAlpha   |  240 |  300\nGamma   |  240 |  620\nEpsilon |  380 |  700\nBeta    |  280 |  680\n\nCalculate the aggregate percentage growth across all four firms combined from 2021 to 2024.",
+    "options": [
+      "5971/57%",
+      "6142/57%",
+      "5800/57%",
+      "5629/57%"
+    ],
+    "answer": 2,
+    "explanation": "Total 2021 = 1140; Total 2024 = 2300. Net change = 1160. Aggregate % growth = (1160/1140)×100 = 5800/57%."
+  },
+  {
+    "questionId": "APT-3586",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "Industry Revenue Table (₹ Cr):\nFirm | 2021 | 2024\nDelta   |  280 |  620\nBeta    |  260 |  460\nAlpha   |  480 |  680\nOmega   |  480 |  420\n\nCalculate the aggregate percentage growth across all four firms combined from 2021 to 2024.",
+    "options": [
+      "127/3%",
+      "145/3%",
+      "136/3%",
+      "154/3%"
+    ],
+    "answer": 2,
+    "explanation": "Total 2021 = 1500; Total 2024 = 2180. Net change = 680. Aggregate % growth = (680/1500)×100 = 136/3%."
+  },
+  {
+    "questionId": "APT-3587",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "Industry Revenue Table (₹ Cr):\nFirm | 2021 | 2024\nAlpha   |  280 |  320\nEpsilon |  320 |  540\nOmega   |  360 |  360\nBeta    |  480 |  680\n\nCalculate the aggregate percentage growth across all four firms combined from 2021 to 2024.",
+    "options": [
+      "575/18%",
+      "629/18%",
+      "521/18%",
+      "683/18%"
+    ],
+    "answer": 0,
+    "explanation": "Total 2021 = 1440; Total 2024 = 1900. Net change = 460. Aggregate % growth = (460/1440)×100 = 575/18%."
+  },
+  {
+    "questionId": "APT-3588",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "In a corporate financial chart, Firm Alpha recorded a 25% profit over expenditure in FY24. If its expenditure was ₹320 Crore, what was its gross income (in ₹ Crore)?",
+    "options": [
+      "₹450 Cr",
+      "₹375 Cr",
+      "₹425 Cr",
+      "₹400 Cr"
+    ],
+    "answer": 3,
+    "explanation": "Income = Expenditure × (1 + Profit%/100) = 320 × (1 + 25/100) = ₹400 Crore."
+  },
+  {
+    "questionId": "APT-3589",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "A company's IT budget rose from ₹4000k in 2023 to ₹5000k in 2024. Cloud infrastructure's share rose from 28% of the 2023 budget to 25% of the 2024 budget. By what percentage did actual Cloud spending increase?",
+    "options": [
+      "325/28%",
+      "185/28%",
+      "605/28%",
+      "465/28%"
+    ],
+    "answer": 0,
+    "explanation": "2023 Cloud spend = 28% of 4000k = ₹1120k. 2024 Cloud spend = 25% of 5000k = ₹1250k. % Increase = (130/1120)×100 = 325/28%."
+  },
+  {
+    "questionId": "APT-3590",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "Double Pie Chart: Enrolled (4000): CSE:25%, ECE:20%, ME:30%, CE:25%. Passed (2400): CSE:20%, ECE:36%, ME:20%, CE:24%.\n\nWhat is the pass percentage within the ME branch?",
+    "options": [
+      "36%",
+      "44%",
+      "40%",
+      "48%"
+    ],
+    "answer": 2,
+    "explanation": "Enrolled in ME = 30% of 4000 = 1200. Passed in ME = 20% of 2400 = 480. Pass% = (480/1200)×100 = 40%."
+  },
+  {
+    "questionId": "APT-3591",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "In a corporate financial chart, Firm Alpha recorded a 25% profit over expenditure in FY24. If its expenditure was ₹450 Crore, what was its gross income (in ₹ Crore)?",
+    "options": [
+      "₹562 Cr",
+      "₹537 Cr",
+      "₹612 Cr",
+      "₹587 Cr"
+    ],
+    "answer": 0,
+    "explanation": "Income = Expenditure × (1 + Profit%/100) = 450 × (1 + 25/100) = ₹562 Crore."
+  },
+  {
+    "questionId": "APT-3592",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "A company's IT budget rose from ₹8000k in 2023 to ₹10000k in 2024. Cloud infrastructure's share rose from 18% of the 2023 budget to 35% of the 2024 budget. By what percentage did actual Cloud spending increase?",
+    "options": [
+      "2575/18%",
+      "2755/18%",
+      "2485/18%",
+      "2665/18%"
+    ],
+    "answer": 0,
+    "explanation": "2023 Cloud spend = 18% of 8000k = ₹1440k. 2024 Cloud spend = 35% of 10000k = ₹3500k. % Increase = (2060/1440)×100 = 2575/18%."
+  },
+  {
+    "questionId": "APT-3593",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "Industry Revenue Table (₹ Cr):\nFirm | 2021 | 2024\nAlpha   |  300 |  420\nBeta    |  480 |  660\nGamma   |  440 |  360\nDelta   |  260 |  400\n\nCalculate the aggregate percentage growth across all four firms combined from 2021 to 2024.",
+    "options": [
+      "900/37%",
+      "1011/37%",
+      "789/37%",
+      "1122/37%"
+    ],
+    "answer": 0,
+    "explanation": "Total 2021 = 1480; Total 2024 = 1840. Net change = 360. Aggregate % growth = (360/1480)×100 = 900/37%."
+  },
+  {
+    "questionId": "APT-3594",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "Double Pie Chart: Enrolled (5000): CSE:25%, ECE:25%, ME:20%, CE:30%. Passed (3000): CSE:20%, ECE:36%, ME:24%, CE:20%.\n\nWhat is the pass percentage within the ECE branch?",
+    "options": [
+      "86.4%",
+      "90.4%",
+      "94.4%",
+      "82.4%"
+    ],
+    "answer": 0,
+    "explanation": "Enrolled in ECE = 25% of 5000 = 1250. Passed in ECE = 36% of 3000 = 1080. Pass% = (1080/1250)×100 = 86.4%."
+  },
+  {
+    "questionId": "APT-3595",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "In a corporate financial chart, Firm Alpha recorded a 30% profit over expenditure in FY24. If its expenditure was ₹450 Crore, what was its gross income (in ₹ Crore)?",
+    "options": [
+      "₹635 Cr",
+      "₹560 Cr",
+      "₹585 Cr",
+      "₹610 Cr"
+    ],
+    "answer": 2,
+    "explanation": "Income = Expenditure × (1 + Profit%/100) = 450 × (1 + 30/100) = ₹585 Crore."
+  },
+  {
+    "questionId": "APT-3596",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "Industry Revenue Table (₹ Cr):\nFirm | 2021 | 2024\nBeta    |  340 |  400\nAlpha   |  440 |  700\nDelta   |  420 |  360\nEpsilon |  320 |  480\n\nCalculate the aggregate percentage growth across all four firms combined from 2021 to 2024.",
+    "options": [
+      "468/19%",
+      "582/19%",
+      "639/19%",
+      "525/19%"
+    ],
+    "answer": 3,
+    "explanation": "Total 2021 = 1520; Total 2024 = 1940. Net change = 420. Aggregate % growth = (420/1520)×100 = 525/19%."
+  },
+  {
+    "questionId": "APT-3597",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "Industry Revenue Table (₹ Cr):\nFirm | 2021 | 2024\nBeta    |  360 |  520\nDelta   |  200 |  640\nAlpha   |  480 |  560\nOmega   |  500 |  620\n\nCalculate the aggregate percentage growth across all four firms combined from 2021 to 2024.",
+    "options": [
+      "4231/77%",
+      "3769/77%",
+      "4000/77%",
+      "4462/77%"
+    ],
+    "answer": 2,
+    "explanation": "Total 2021 = 1540; Total 2024 = 2340. Net change = 800. Aggregate % growth = (800/1540)×100 = 4000/77%."
+  },
+  {
+    "questionId": "APT-3598",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "A company's IT budget rose from ₹8000k in 2023 to ₹10000k in 2024. Cloud infrastructure's share rose from 22% of the 2023 budget to 30% of the 2024 budget. By what percentage did actual Cloud spending increase?",
+    "options": [
+      "830/11%",
+      "885/11%",
+      "720/11%",
+      "775/11%"
+    ],
+    "answer": 3,
+    "explanation": "2023 Cloud spend = 22% of 8000k = ₹1760k. 2024 Cloud spend = 30% of 10000k = ₹3000k. % Increase = (1240/1760)×100 = 775/11%."
+  },
+  {
+    "questionId": "APT-3599",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "Industry Revenue Table (₹ Cr):\nFirm | 2021 | 2024\nEpsilon |  500 |  520\nOmega   |  280 |  640\nAlpha   |  240 |  700\nGamma   |  360 |  680\n\nCalculate the aggregate percentage growth across all four firms combined from 2021 to 2024.",
+    "options": [
+      "6214/69%",
+      "5800/69%",
+      "6007/69%",
+      "5593/69%"
+    ],
+    "answer": 1,
+    "explanation": "Total 2021 = 1380; Total 2024 = 2540. Net change = 1160. Aggregate % growth = (1160/1380)×100 = 5800/69%."
+  },
+  {
+    "questionId": "APT-3600",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "Industry Revenue Table (₹ Cr):\nFirm | 2021 | 2024\nOmega   |  500 |  600\nDelta   |  500 |  340\nEpsilon |  200 |  700\nGamma   |  240 |  540\n\nCalculate the aggregate percentage growth across all four firms combined from 2021 to 2024.",
+    "options": [
+      "979/18%",
+      "925/18%",
+      "871/18%",
+      "1033/18%"
+    ],
+    "answer": 1,
+    "explanation": "Total 2021 = 1440; Total 2024 = 2180. Net change = 740. Aggregate % growth = (740/1440)×100 = 925/18%."
+  },
+  {
+    "questionId": "APT-3601",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "Double Pie Chart: Enrolled (4000): CSE:30%, ECE:20%, ME:25%, CE:25%. Passed (3000): CSE:24%, ECE:20%, ME:20%, CE:36%.\n\nWhat is the pass percentage within the CSE branch?",
+    "options": [
+      "68%",
+      "60%",
+      "64%",
+      "56%"
+    ],
+    "answer": 1,
+    "explanation": "Enrolled in CSE = 30% of 4000 = 1200. Passed in CSE = 24% of 3000 = 720. Pass% = (720/1200)×100 = 60%."
+  },
+  {
+    "questionId": "APT-3602",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "A company's IT budget rose from ₹8000k in 2023 to ₹10000k in 2024. Cloud infrastructure's share rose from 18% of the 2023 budget to 32% of the 2024 budget. By what percentage did actual Cloud spending increase?",
+    "options": [
+      "1190/9%",
+      "1100/9%",
+      "1055/9%",
+      "1145/9%"
+    ],
+    "answer": 1,
+    "explanation": "2023 Cloud spend = 18% of 8000k = ₹1440k. 2024 Cloud spend = 32% of 10000k = ₹3200k. % Increase = (1760/1440)×100 = 1100/9%."
+  },
+  {
+    "questionId": "APT-3603",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "In a corporate financial chart, Firm Alpha recorded a 40% profit over expenditure in FY24. If its expenditure was ₹500 Crore, what was its gross income (in ₹ Crore)?",
+    "options": [
+      "₹725 Cr",
+      "₹700 Cr",
+      "₹750 Cr",
+      "₹675 Cr"
+    ],
+    "answer": 1,
+    "explanation": "Income = Expenditure × (1 + Profit%/100) = 500 × (1 + 40/100) = ₹700 Crore."
+  },
+  {
+    "questionId": "APT-3604",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "A company's IT budget rose from ₹5000k in 2023 to ₹6000k in 2024. Cloud infrastructure's share rose from 18% of the 2023 budget to 32% of the 2024 budget. By what percentage did actual Cloud spending increase?",
+    "options": [
+      "340/3%",
+      "325/3%",
+      "370/3%",
+      "355/3%"
+    ],
+    "answer": 0,
+    "explanation": "2023 Cloud spend = 18% of 5000k = ₹900k. 2024 Cloud spend = 32% of 6000k = ₹1920k. % Increase = (1020/900)×100 = 340/3%."
+  },
+  {
+    "questionId": "APT-3605",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "Double Pie Chart: Enrolled (5000): CSE:30%, ECE:25%, ME:25%, CE:20%. Passed (4000): CSE:25%, ECE:25%, ME:25%, CE:25%.\n\nWhat is the pass percentage within the ECE branch?",
+    "options": [
+      "80%",
+      "76%",
+      "84%",
+      "88%"
+    ],
+    "answer": 0,
+    "explanation": "Enrolled in ECE = 25% of 5000 = 1250. Passed in ECE = 25% of 4000 = 1000. Pass% = (1000/1250)×100 = 80%."
+  },
+  {
+    "questionId": "APT-3606",
+    "category": "Data Interpretation",
+    "topic": "Quantitative Aptitude",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Advanced",
+    "marks": 3,
+    "question": "Double Pie Chart: Enrolled (5000): CSE:20%, ECE:30%, ME:25%, CE:25%. Passed (3750): CSE:36%, ECE:20%, ME:20%, CE:24%.\n\nWhat is the pass percentage within the ECE branch?",
+    "options": [
+      "54%",
+      "58%",
+      "50%",
+      "46%"
+    ],
+    "answer": 2,
+    "explanation": "Enrolled in ECE = 30% of 5000 = 1500. Passed in ECE = 20% of 3750 = 750. Pass% = (750/1500)×100 = 50%."
   }
 ]

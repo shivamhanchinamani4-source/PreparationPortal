@@ -10,6 +10,7 @@ const studentRoutes = require('./routes/studentRoutes');
 const aptitudeRoutes = require('./routes/aptitudeRoutes');
 const technicalRoutes = require('./routes/technicalRoutes');
 const codingRoutes = require('./routes/codingRoutes');
+const interviewRoutes = require('./routes/interviewRoutes');
 const adminRoutes = require('./routes/adminRoutes');
 
 /**
@@ -56,14 +57,86 @@ const validateJwtConfig = () => {
 // Execute security validation
 validateJwtConfig();
 
+const VERIFIED_GITHUB_PAGES_ORIGIN = 'https://shivamhanchinamani4-source.github.io';
+
+/**
+ * Parses comma-separated exact origins from CORS_ORIGINS without allowing wildcards.
+ */
+const parseConfiguredOrigins = (rawOrigins = process.env.CORS_ORIGINS) => {
+  const allowed = new Set([VERIFIED_GITHUB_PAGES_ORIGIN]);
+  if (typeof rawOrigins !== 'string' || rawOrigins.trim() === '') {
+    return allowed;
+  }
+
+  for (const entry of rawOrigins.split(',')) {
+    const trimmed = entry.trim().replace(/\/+$/, '');
+    if (!trimmed || trimmed.includes('*')) continue;
+    try {
+      const parsed = new URL(trimmed);
+      if ((parsed.protocol === 'http:' || parsed.protocol === 'https:') && parsed.origin === trimmed) {
+        allowed.add(parsed.origin);
+      }
+    } catch {
+      // Skip malformed origin entry silently
+    }
+  }
+  return allowed;
+};
+
+/**
+ * Exact-origin CORS check.
+ * Localhost origins are permitted strictly in non-production development mode.
+ */
+const isAllowedOrigin = (origin, options = {}) => {
+  if (!origin) return true; // Non-browser tools, curl, and direct health checks
+
+  const nodeEnv = options.nodeEnv !== undefined ? options.nodeEnv : process.env.NODE_ENV;
+  const isProduction = nodeEnv === 'production';
+  const configuredAllowed = parseConfiguredOrigins(
+    options.corsOrigins !== undefined ? options.corsOrigins : process.env.CORS_ORIGINS
+  );
+
+  if (configuredAllowed.has(origin)) {
+    return true;
+  }
+
+  if (!isProduction) {
+    try {
+      const parsed = new URL(origin);
+      if (
+        parsed.protocol === 'http:' &&
+        (parsed.hostname === 'localhost' || parsed.hostname === '127.0.0.1') &&
+        parsed.origin === origin
+      ) {
+        return true;
+      }
+    } catch {
+      return false;
+    }
+  }
+
+  return false;
+};
+
 const app = express();
 
-// Safe database connection initialization (only connects when MONGODB_URI is provided)
-connectDB();
-
 // Middleware
-app.use(cors());
-app.use(express.json());
+// Proxy note: Keep 'trust proxy' disabled unless deployed behind a verified reverse proxy
+// (e.g. Nginx/Cloudflare/ALB) so req.ip cannot be spoofed via X-Forwarded-For by clients.
+app.use(cors({
+  origin(origin, callback) {
+    if (isAllowedOrigin(origin)) {
+      return callback(null, true);
+    }
+    const corsError = new Error('Origin not allowed by CORS policy.');
+    corsError.statusCode = 403;
+    corsError.isCorsError = true;
+    return callback(corsError);
+  }
+}));
+// Allow up to 256 KB JSON payloads so valid coding requests carrying up to 64 KB source code
+// plus 64 KB stdin (and JSON escaping/metadata) pass cleanly before controller byte checks.
+app.use(express.json({ limit: '256kb' }));
 
 // Routes
 app.use('/api/auth', authRoutes);
@@ -71,6 +144,7 @@ app.use('/api/student', studentRoutes);
 app.use('/api/aptitude', aptitudeRoutes);
 app.use('/api/technical', technicalRoutes);
 app.use('/api/coding', codingRoutes);
+app.use('/api/interview', interviewRoutes);
 app.use('/api/admin', adminRoutes);
 
 // Port configuration
@@ -84,15 +158,80 @@ app.get('/api/health', (req, res) => {
   });
 });
 
-// Start server
-app.listen(PORT, () => {
-  console.log(`=================================================`);
-  console.log(`🚀 Student Placement Portal API Server is running`);
-  console.log(`📡 URL: http://localhost:${PORT}`);
-  console.log(`🩺 Health check: http://localhost:${PORT}/api/health`);
-  console.log(`🔐 Auth API: http://localhost:${PORT}/api/auth`);
-  console.log(`👑 Admin API: http://localhost:${PORT}/api/admin`);
-  console.log(`💻 Coding API: http://localhost:${PORT}/api/coding`);
-  console.log(`🛡️  JWT Security: Configured`);
-  console.log(`=================================================`);
+/**
+ * Centralized Express error-handling middleware.
+ * Catches body-parser malformed JSON, payload-too-large errors, and unexpected failures
+ * without exposing stack traces, filesystem paths, internal URLs, or environment secrets.
+ */
+app.use((err, req, res, next) => {
+  if (res.headersSent) {
+    return next(err);
+  }
+
+  // Handle malformed JSON request bodies
+  if (err && (err.type === 'entity.parse.failed' || (err instanceof SyntaxError && err.status === 400 && 'body' in err))) {
+    console.warn(`Malformed JSON payload rejected [${req.method} ${req.originalUrl}]`);
+    return res.status(400).json({
+      success: false,
+      message: 'Invalid JSON request payload.'
+    });
+  }
+
+  // Handle request bodies exceeding express.json({ limit })
+  if (err && (err.type === 'entity.too.large' || err.status === 413 || err.statusCode === 413)) {
+    console.warn(`Oversized payload rejected [${req.method} ${req.originalUrl}]`);
+    return res.status(413).json({
+      success: false,
+      message: 'Request payload exceeds the maximum allowed size.'
+    });
+  }
+
+  const statusCode = Number.isInteger(err?.statusCode)
+    ? err.statusCode
+    : Number.isInteger(err?.status)
+      ? err.status
+      : 500;
+
+  // Log safe diagnostic metadata server-side only (never log request bodies, auth headers, passwords, JWTs, or env vars)
+  console.error(`Request error [${req.method} ${req.originalUrl}] (${statusCode}): ${err?.name || 'Error'}`);
+
+  if (err && err.isCorsError) {
+    return res.status(403).json({
+      success: false,
+      message: 'Origin not allowed by CORS policy.'
+    });
+  }
+
+  if (statusCode >= 400 && statusCode < 500) {
+    return res.status(statusCode).json({
+      success: false,
+      message: 'Bad request.'
+    });
+  }
+
+  return res.status(500).json({
+    success: false,
+    message: 'Internal server error.'
+  });
 });
+
+// Start server when executed directly (allows safe app import in tests without rebinding PORT)
+if (require.main === module) {
+  // Connect to MongoDB on standalone boot
+  connectDB();
+
+  app.listen(PORT, () => {
+    console.log(`=================================================`);
+    console.log(`🚀 Student Placement Portal API Server is running`);
+    console.log(`📡 URL: http://localhost:${PORT}`);
+    console.log(`🩺 Health check: http://localhost:${PORT}/api/health`);
+    console.log(`🔐 Auth API: http://localhost:${PORT}/api/auth`);
+    console.log(`👑 Admin API: http://localhost:${PORT}/api/admin`);
+    console.log(`💻 Coding API: http://localhost:${PORT}/api/coding`);
+    console.log(`🎯 Interview API: http://localhost:${PORT}/api/interview`);
+    console.log(`🛡️  JWT Security: Configured`);
+    console.log(`=================================================`);
+  });
+}
+
+module.exports = { app, isAllowedOrigin, parseConfiguredOrigins, VERIFIED_GITHUB_PAGES_ORIGIN };

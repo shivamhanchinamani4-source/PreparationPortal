@@ -293,10 +293,10 @@ const submitTest = async (req, res) => {
       }
     });
   } catch (error) {
-    console.error('Error submitting technical test:', error.message);
+    console.error('Error submitting technical test:', error?.name || 'UnexpectedError');
     return res.status(500).json({
       success: false,
-      message: error.message || 'Server error while evaluating technical test'
+      message: 'Server error while evaluating technical test'
     });
   }
 };

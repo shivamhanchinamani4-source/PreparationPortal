@@ -86,6 +86,13 @@ const updateProfile = async (req, res) => {
   }
 
   try {
+    if (!req.body || typeof req.body !== 'object' || Array.isArray(req.body)) {
+      return res.status(400).json({
+        success: false,
+        message: 'Invalid request payload format'
+      });
+    }
+
     const { name, branch, semester, college } = req.body;
     const updates = {};
     let hasUpdate = false;
@@ -111,26 +118,32 @@ const updateProfile = async (req, res) => {
 
     // 2. Validate branch if provided
     if (branch !== undefined) {
-      if (!SUPPORTED_BRANCHES.includes(branch)) {
+      if (typeof branch !== 'string' || !SUPPORTED_BRANCHES.includes(branch)) {
         return res.status(400).json({
           success: false,
-          message: `Invalid engineering branch '${branch}'. Supported branches are: ${SUPPORTED_BRANCHES.join(', ')}`
+          message: `Invalid engineering branch. Supported branches are: ${SUPPORTED_BRANCHES.join(', ')}`
         });
       }
       updates.branch = branch;
       hasUpdate = true;
     }
 
-    // 3. Validate semester if provided (1-8)
+    // 3. Validate semester if provided (accepts integers 1-8 or integer strings '1'-'8' from HTML select)
     if (semester !== undefined) {
-      const semNum = Number(semester);
-      if (!Number.isInteger(semNum) || semNum < 1 || semNum > 8) {
+      let parsedSemester = null;
+      if (typeof semester === 'number' && Number.isInteger(semester) && semester >= 1 && semester <= 8) {
+        parsedSemester = semester;
+      } else if (typeof semester === 'string' && /^[1-8]$/.test(semester.trim())) {
+        parsedSemester = Number.parseInt(semester.trim(), 10);
+      }
+
+      if (parsedSemester === null) {
         return res.status(400).json({
           success: false,
           message: 'Current semester must be an integer between 1 and 8'
         });
       }
-      updates.semester = semNum;
+      updates.semester = parsedSemester;
       hasUpdate = true;
     }
 
@@ -180,10 +193,10 @@ const updateProfile = async (req, res) => {
       user: updatedUser
     });
   } catch (error) {
-    console.error('Error updating student profile:', error.message);
+    console.error('Error updating student profile:', error?.name || 'UnexpectedError');
     return res.status(500).json({
       success: false,
-      message: error.message || 'Server error while updating student profile'
+      message: 'Server error while updating student profile'
     });
   }
 };

@@ -74,10 +74,12 @@ const sampleResumeData = {
   ]
 };
 
-document.addEventListener('DOMContentLoaded', () => {
-  initResumeForm();
-  loadSavedResume();
-});
+if (typeof document !== 'undefined' && typeof document.addEventListener === 'function') {
+  document.addEventListener('DOMContentLoaded', () => {
+    initResumeForm();
+    loadSavedResume();
+  });
+}
 
 function initResumeForm() {
   // Bind inputs for live update
@@ -94,14 +96,26 @@ function initResumeForm() {
     btn.addEventListener('click', () => {
       document.querySelectorAll('.template-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      currentTemplate = btn.dataset.template;
-      renderResumeSheet(getFormData());
+      currentTemplate = btn.dataset.template || 'modern';
+      const data = getFormData();
+      renderResumeSheet(data);
+      saveResumeData(data);
     });
   });
 }
 
 function loadSavedResume() {
   const saved = getStoredData(STORAGE_KEYS.RESUME, null);
+  if (saved && saved.template) {
+    currentTemplate = saved.template;
+    if (typeof document !== 'undefined' && typeof document.querySelectorAll === 'function') {
+      document.querySelectorAll('.template-btn').forEach(btn => {
+        if (btn.classList && typeof btn.classList.toggle === 'function') {
+          btn.classList.toggle('active', btn.dataset?.template === currentTemplate);
+        }
+      });
+    }
+  }
   if (saved && saved.data) {
     populateForm(saved.data);
   } else {
@@ -134,18 +148,31 @@ function populateForm(data) {
   setVal('resDatabases', data.skills?.databases || '');
   setVal('resTools', data.skills?.tools || '');
 
-  // Education (simplified to multiline text)
-  setVal('resEducation', data.education ? data.education.map(e => `${e.degree} | ${e.institution} | ${e.year} | ${e.score}`).join('\n') : '');
+  // Support both saved flat textarea strings (*Raw) and structured sampleResumeData arrays
+  const educationText = data.educationRaw !== undefined
+    ? data.educationRaw
+    : (Array.isArray(data.education) ? data.education.map(e => `${e.degree} | ${e.institution} | ${e.year} | ${e.score}`).join('\n') : '');
+  setVal('resEducation', educationText);
 
-  // Projects
-  setVal('resProjects', data.projects ? data.projects.map(p => `${p.title} (${p.tech})\n• ${p.bullets.join('\n• ')}`).join('\n\n') : '');
+  const projectsText = data.projectsRaw !== undefined
+    ? data.projectsRaw
+    : (Array.isArray(data.projects) ? data.projects.map(p => `${p.title} (${p.tech})\n• ${p.bullets.join('\n• ')}`).join('\n\n') : '');
+  setVal('resProjects', projectsText);
 
-  // Internships
-  setVal('resExperience', data.internships ? data.internships.map(i => `${i.role} at ${i.company} (${i.duration})\n• ${i.bullets.join('\n• ')}`).join('\n\n') : '');
+  const experienceText = data.experienceRaw !== undefined
+    ? data.experienceRaw
+    : (Array.isArray(data.internships) ? data.internships.map(i => `${i.role} at ${i.company} (${i.duration})\n• ${i.bullets.join('\n• ')}`).join('\n\n') : '');
+  setVal('resExperience', experienceText);
 
-  // Certifications & Achievements
-  setVal('resCertifications', data.certifications ? data.certifications.join('\n') : '');
-  setVal('resAchievements', data.achievements ? data.achievements.join('\n') : '');
+  const certText = data.certificationsRaw !== undefined
+    ? data.certificationsRaw
+    : (Array.isArray(data.certifications) ? data.certifications.join('\n') : '');
+  setVal('resCertifications', certText);
+
+  const achText = data.achievementsRaw !== undefined
+    ? data.achievementsRaw
+    : (Array.isArray(data.achievements) ? data.achievements.join('\n') : '');
+  setVal('resAchievements', achText);
 }
 
 function setVal(id, val) {
@@ -186,112 +213,153 @@ function updatePreviewFromForm() {
   saveResumeData(data);
 }
 
+function clearContainerChildren(el) {
+  if (typeof el.replaceChildren === 'function') {
+    el.replaceChildren();
+  } else {
+    el.textContent = '';
+  }
+}
+
+function appendResumeSection(parent, headingText, primaryColor, bodyText, isParagraph = false) {
+  const wrapper = document.createElement('div');
+  wrapper.style.marginBottom = '1.25rem';
+
+  const heading = document.createElement('h3');
+  heading.style.fontSize = '0.95rem';
+  heading.style.fontWeight = '700';
+  heading.style.color = primaryColor;
+  heading.style.textTransform = 'uppercase';
+  heading.style.borderBottom = '1px solid #cbd5e1';
+  heading.style.paddingBottom = '0.25rem';
+  heading.style.marginBottom = '0.5rem';
+  heading.style.letterSpacing = '0.04em';
+  heading.textContent = headingText;
+  wrapper.appendChild(heading);
+
+  const body = document.createElement(isParagraph ? 'p' : 'div');
+  body.style.fontSize = '0.85rem';
+  body.style.lineHeight = '1.6';
+  body.style.color = '#334155';
+  if (!isParagraph) {
+    body.style.whiteSpace = 'pre-line';
+  }
+  body.textContent = bodyText;
+  wrapper.appendChild(body);
+
+  parent.appendChild(wrapper);
+}
+
+function appendSkillRow(parent, label, valueText) {
+  if (!valueText) return;
+  const row = document.createElement('div');
+  const strong = document.createElement('strong');
+  strong.textContent = `${label}:`;
+  row.appendChild(strong);
+  row.appendChild(document.createTextNode(` ${valueText}`));
+  parent.appendChild(row);
+}
+
 function renderResumeSheet(data) {
   const container = document.getElementById('resumeSheetPreview');
   if (!container) return;
 
-  const fontStyle = (currentTemplate === 'classic') ? "font-family: Georgia, serif;" : "font-family: 'Inter', sans-serif;";
-  const primaryColor = (currentTemplate === 'modern') ? "#2563eb" : (currentTemplate === 'minimal' ? "#0f172a" : "#1e3a8a");
+  const fontFamily = (currentTemplate === 'classic') ? 'Georgia, serif' : "'Inter', sans-serif";
+  const primaryColor = (currentTemplate === 'modern') ? '#2563eb' : (currentTemplate === 'minimal' ? '#0f172a' : '#1e3a8a');
 
-  container.style = fontStyle;
-  container.innerHTML = `
-    <!-- Resume Header -->
-    <div style="text-align: center; border-bottom: 2px solid ${primaryColor}; padding-bottom: 1rem; margin-bottom: 1.25rem;">
-      <h1 style="font-size: 1.75rem; font-weight: 800; color: ${primaryColor}; text-transform: uppercase; margin-bottom: 0.35rem; letter-spacing: 0.05em;">
-        ${data.fullName || 'YOUR FULL NAME'}
-      </h1>
-      <div style="font-size: 0.85rem; color: #475569; display: flex; justify-content: center; flex-wrap: wrap; gap: 0.75rem;">
-        ${data.email ? `<span>✉ ${data.email}</span>` : ''}
-        ${data.phone ? `<span>📱 ${data.phone}</span>` : ''}
-        ${data.location ? `<span>📍 ${data.location}</span>` : ''}
-        ${data.linkedin ? `<span>🔗 ${data.linkedin}</span>` : ''}
-        ${data.github ? `<span>💻 ${data.github}</span>` : ''}
-      </div>
-    </div>
+  container.style.fontFamily = fontFamily;
+  clearContainerChildren(container);
 
-    <!-- Professional Summary -->
-    ${data.summary ? `
-      <div style="margin-bottom: 1.25rem;">
-        <h3 style="font-size: 0.95rem; font-weight: 700; color: ${primaryColor}; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 0.25rem; margin-bottom: 0.5rem; letter-spacing: 0.04em;">
-          Professional Summary
-        </h3>
-        <p style="font-size: 0.85rem; line-height: 1.6; color: #334155;">${data.summary}</p>
-      </div>
-    ` : ''}
+  // Resume Header
+  const header = document.createElement('div');
+  header.style.textAlign = 'center';
+  header.style.borderBottom = `2px solid ${primaryColor}`;
+  header.style.paddingBottom = '1rem';
+  header.style.marginBottom = '1.25rem';
 
-    <!-- Education -->
-    ${data.educationRaw ? `
-      <div style="margin-bottom: 1.25rem;">
-        <h3 style="font-size: 0.95rem; font-weight: 700; color: ${primaryColor}; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 0.25rem; margin-bottom: 0.5rem; letter-spacing: 0.04em;">
-          Education
-        </h3>
-        <div style="font-size: 0.85rem; line-height: 1.6; white-space: pre-line; color: #334155;">
-          ${data.educationRaw}
-        </div>
-      </div>
-    ` : ''}
+  const h1 = document.createElement('h1');
+  h1.style.fontSize = '1.75rem';
+  h1.style.fontWeight = '800';
+  h1.style.color = primaryColor;
+  h1.style.textTransform = 'uppercase';
+  h1.style.marginBottom = '0.35rem';
+  h1.style.letterSpacing = '0.05em';
+  h1.textContent = data.fullName || 'YOUR FULL NAME';
+  header.appendChild(h1);
 
-    <!-- Technical Skills -->
-    <div style="margin-bottom: 1.25rem;">
-      <h3 style="font-size: 0.95rem; font-weight: 700; color: ${primaryColor}; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 0.25rem; margin-bottom: 0.5rem; letter-spacing: 0.04em;">
-        Technical Skills
-      </h3>
-      <div style="font-size: 0.85rem; line-height: 1.6; color: #334155;">
-        ${data.skills.languages ? `<div><strong>Languages:</strong> ${data.skills.languages}</div>` : ''}
-        ${data.skills.frameworks ? `<div><strong>Frameworks & Libraries:</strong> ${data.skills.frameworks}</div>` : ''}
-        ${data.skills.databases ? `<div><strong>Databases:</strong> ${data.skills.databases}</div>` : ''}
-        ${data.skills.tools ? `<div><strong>Developer Tools:</strong> ${data.skills.tools}</div>` : ''}
-      </div>
-    </div>
+  const contactRow = document.createElement('div');
+  contactRow.style.fontSize = '0.85rem';
+  contactRow.style.color = '#475569';
+  contactRow.style.display = 'flex';
+  contactRow.style.justifyContent = 'center';
+  contactRow.style.flexWrap = 'wrap';
+  contactRow.style.gap = '0.75rem';
 
-    <!-- Projects -->
-    ${data.projectsRaw ? `
-      <div style="margin-bottom: 1.25rem;">
-        <h3 style="font-size: 0.95rem; font-weight: 700; color: ${primaryColor}; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 0.25rem; margin-bottom: 0.5rem; letter-spacing: 0.04em;">
-          Technical Projects
-        </h3>
-        <div style="font-size: 0.85rem; line-height: 1.6; white-space: pre-line; color: #334155;">
-          ${data.projectsRaw}
-        </div>
-      </div>
-    ` : ''}
+  [
+    data.email ? `✉ ${data.email}` : '',
+    data.phone ? `📱 ${data.phone}` : '',
+    data.location ? `📍 ${data.location}` : '',
+    data.linkedin ? `🔗 ${data.linkedin}` : '',
+    data.github ? `💻 ${data.github}` : ''
+  ].filter(Boolean).forEach((itemText) => {
+    const span = document.createElement('span');
+    span.textContent = itemText;
+    contactRow.appendChild(span);
+  });
 
-    <!-- Experience / Internships -->
-    ${data.experienceRaw ? `
-      <div style="margin-bottom: 1.25rem;">
-        <h3 style="font-size: 0.95rem; font-weight: 700; color: ${primaryColor}; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 0.25rem; margin-bottom: 0.5rem; letter-spacing: 0.04em;">
-          Work Experience & Internships
-        </h3>
-        <div style="font-size: 0.85rem; line-height: 1.6; white-space: pre-line; color: #334155;">
-          ${data.experienceRaw}
-        </div>
-      </div>
-    ` : ''}
+  header.appendChild(contactRow);
+  container.appendChild(header);
 
-    <!-- Certifications -->
-    ${data.certificationsRaw ? `
-      <div style="margin-bottom: 1.25rem;">
-        <h3 style="font-size: 0.95rem; font-weight: 700; color: ${primaryColor}; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 0.25rem; margin-bottom: 0.5rem; letter-spacing: 0.04em;">
-          Certifications & Licenses
-        </h3>
-        <div style="font-size: 0.85rem; line-height: 1.6; white-space: pre-line; color: #334155;">
-          ${data.certificationsRaw}
-        </div>
-      </div>
-    ` : ''}
+  // Professional Summary
+  if (data.summary) {
+    appendResumeSection(container, 'Professional Summary', primaryColor, data.summary, true);
+  }
 
-    <!-- Honors & Achievements -->
-    ${data.achievementsRaw ? `
-      <div style="margin-bottom: 1.25rem;">
-        <h3 style="font-size: 0.95rem; font-weight: 700; color: ${primaryColor}; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 0.25rem; margin-bottom: 0.5rem; letter-spacing: 0.04em;">
-          Honors & Extracurriculars
-        </h3>
-        <div style="font-size: 0.85rem; line-height: 1.6; white-space: pre-line; color: #334155;">
-          ${data.achievementsRaw}
-        </div>
-      </div>
-    ` : ''}
-  `;
+  // Education
+  if (data.educationRaw) {
+    appendResumeSection(container, 'Education', primaryColor, data.educationRaw, false);
+  }
+
+  // Technical Skills
+  const skillsSection = document.createElement('div');
+  skillsSection.style.marginBottom = '1.25rem';
+  const skillsH3 = document.createElement('h3');
+  skillsH3.style.fontSize = '0.95rem';
+  skillsH3.style.fontWeight = '700';
+  skillsH3.style.color = primaryColor;
+  skillsH3.style.textTransform = 'uppercase';
+  skillsH3.style.borderBottom = '1px solid #cbd5e1';
+  skillsH3.style.paddingBottom = '0.25rem';
+  skillsH3.style.marginBottom = '0.5rem';
+  skillsH3.style.letterSpacing = '0.04em';
+  skillsH3.textContent = 'Technical Skills';
+  skillsSection.appendChild(skillsH3);
+
+  const skillsBody = document.createElement('div');
+  skillsBody.style.fontSize = '0.85rem';
+  skillsBody.style.lineHeight = '1.6';
+  skillsBody.style.color = '#334155';
+  const skills = data.skills || {};
+  appendSkillRow(skillsBody, 'Languages', skills.languages);
+  appendSkillRow(skillsBody, 'Frameworks & Libraries', skills.frameworks);
+  appendSkillRow(skillsBody, 'Databases', skills.databases);
+  appendSkillRow(skillsBody, 'Developer Tools', skills.tools);
+  skillsSection.appendChild(skillsBody);
+  container.appendChild(skillsSection);
+
+  // Projects, Experience, Certifications, Achievements
+  if (data.projectsRaw) {
+    appendResumeSection(container, 'Technical Projects', primaryColor, data.projectsRaw, false);
+  }
+  if (data.experienceRaw) {
+    appendResumeSection(container, 'Work Experience & Internships', primaryColor, data.experienceRaw, false);
+  }
+  if (data.certificationsRaw) {
+    appendResumeSection(container, 'Certifications & Licenses', primaryColor, data.certificationsRaw, false);
+  }
+  if (data.achievementsRaw) {
+    appendResumeSection(container, 'Honors & Extracurriculars', primaryColor, data.achievementsRaw, false);
+  }
 }
 
 // ==========================================
@@ -375,18 +443,33 @@ function calculateAtsScore() {
   if (badgeEl) badgeEl.textContent = `${score} / 100`;
   if (barEl) barEl.style.width = `${score}%`;
 
-  // Render checklist
+  // Render checklist safely using DOM APIs
   const checkContainer = document.getElementById('atsChecklistItems');
   if (checkContainer) {
-    checkContainer.innerHTML = checklist.map(c => `
-      <div class="checklist-item ${c.pass ? 'pass' : 'fail'}">
-        <span>${c.pass ? '✅' : '❌'}</span>
-        <div>
-          <strong style="color: ${c.pass ? 'var(--text-main)' : 'var(--text-muted)'};">${c.title}</strong>
-          <div style="font-size: 0.75rem; color: var(--text-light);">${c.hint}</div>
-        </div>
-      </div>
-    `).join('');
+    clearContainerChildren(checkContainer);
+    checklist.forEach((c) => {
+      const item = document.createElement('div');
+      item.className = `checklist-item ${c.pass ? 'pass' : 'fail'}`;
+
+      const iconSpan = document.createElement('span');
+      iconSpan.textContent = c.pass ? '✅' : '❌';
+
+      const textWrap = document.createElement('div');
+      const titleEl = document.createElement('strong');
+      titleEl.style.color = c.pass ? 'var(--text-main)' : 'var(--text-muted)';
+      titleEl.textContent = c.title;
+
+      const hintEl = document.createElement('div');
+      hintEl.style.fontSize = '0.75rem';
+      hintEl.style.color = 'var(--text-light)';
+      hintEl.textContent = c.hint;
+
+      textWrap.appendChild(titleEl);
+      textWrap.appendChild(hintEl);
+      item.appendChild(iconSpan);
+      item.appendChild(textWrap);
+      checkContainer.appendChild(item);
+    });
   }
 
   return score;
@@ -394,9 +477,25 @@ function calculateAtsScore() {
 
 function saveResumeData(data) {
   const atsScore = calculateAtsScore();
-  setStoredData(STORAGE_KEYS.RESUME, { data, atsScore, updatedAt: new Date().toISOString() });
+  setStoredData(STORAGE_KEYS.RESUME, {
+    data,
+    atsScore,
+    template: currentTemplate,
+    updatedAt: new Date().toISOString()
+  });
 }
 
 function printResume() {
   window.print();
+}
+
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = {
+    renderResumeSheet,
+    calculateAtsScore,
+    getFormData,
+    populateForm,
+    loadSavedResume,
+    saveResumeData
+  };
 }

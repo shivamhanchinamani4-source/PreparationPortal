@@ -1,0 +1,137 @@
+# =============================================================================
+# PrepLaunch Self-Hosted Judge0 CE (v1.13.1) Docker Compose Stack
+# =============================================================================
+# Architecture:
+#   - server:  Judge0 API bound STRICTLY to 127.0.0.1:2358 (never 0.0.0.0)
+#   - workers: Isolated Judge0 background execution workers (isolate sandbox)
+#   - db:      Pinned PostgreSQL 16.2 (internal network only, persistent volume)
+#   - redis:   Pinned Redis 7.2.4 with password auth (internal only, persistent)
+#
+# Prerequisites:
+#   - Copy judge0.conf.example -> judge0.conf and fill random passwords/tokens
+#   - Docker Desktop for Windows with WSL 2 backend running
+# =============================================================================
+
+x-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+  db:
+    image: postgres:16.2
+    container_name: preplaunch_judge0_db
+    env_file:
+      - ./judge0.conf
+    volumes:
+      - judge0_postgres_data:/var/lib/postgresql/data/
+    networks:
+      - judge0_internal
+    mem_limit: 512m
+    cpus: 0.50
+    restart: unless-stopped
+    logging: *default-logging
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER:-judge0} -d $${POSTGRES_DB:-judge0}"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 15s
+
+  redis:
+    image: redis:7.2.4
+    container_name: preplaunch_judge0_redis
+    env_file:
+      - ./judge0.conf
+    command:
+      - bash
+      - -c
+      - docker-entrypoint.sh --appendonly yes --requirepass "$$REDIS_PASSWORD"
+    volumes:
+      - judge0_redis_data:/data
+    networks:
+      - judge0_internal
+    mem_limit: 256m
+    cpus: 0.50
+    restart: unless-stopped
+    logging: *default-logging
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli --no-auth-warning -a \"$$REDIS_PASSWORD\" ping | grep -q PONG"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 10s
+
+  server:
+    image: preplaunch-judge0-ce:1.13.1-cgv2
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: preplaunch_judge0_server
+    command: ["/usr/local/bin/start-cgv2.sh", "/api/scripts/server"]
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    env_file:
+      - ./judge0.conf
+    volumes:
+      - ./judge0.conf:/judge0.conf:ro
+    ports:
+      # CRITICAL: Bind strictly to loopback 127.0.0.1 so Judge0 is reachable ONLY by local Node backend
+      - "127.0.0.1:2358:2358"
+    privileged: true
+    networks:
+      - judge0_internal
+    mem_limit: 1024m
+    cpus: 1.00
+    restart: unless-stopped
+    logging: *default-logging
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "ruby -rnet/http -e 'uri=URI(\"http://127.0.0.1:2358/about\"); req=Net::HTTP::Get.new(uri); tok=ENV[\"AUTHN_TOKEN\"].to_s; req[ENV[\"AUTHN_HEADER\"] || \"X-Auth-Token\"]=tok unless tok.empty?; res=Net::HTTP.start(uri.host, uri.port){|h| h.request(req)}; exit(res.is_a?(Net::HTTPSuccess) ? 0 : 1)'"
+        ]
+      interval: 15s
+      timeout: 5s
+      retries: 8
+      start_period: 30s
+
+  workers:
+    image: preplaunch-judge0-ce:1.13.1-cgv2
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: preplaunch_judge0_workers
+    command: ["/usr/local/bin/start-cgv2.sh", "/api/scripts/workers"]
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      server:
+        condition: service_healthy
+    env_file:
+      - ./judge0.conf
+    volumes:
+      - ./judge0.conf:/judge0.conf:ro
+    privileged: true
+    networks:
+      - judge0_internal
+    mem_limit: 1536m
+    cpus: 2.00
+    restart: unless-stopped
+    logging: *default-logging
+
+volumes:
+  judge0_postgres_data:
+    driver: local
+  judge0_redis_data:
+    driver: local
+
+networks:
+  judge0_internal:
+    driver: bridge

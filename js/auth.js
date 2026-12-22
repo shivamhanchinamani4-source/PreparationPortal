@@ -9,6 +9,22 @@
  * - Strict security: Passwords are never stored in localStorage or logged to console
  */
 
+const SUPPORTED_BRANCHES = [
+  'CSE',
+  'ISE',
+  'ECE',
+  'EEE',
+  'Mechanical',
+  'Civil',
+  'AI & ML',
+  'AI & DS',
+  'Chemical',
+  'Biotechnology',
+  'Automobile',
+  'Aerospace',
+  'Robotics & Automation'
+];
+
 /**
  * Handle student registration submission
  */
@@ -20,7 +36,7 @@ async function handleRegister(e) {
   const passwordInput = document.getElementById('regPassword');
   const collegeInput = document.getElementById('regCollege');
   const branchInput = document.getElementById('regBranch');
-  const gradYearInput = document.getElementById('regGradYear');
+  const semesterInput = document.getElementById('regSemester');
   const submitBtn = e.target.querySelector('button[type="submit"]');
 
   const name = nameInput ? nameInput.value.trim() : '';
@@ -28,9 +44,9 @@ async function handleRegister(e) {
   const password = passwordInput ? passwordInput.value : '';
   const college = collegeInput ? collegeInput.value.trim() : '';
   const branch = branchInput ? branchInput.value : '';
-  const gradYear = gradYearInput ? gradYearInput.value : '';
+  const semesterRaw = semesterInput ? semesterInput.value.trim() : '';
 
-  if (!name || !email || !password || !college || !branch || !gradYear) {
+  if (!name || !email || !password || !college || !branch || !semesterRaw) {
     showToast('Please fill in all mandatory fields', 'error');
     return;
   }
@@ -40,17 +56,17 @@ async function handleRegister(e) {
     return;
   }
 
-  // Branch mapping to standard backend supported branch code
-  const branchCodeMap = {
-    'Computer Science & Engineering': 'CSE',
-    'Information Technology': 'ISE',
-    'Electronics & Communication': 'ECE',
-    'Electrical & Electronics': 'EEE',
-    'Mechanical Engineering': 'Mechanical',
-    'Civil Engineering': 'Civil',
-    'MCA / Other': 'CSE'
-  };
-  const normalizedBranch = branchCodeMap[branch] || 'CSE';
+  if (!SUPPORTED_BRANCHES.includes(branch)) {
+    showToast('Please select a valid engineering branch', 'error');
+    return;
+  }
+
+  if (!/^[1-8]$/.test(semesterRaw)) {
+    showToast('Please select a valid semester (1–8)', 'error');
+    return;
+  }
+
+  const semester = Number.parseInt(semesterRaw, 10);
 
   const originalBtnText = submitBtn ? submitBtn.innerHTML : 'Complete Registration &rarr;';
   if (submitBtn) {
@@ -59,37 +75,29 @@ async function handleRegister(e) {
   }
 
   try {
-    // 1. Register student in backend database
+    // 1. Register student in backend database with validated branch, semester, and college
     const regRes = await window.api.post('/auth/register', {
       name,
       email,
-      password
+      password,
+      branch,
+      semester,
+      college
     });
 
     if (!regRes || !regRes.token) {
       throw new Error(regRes?.message || 'Registration failed to return an authentication token');
     }
 
-    // 2. Save token and basic user details in session
+    // 2. Save token and sanitized student user profile returned by backend
     const studentUser = {
       ...regRes.user,
-      college,
-      branch: normalizedBranch,
-      gradYear
+      branch: regRes.user?.branch ?? branch,
+      semester: regRes.user?.semester ?? semester,
+      college: regRes.user?.college ?? college
     };
 
     window.api.setSession(regRes.token, studentUser);
-
-    // 3. Attempt to initialize student profile metadata on the server (non-blocking)
-    try {
-      await window.api.put('/student/profile', {
-        branch: normalizedBranch,
-        college,
-        semester: 6
-      });
-    } catch (profileErr) {
-      // Non-fatal if profile update encounters minor error
-    }
 
     showToast('Registration successful! Redirecting to Dashboard...', 'success');
 
@@ -171,18 +179,5 @@ async function handleLogin(e) {
       submitBtn.innerHTML = originalBtnText;
     }
     showToast(err.message || 'Invalid email or password', 'error');
-  }
-}
-
-/**
- * 1-Click Demo Account helper for quick testing
- */
-function fillDemoAccount() {
-  const emailField = document.getElementById('loginEmail');
-  const passwordField = document.getElementById('loginPassword');
-  if (emailField && passwordField) {
-    emailField.value = 'rahul@student.edu';
-    passwordField.value = 'password123';
-    showToast('Demo credentials inserted. Click Sign In!', 'info');
   }
 }

@@ -119,9 +119,7 @@ async function loadCodingProblems() {
   } catch (err) {
     console.error('Error fetching coding problems:', err.message);
 
-    const errorMessage = err.isNetworkError
-      ? 'Unable to connect to the backend server. Please verify that the API server is running on http://localhost:5000.'
-      : (err.message || 'Server error while loading coding problems');
+    const errorMessage = err.message || 'Server error while loading coding problems';
 
     container.innerHTML = `
       <div class="card" style="padding: 2.5rem 1.5rem; text-align: center; border-left: 4px solid var(--danger);">
@@ -130,7 +128,7 @@ async function loadCodingProblems() {
           Problem Explorer Unavailable
         </h3>
         <p style="color: var(--text-muted); max-width: 520px; margin: 0 auto 1.5rem; font-size: 0.95rem; line-height: 1.6;">
-          ${errorMessage}
+          ${escapeHtml(errorMessage)}
         </p>
         <button class="btn btn-primary" onclick="loadCodingProblems()" style="display: inline-flex; align-items: center; gap: 0.4rem;">
           <span>🔄</span> <span>Retry Connection</span>
@@ -423,9 +421,7 @@ async function fetchAndRenderProblem(problemId) {
   } catch (err) {
     console.error('Error loading problem in workspace:', err.message);
 
-    const errorMessage = err.isNetworkError
-      ? 'Unable to connect to the backend server. Please verify that the API server is running on http://localhost:5000.'
-      : (err.message || 'Error loading problem details');
+    const errorMessage = err.message || 'Error loading problem details';
 
     contentEl.innerHTML = `
       <div class="card" style="padding: 2.5rem 1.5rem; text-align: center; border-left: 4px solid var(--danger);">
@@ -434,14 +430,18 @@ async function fetchAndRenderProblem(problemId) {
           Could Not Load Problem
         </h3>
         <p style="color: var(--text-muted); max-width: 480px; margin: 0 auto 1.5rem; font-size: 0.95rem; line-height: 1.6;">
-          ${errorMessage}
+          ${escapeHtml(errorMessage)}
         </p>
         <div style="display: flex; justify-content: center; gap: 0.75rem;">
           <button class="btn btn-secondary" onclick="exitWorkspace()">Back to Problems</button>
-          <button class="btn btn-primary" onclick="fetchAndRenderProblem('${problemId}')">Retry</button>
+          <button class="btn btn-primary" id="btnRetryProblemFetch">Retry</button>
         </div>
       </div>
     `;
+    const retryProblemBtn = document.getElementById('btnRetryProblemFetch');
+    if (retryProblemBtn) {
+      retryProblemBtn.addEventListener('click', () => fetchAndRenderProblem(problemId));
+    }
   }
 }
 
@@ -482,14 +482,14 @@ function renderWorkspace(problem) {
         <strong style="font-size: 0.85rem; color: var(--primary); display: block; margin-bottom: 0.5rem;">
           Sample Case ${idx + 1}
         </strong>
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; font-size: 0.825rem; font-family: var(--font-mono); margin-bottom: 0.5rem;">
-          <div>
+        <div class="sample-case-io-grid" style="font-size: 0.825rem; font-family: var(--font-mono); margin-bottom: 0.5rem;">
+          <div style="min-width: 0;">
             <span style="color: var(--text-muted); font-family: var(--font-sans); display: block; margin-bottom: 0.2rem; font-size: 0.75rem; font-weight: 600;">Input:</span>
-            <pre style="background: var(--bg-card); padding: 0.5rem; border-radius: 4px; border: 1px solid var(--border-color); margin: 0; white-space: pre-wrap;">${escapeHtml(tc.input)}</pre>
+            <pre style="background: var(--bg-card); padding: 0.5rem; border-radius: 4px; border: 1px solid var(--border-color); margin: 0; white-space: pre-wrap; overflow-x: auto; max-width: 100%;">${escapeHtml(tc.input)}</pre>
           </div>
-          <div>
+          <div style="min-width: 0;">
             <span style="color: var(--text-muted); font-family: var(--font-sans); display: block; margin-bottom: 0.2rem; font-size: 0.75rem; font-weight: 600;">Expected Output:</span>
-            <pre style="background: var(--bg-card); padding: 0.5rem; border-radius: 4px; border: 1px solid var(--border-color); margin: 0; white-space: pre-wrap;">${escapeHtml(tc.output)}</pre>
+            <pre style="background: var(--bg-card); padding: 0.5rem; border-radius: 4px; border: 1px solid var(--border-color); margin: 0; white-space: pre-wrap; overflow-x: auto; max-width: 100%;">${escapeHtml(tc.output)}</pre>
           </div>
         </div>
         ${tc.explanation ? `<p style="font-size: 0.8rem; color: var(--text-muted); margin: 0; font-family: var(--font-sans);"><strong>Explanation:</strong> ${escapeHtml(tc.explanation)}</p>` : ''}
@@ -836,7 +836,7 @@ function renderRunResults(res) {
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
           <strong style="color: var(--text-main);">Case ${r.caseIndex}:</strong>
           <span class="badge ${r.passed ? 'badge-success' : 'badge-danger'}" style="font-size: 0.75rem;">
-            ${r.passed ? '✓ Passed' : `✕ ${r.status}`}
+            ${r.passed ? '✓ Passed' : `✕ ${escapeHtml(r.status || 'Failed')}`}
           </span>
         </div>
         <div style="font-family: var(--font-mono); font-size: 0.8rem; line-height: 1.5;">
@@ -853,7 +853,7 @@ function renderRunResults(res) {
   outputPanel.innerHTML = `
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border-color); flex-wrap: wrap; gap: 0.5rem;">
       <div style="display: flex; align-items: center; gap: 0.5rem;">
-        <span class="badge ${badgeClass}" style="font-size: 0.85rem; padding: 0.25rem 0.6rem;">${res.status}</span>
+        <span class="badge ${badgeClass}" style="font-size: 0.85rem; padding: 0.25rem 0.6rem;">${escapeHtml(res.status || 'Evaluated')}</span>
         <span style="font-size: 0.85rem; font-weight: 600; color: var(--text-main);">
           ${res.passedSamples} / ${res.totalSamples} Sample Cases Passed
         </span>
@@ -880,10 +880,10 @@ function renderSubmitResults(res) {
   outputPanel.innerHTML = `
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border-color); flex-wrap: wrap; gap: 0.5rem;">
       <span class="badge ${badgeClass}" style="font-size: 1rem; padding: 0.35rem 0.8rem;">
-        ${sub.status || 'Evaluated'}
+        ${escapeHtml(sub.status || 'Evaluated')}
       </span>
       <span style="font-size: 0.8rem; color: var(--text-muted);">
-        Language: <strong>${(sub.language || currentWorkspaceLang).toUpperCase()}</strong> • Time: <strong>${sub.executionTimeMs || 0} ms</strong>
+        Language: <strong>${escapeHtml((sub.language || currentWorkspaceLang).toUpperCase())}</strong> • Time: <strong>${sub.executionTimeMs || 0} ms</strong>
       </span>
     </div>
 
@@ -904,7 +904,7 @@ function renderSubmitResults(res) {
     ` : ''}
 
     <div style="font-size: 0.75rem; color: var(--text-light); text-align: right; margin-top: 0.5rem;">
-      Submission ID: <code>${sub.id || ''}</code>
+      Submission ID: <code>${escapeHtml(String(sub.id || ''))}</code>
     </div>
   `;
 }

@@ -11,18 +11,20 @@
  * - Sessions are securely saved via window.api.setSession().
  */
 
-document.addEventListener('DOMContentLoaded', () => {
-  // If an administrator is already logged in, redirect straight to admin dashboard
-  const currentUser = window.api ? window.api.getUser() : null;
-  const token = window.api ? window.api.getToken() : null;
+if (typeof document !== 'undefined' && typeof document.addEventListener === 'function') {
+  document.addEventListener('DOMContentLoaded', () => {
+    // If an administrator is already logged in, redirect straight to admin dashboard
+    const currentUser = window.api ? window.api.getUser() : null;
+    const token = window.api ? window.api.getToken() : null;
 
-  if (token && currentUser) {
-    if (currentUser.role === 'admin') {
-      window.location.replace('admin-dashboard.html');
-      return;
+    if (token && currentUser) {
+      if (currentUser.role === 'admin') {
+        window.location.replace('admin-dashboard.html');
+        return;
+      }
     }
-  }
-});
+  });
+}
 
 /**
  * Handle administrative authentication
@@ -41,7 +43,7 @@ async function handleAdminLogin(e) {
   if (alertBox) {
     alertBox.style.display = 'none';
     alertBox.className = 'alert';
-    alertBox.innerHTML = '';
+    alertBox.textContent = '';
   }
 
   if (!email || !password) {
@@ -111,14 +113,34 @@ async function handleAdminLogin(e) {
  */
 function showAdminAlert(message, type = 'error') {
   const alertBox = document.getElementById('adminLoginAlert');
+  const allowedTypes = ['error', 'info', 'success', 'warning'];
+  const safeType = allowedTypes.includes(type) ? type : 'error';
+
   if (!alertBox) {
     if (typeof showToast === 'function') {
-      showToast(message, type);
+      showToast(message, safeType);
     }
     return;
   }
 
-  alertBox.className = `alert alert-${type}`;
+  alertBox.className = `alert alert-${safeType}`;
   alertBox.style.display = 'block';
-  alertBox.innerHTML = `<strong>${type === 'error' ? '❌ Access Denied:' : 'ℹ️ Notice:'}</strong> ${message}`;
+
+  if (typeof alertBox.replaceChildren === 'function') {
+    alertBox.replaceChildren();
+  } else {
+    alertBox.textContent = '';
+  }
+
+  const label = document.createElement('strong');
+  label.textContent = safeType === 'error' ? '❌ Access Denied:' : 'ℹ️ Notice:';
+  alertBox.appendChild(label);
+  alertBox.appendChild(document.createTextNode(` ${String(message ?? '')}`));
+}
+
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = {
+    showAdminAlert,
+    handleAdminLogin
+  };
 }

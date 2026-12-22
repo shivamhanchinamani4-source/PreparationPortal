@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Student Registration | PrepLaunch Portal</title>
+  <title>Student Registration | Student Placement Preparation Portal</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-size='28' font-weight='800' fill='white'%3ESP%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,8 +16,8 @@
   <nav class="navbar">
     <div class="container nav-container">
       <a href="index.html" class="nav-brand">
-        <div class="brand-icon">P</div>
-        <div>Prep<span>Launch</span></div>
+        <div class="brand-icon">SP</div>
+        <div>Student <span>Placement Portal</span></div>
       </a>
       <div class="nav-auth" id="navAuth">
         <a href="login.html" class="btn btn-sm btn-outline">Login</a>
@@ -27,9 +28,9 @@
   <main style="flex: 1; display: flex; align-items: center; justify-content: center; padding: 3rem 1.25rem;">
     <div class="card" style="max-width: 520px; width: 100%; box-shadow: var(--shadow-lg);">
       <div style="text-align: center; margin-bottom: 2rem;">
-        <div class="brand-icon" style="width: 3rem; height: 3rem; margin: 0 auto 1rem; font-size: 1.35rem;">P</div>
+        <div class="brand-icon" style="width: 3rem; height: 3rem; margin: 0 auto 1rem; font-size: 1.15rem;">SP</div>
         <h2 style="font-size: 1.65rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.35rem;">Create Student Profile</h2>
-        <p style="font-size: 0.875rem; color: var(--text-muted);">Join thousands of engineering students preparing for placements</p>
+        <p style="font-size: 0.875rem; color: var(--text-muted);">Join the Student Placement Preparation Portal to prepare for campus placements</p>
       </div>
 
       <form id="registerForm" onsubmit="handleRegister(event)">
@@ -56,25 +57,36 @@
 
         <div class="form-row">
           <div class="form-group">
-            <label class="form-label" for="regBranch">Engineering Discipline</label>
+            <label class="form-label" for="regBranch">Engineering Branch</label>
             <select id="regBranch" class="form-control" required>
-              <option value="Computer Science & Engineering">Computer Science & Engineering (CSE)</option>
-              <option value="Information Technology">Information Technology (IT)</option>
-              <option value="Electronics & Communication">Electronics & Communication (ECE)</option>
-              <option value="Electrical & Electronics">Electrical & Electronics (EEE)</option>
-              <option value="Mechanical Engineering">Mechanical Engineering</option>
-              <option value="Civil Engineering">Civil Engineering</option>
-              <option value="MCA / Other">MCA / Other Tech</option>
+              <option value="" selected disabled>-- Select Engineering Branch --</option>
+              <option value="CSE">Computer Science &amp; Engineering (CSE)</option>
+              <option value="ISE">Information Science &amp; Engineering (ISE)</option>
+              <option value="ECE">Electronics &amp; Communication Engineering (ECE)</option>
+              <option value="EEE">Electrical &amp; Electronics Engineering (EEE)</option>
+              <option value="Mechanical">Mechanical Engineering (Mechanical)</option>
+              <option value="Civil">Civil Engineering (Civil)</option>
+              <option value="AI &amp; ML">Artificial Intelligence &amp; Machine Learning (AI &amp; ML)</option>
+              <option value="AI &amp; DS">Artificial Intelligence &amp; Data Science (AI &amp; DS)</option>
+              <option value="Chemical">Chemical Engineering (Chemical)</option>
+              <option value="Biotechnology">Biotechnology (Biotechnology)</option>
+              <option value="Automobile">Automobile Engineering (Automobile)</option>
+              <option value="Aerospace">Aerospace Engineering (Aerospace)</option>
+              <option value="Robotics &amp; Automation">Robotics &amp; Automation (Robotics &amp; Automation)</option>
             </select>
           </div>
 
           <div class="form-group">
-            <label class="form-label" for="regGradYear">Graduation Year</label>
-            <select id="regGradYear" class="form-control" required>
-              <option value="2025">2025</option>
-              <option value="2026" selected>2026</option>
-              <option value="2027">2027</option>
-              <option value="2028">2028</option>
+            <label class="form-label" for="regSemester">Current Semester</label>
+            <select id="regSemester" class="form-control" required>
+              <option value="1">Semester 1</option>
+              <option value="2">Semester 2</option>
+              <option value="3">Semester 3</option>
+              <option value="4">Semester 4</option>
+              <option value="5">Semester 5</option>
+              <option value="6" selected>Semester 6</option>
+              <option value="7">Semester 7</option>
+              <option value="8">Semester 8</option>
             </select>
           </div>
         </div>
@@ -92,10 +104,11 @@
 
   <footer class="footer" style="padding: 1.5rem 0;">
     <div class="container" style="text-align: center; font-size: 0.825rem; color: var(--text-light);">
-      &copy; 2026 PrepLaunch Portal. Designed for Computer Science & Engineering Students.
+      &copy; 2026 Student Placement Preparation Portal. Designed for Computer Science & Engineering Students.
     </div>
   </footer>
 
+  <script src="js/config.js"></script>
   <script src="js/api.js"></script>
   <script src="js/main.js"></script>
   <script src="js/auth.js"></script>

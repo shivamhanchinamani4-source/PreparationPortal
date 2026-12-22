@@ -3,6 +3,22 @@ const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const User = require('../models/User');
 
+const SUPPORTED_BRANCHES = User.SUPPORTED_BRANCHES || [
+  'CSE',
+  'ISE',
+  'ECE',
+  'EEE',
+  'Mechanical',
+  'Civil',
+  'AI & ML',
+  'AI & DS',
+  'Chemical',
+  'Biotechnology',
+  'Automobile',
+  'Aerospace',
+  'Robotics & Automation'
+];
+
 /**
  * Helper to generate JWT token using JWT_SECRET from .env
  */
@@ -21,6 +37,10 @@ const isDatabaseConnected = () => {
   return mongoose.connection.readyState === 1;
 };
 
+const isPlainObject = (value) => {
+  return Boolean(value) && typeof value === 'object' && !Array.isArray(value);
+};
+
 /**
  * @desc    Register a new student
  * @route   POST /api/auth/register
@@ -31,23 +51,51 @@ const register = async (req, res) => {
   if (!isDatabaseConnected()) {
     return res.status(503).json({
       success: false,
-      message: 'Database service is currently unavailable. Please check your MongoDB connection in backend/.env'
+      message: 'Database service is currently unavailable. Please try again shortly.'
     });
   }
 
   try {
-    const { name, email, password } = req.body;
+    if (!isPlainObject(req.body)) {
+      return res.status(400).json({
+        success: false,
+        message: 'Invalid request payload format'
+      });
+    }
 
-    // Validate presence of required fields
-    if (!name || !email || !password) {
+    const { name, email, password, branch, semester, college } = req.body;
+
+    // Validate presence and strict string types before trimming (prevents NoSQL/operator object injection)
+    if (typeof name !== 'string' || typeof email !== 'string' || typeof password !== 'string') {
+      return res.status(400).json({
+        success: false,
+        message: 'Please provide valid text values for full name, email, and password'
+      });
+    }
+
+    const trimmedName = name.trim();
+    const cleanEmail = email.trim().toLowerCase();
+
+    if (!trimmedName || !cleanEmail || !password) {
       return res.status(400).json({
         success: false,
         message: 'Please provide full name, email, and password'
       });
     }
 
-    const trimmedName = name.trim();
-    const cleanEmail = email.trim().toLowerCase();
+    if (trimmedName.length > 100) {
+      return res.status(400).json({
+        success: false,
+        message: 'Full name cannot exceed 100 characters'
+      });
+    }
+
+    if (cleanEmail.length > 254) {
+      return res.status(400).json({
+        success: false,
+        message: 'Email address cannot exceed 254 characters'
+      });
+    }
 
     // Validate email format
     const emailRegex = /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,})+$/;
@@ -58,12 +106,58 @@ const register = async (req, res) => {
       });
     }
 
-    // Validate password length
-    if (password.length < 6) {
+    // Validate password length bounds
+    if (password.length < 6 || password.length > 128) {
       return res.status(400).json({
         success: false,
-        message: 'Password must be at least 6 characters long'
+        message: 'Password must be between 6 and 128 characters long'
       });
+    }
+
+    // Validate optional branch if provided (never silently default unknown branch to CSE)
+    let validatedBranch = null;
+    if (branch !== undefined && branch !== null && branch !== '') {
+      if (typeof branch !== 'string' || !SUPPORTED_BRANCHES.includes(branch)) {
+        return res.status(400).json({
+          success: false,
+          message: `Invalid engineering branch. Supported branches are: ${SUPPORTED_BRANCHES.join(', ')}`
+        });
+      }
+      validatedBranch = branch;
+    }
+
+    // Validate optional semester (1-8 integer or integer string '1'-'8')
+    let validatedSemester = null;
+    if (semester !== undefined && semester !== null && semester !== '') {
+      if (typeof semester === 'number' && Number.isInteger(semester) && semester >= 1 && semester <= 8) {
+        validatedSemester = semester;
+      } else if (typeof semester === 'string' && /^[1-8]$/.test(semester.trim())) {
+        validatedSemester = Number.parseInt(semester.trim(), 10);
+      } else {
+        return res.status(400).json({
+          success: false,
+          message: 'Current semester must be an integer between 1 and 8'
+        });
+      }
+    }
+
+    // Validate optional college string
+    let validatedCollege = null;
+    if (college !== undefined && college !== null && college !== '') {
+      if (typeof college !== 'string' || college.trim().length === 0) {
+        return res.status(400).json({
+          success: false,
+          message: 'College name must be a valid, non-empty string'
+        });
+      }
+      const trimmedCollege = college.trim();
+      if (trimmedCollege.length > 150) {
+        return res.status(400).json({
+          success: false,
+          message: 'College name cannot exceed 150 characters'
+        });
+      }
+      validatedCollege = trimmedCollege;
     }
 
     // Check for existing user with identical email
@@ -84,6 +178,9 @@ const register = async (req, res) => {
       name: trimmedName,
       email: cleanEmail,
       password: hashedPassword,
+      branch: validatedBranch,
+      semester: validatedSemester,
+      college: validatedCollege,
       role: 'student'
     });
 
@@ -99,15 +196,18 @@ const register = async (req, res) => {
         id: user._id,
         name: user.name,
         email: user.email,
+        branch: user.branch ?? null,
+        semester: user.semester ?? null,
+        college: user.college ?? null,
         role: user.role || 'student',
         createdAt: user.createdAt
       }
     });
   } catch (error) {
-    console.error('Registration error:', error.message);
+    console.error('Registration error:', error?.name || 'UnexpectedError');
     return res.status(500).json({
       success: false,
-      message: error.message || 'Server error during student registration'
+      message: 'Server error during student registration'
     });
   }
 };
@@ -122,22 +222,37 @@ const login = async (req, res) => {
   if (!isDatabaseConnected()) {
     return res.status(503).json({
       success: false,
-      message: 'Database service is currently unavailable. Please check your MongoDB connection in backend/.env'
+      message: 'Database service is currently unavailable. Please try again shortly.'
     });
   }
 
   try {
-    const { email, password } = req.body;
-
-    // Validate input fields
-    if (!email || !password) {
+    if (!isPlainObject(req.body)) {
       return res.status(400).json({
         success: false,
-        message: 'Please provide both email and password'
+        message: 'Invalid request payload format'
+      });
+    }
+
+    const { email, password } = req.body;
+
+    // Validate input presence and strict string types (prevents NoSQL/operator object injection)
+    if (typeof email !== 'string' || typeof password !== 'string') {
+      return res.status(400).json({
+        success: false,
+        message: 'Please provide valid string email and password values'
       });
     }
 
     const cleanEmail = email.trim().toLowerCase();
+    const emailRegex = /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,})+$/;
+
+    if (!cleanEmail || !password || cleanEmail.length > 254 || password.length > 128 || !emailRegex.test(cleanEmail)) {
+      return res.status(400).json({
+        success: false,
+        message: 'Please provide a valid email and password'
+      });
+    }
 
     // Query user and explicitly include password for validation
     const user = await User.findOne({ email: cleanEmail }).select('+password');
@@ -170,15 +285,18 @@ const login = async (req, res) => {
         id: user._id,
         name: user.name,
         email: user.email,
+        branch: user.branch ?? null,
+        semester: user.semester ?? null,
+        college: user.college ?? null,
         role: user.role || 'student',
         createdAt: user.createdAt
       }
     });
   } catch (error) {
-    console.error('Login error:', error.message);
+    console.error('Login error:', error?.name || 'UnexpectedError');
     return res.status(500).json({
       success: false,
-      message: error.message || 'Server error during login'
+      message: 'Server error during login'
     });
   }
 };

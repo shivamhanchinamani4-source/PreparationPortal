@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Student Dashboard | PrepLaunch Portal</title>
+  <title>Student Dashboard | Student Placement Preparation Portal</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-size='28' font-weight='800' fill='white'%3ESP%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,8 +16,8 @@
   <nav class="navbar">
     <div class="container nav-container">
       <a href="index.html" class="nav-brand">
-        <div class="brand-icon">P</div>
-        <div>Prep<span>Launch</span></div>
+        <div class="brand-icon">SP</div>
+        <div>Student <span>Placement Portal</span></div>
       </a>
 
       <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">☰</button>
@@ -47,7 +48,7 @@
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
           <div>
             <div style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: #93c5fd; font-weight: 700; margin-bottom: 0.25rem;">
-              Placement Command Center
+              Student Placement Preparation Portal — Command Center
             </div>
             <h1 style="font-size: 2rem; font-weight: 800; margin-bottom: 0.25rem;">
               Welcome back, <span id="dashStudentName">Student</span>! 👋
@@ -56,8 +57,11 @@
               Computer Science & Engineering • Batch of 2026
             </p>
           </div>
-          <div style="display: flex; gap: 0.75rem;">
+          <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
             <a href="aptitude.html" class="btn btn-success" style="padding: 0.65rem 1.25rem;">⚡ Start Aptitude Test</a>
+            <a href="#profileSection" class="btn btn-secondary" onclick="focusProfileEditor(event)" style="background: rgba(255,255,255,0.15); color: white; border-color: rgba(255,255,255,0.3);">
+              👤 Edit Profile
+            </a>
             <a href="resume.html" class="btn btn-secondary" style="background: rgba(255,255,255,0.15); color: white; border-color: rgba(255,255,255,0.3);">
               📄 Edit Resume
             </a>
@@ -86,8 +90,8 @@
             <div class="feature-icon-wrapper icon-emerald" style="width: 2rem; height: 2rem; font-size: 1rem;">💻</div>
           </div>
           <div style="font-size: 1.85rem; font-weight: 800; color: var(--text-main);" id="statCodingSolved">0</div>
-          <div style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.35rem;">
-            Across 7 Core Subjects
+          <div style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.35rem;" id="statCodingSolvedSub">
+            Across 8 Coding Problems
           </div>
         </div>
 
@@ -127,14 +131,14 @@
             Weighted score based on Aptitude, Coding, Interview, and Resume ATS health
           </p>
 
-          <div class="score-circle" id="overallScoreCircle" style="--score-pct: 45;">
+          <div class="score-circle" id="overallScoreCircle" style="--score-pct: 0;">
             <div class="score-circle-inner">
-              <span class="score-val" id="overallScoreText">45%</span>
+              <span class="score-val" id="overallScoreText">0%</span>
               <span class="score-sub">Readiness</span>
             </div>
           </div>
 
-          <div style="display: flex; justify-content: center; gap: 1.25rem; font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem;">
+          <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 0.4rem 0.9rem; font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem;">
             <span>Aptitude: 30%</span> • <span>Coding: 30%</span> • <span>Interview: 20%</span> • <span>Resume: 20%</span>
           </div>
         </div>
@@ -156,6 +160,76 @@
           </div>
         </div>
       </div>
+
+      <!-- Student Profile Management Section -->
+      <section class="card" id="profileSection" style="margin-bottom: 2rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.75rem;">
+          <div>
+            <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.2rem;">
+              <div class="feature-icon-wrapper icon-blue" style="width: 1.75rem; height: 1.75rem; font-size: 0.9rem;">👤</div>
+              <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-main); margin: 0;">
+                Student Profile &amp; Engineering Branch
+              </h3>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">
+              Keep your academic branch, semester, and college up to date for personalized Technical assessments
+            </p>
+          </div>
+          <span class="badge badge-primary" id="profileBranchSummaryBadge">Branch: Not Set</span>
+        </div>
+
+        <div id="profileGuestState" style="display: none; text-align: center; padding: 1.5rem; background: var(--bg-subtle); border-radius: var(--radius-md);">
+          <p style="color: var(--text-muted); font-size: 0.875rem; margin: 0 0 0.75rem 0;">
+            Sign in with your student account to view and update your engineering branch, semester, and college profile.
+          </p>
+          <a href="login.html" class="btn btn-sm btn-primary">Sign In to Manage Profile</a>
+        </div>
+
+        <form id="studentProfileForm" onsubmit="handleProfileUpdate(event)" style="display: none;">
+          <div id="profileFormAlert" class="alert" style="display: none; margin-bottom: 1rem;"></div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="profileName">Full Name</label>
+              <input type="text" id="profileName" class="form-control" maxlength="100" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="profileCollege">College / University Name</label>
+              <input type="text" id="profileCollege" class="form-control" maxlength="150" placeholder="Enter your college or university" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="profileBranch">Engineering Branch</label>
+              <select id="profileBranch" class="form-control" required>
+                <option value="" disabled selected>-- Select Engineering Branch --</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="profileSemester">Current Semester (1–8)</label>
+              <select id="profileSemester" class="form-control" required>
+                <option value="" disabled selected>-- Select Semester --</option>
+                <option value="1">Semester 1</option>
+                <option value="2">Semester 2</option>
+                <option value="3">Semester 3</option>
+                <option value="4">Semester 4</option>
+                <option value="5">Semester 5</option>
+                <option value="6">Semester 6</option>
+                <option value="7">Semester 7</option>
+                <option value="8">Semester 8</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.5rem;">
+            <span style="font-size: 0.8rem; color: var(--text-muted);" id="profileEmailReadonly"></span>
+            <button type="submit" class="btn btn-primary" id="saveProfileBtn">
+              💾 Save Profile Changes
+            </button>
+          </div>
+        </form>
+      </section>
 
       <!-- Aptitude Preparation Summary Section -->
       <div class="card" style="margin-bottom: 2rem;">
@@ -225,7 +299,7 @@
 
       <!-- Recent Test Activity -->
       <div class="card" style="margin-bottom: 2rem;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.25rem;">
           <div>
             <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.2rem;">
               🕒 Recent Test Activities
@@ -293,10 +367,11 @@
 
   <footer class="footer">
     <div class="container" style="text-align: center; font-size: 0.825rem; color: var(--text-light);">
-      &copy; 2026 PrepLaunch Portal. Designed for Computer Science & Engineering Students.
+      &copy; 2026 Student Placement Preparation Portal. Designed for Computer Science & Engineering Students.
     </div>
   </footer>
 
+  <script src="js/config.js"></script>
   <script src="js/api.js"></script>
   <script src="js/main.js"></script>
   <script src="js/dashboard.js"></script>

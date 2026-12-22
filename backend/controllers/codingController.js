@@ -13,6 +13,20 @@ const isDatabaseConnected = () => {
 };
 
 /**
+ * Validates optional custom stdin payload type and byte-size cap (64 KB)
+ */
+const validateStdinPayload = (stdin) => {
+  if (stdin === undefined || stdin === null) return null;
+  if (typeof stdin !== 'string') {
+    return 'Standard input (stdin) must be a string';
+  }
+  if (Buffer.byteLength(stdin, 'utf8') > judge0Service.MAX_STDIN_SIZE_BYTES) {
+    return 'Standard input (stdin) exceeds maximum allowed size (64 KB)';
+  }
+  return null;
+};
+
+/**
  * @desc    Get all coding problems with optional filters
  * @route   GET /api/coding/problems
  * @access  Public
@@ -169,11 +183,16 @@ const runCode = async (req, res) => {
       });
     }
 
+    const stdinError = validateStdinPayload(req.body.stdin);
+    if (stdinError) {
+      return res.status(400).json({ success: false, message: stdinError });
+    }
+
     // Fail-closed guard: Judge0 must be configured
     if (!judge0Service.isConfigured()) {
       return res.status(503).json({
         success: false,
-        message: 'Code execution service is currently unavailable. Please configure JUDGE0_API_URL in backend/.env'
+        message: 'Code execution service is currently unavailable. Please try again shortly.'
       });
     }
 
@@ -322,11 +341,16 @@ const submitCode = async (req, res) => {
       });
     }
 
+    const stdinError = validateStdinPayload(req.body.stdin);
+    if (stdinError) {
+      return res.status(400).json({ success: false, message: stdinError });
+    }
+
     // Fail-closed guard: Judge0 must be configured
     if (!judge0Service.isConfigured()) {
       return res.status(503).json({
         success: false,
-        message: 'Code execution service is currently unavailable. Please configure JUDGE0_API_URL in backend/.env'
+        message: 'Code execution service is currently unavailable. Please try again shortly.'
       });
     }
 

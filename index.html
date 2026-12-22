@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PrepLaunch | Student Placement Preparation Portal</title>
+  <title>Student Placement Preparation Portal</title>
+  <meta name="description" content="Student Placement Preparation Portal — Comprehensive campus placement preparation platform featuring aptitude tests, technical assessments, coding practice, interview Q&A, company guides, and an ATS resume builder.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-size='28' font-weight='800' fill='white'%3ESP%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,8 +17,8 @@
   <nav class="navbar">
     <div class="container nav-container">
       <a href="index.html" class="nav-brand">
-        <div class="brand-icon">P</div>
-        <div>Prep<span>Launch</span></div>
+        <div class="brand-icon">SP</div>
+        <div>Student <span>Placement Portal</span></div>
       </a>
 
       <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">☰</button>
@@ -51,7 +53,7 @@
         Ace Your Campus Placements With <span>Confidence & Mastery</span>
       </h1>
       <p class="hero-subtitle">
-        A comprehensive, all-in-one placement portal featuring 500+ verified aptitude questions, subject-wise coding practice, company-specific guides, interview archives, and an ATS resume builder.
+        Student Placement Preparation Portal is a comprehensive, all-in-one platform featuring 5,000 verified aptitude questions across 31 subtopics, subject-wise coding practice, company-specific guides, interview archives, and an ATS resume builder.
       </p>
       <div class="hero-actions">
         <a href="aptitude.html" class="btn btn-lg btn-primary">Start Aptitude Practice →</a>
@@ -66,7 +68,7 @@
     <div class="container">
       <div class="grid-4">
         <div class="stat-item">
-          <div class="stat-num">500+</div>
+          <div class="stat-num" id="homeAptCount">5,000</div>
           <div class="stat-label">Verified Aptitude MCQs</div>
         </div>
         <div class="stat-item">
@@ -99,7 +101,7 @@
           <div class="feature-icon-wrapper icon-blue">🧠</div>
           <h3 style="font-size: 1.25rem; font-weight: 700;">Aptitude Preparation</h3>
           <p style="color: var(--text-muted); font-size: 0.925rem; line-height: 1.6;">
-            500+ questions across Quantitative Aptitude, Logical Reasoning, Verbal Ability, Data Interpretation, and Analytical Ability with full explanations.
+            5,000 questions across Quantitative Aptitude, Logical Reasoning, Verbal Ability, Data Interpretation, and Analytical Ability with full step-by-step explanations.
           </p>
           <a href="aptitude.html" style="font-weight: 600; margin-top: auto; display: inline-flex; align-items: center; gap: 0.35rem;">
             Practice Aptitude &rarr;
@@ -200,8 +202,8 @@
       <div class="footer-grid">
         <div>
           <div class="footer-brand">
-            <div class="brand-icon" style="width: 2rem; height: 2rem; font-size: 0.95rem;">P</div>
-            <span>PrepLaunch Portal</span>
+            <div class="brand-icon" style="width: 2rem; height: 2rem; font-size: 0.85rem;">SP</div>
+            <span>Student Placement Preparation Portal</span>
           </div>
           <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
             A modern, comprehensive placement preparation platform crafted specifically for Computer Science and Engineering students.
@@ -237,12 +239,28 @@
       </div>
 
       <div class="footer-bottom">
-        &copy; 2026 PrepLaunch Portal. Designed for Computer Science & Engineering Students. All rights reserved.
+        &copy; 2026 Student Placement Preparation Portal. Designed for Computer Science & Engineering Students. All rights reserved.
       </div>
     </div>
   </footer>
 
+  <script src="js/config.js"></script>
   <script src="js/api.js"></script>
   <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      try {
+        if (window.api) {
+          const meta = await window.api.get('/aptitude/meta');
+          if (meta && meta.success && meta.data && typeof meta.data.totalQuestions === 'number') {
+            const el = document.getElementById('homeAptCount');
+            if (el) el.textContent = meta.data.totalQuestions.toLocaleString();
+          }
+        }
+      } catch (e) {
+        // Keep default 5,000 display if server is offline
+      }
+    });
+  </script>
 </body>
 </html>

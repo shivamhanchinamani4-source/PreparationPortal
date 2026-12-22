@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aptitude Preparation (550+ Questions) | PrepLaunch</title>
+  <title>Aptitude Preparation (5,000 Questions) | Student Placement Preparation Portal</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-size='28' font-weight='800' fill='white'%3ESP%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,6 +17,7 @@
       margin-bottom: 1.5rem;
       border-bottom: 2px solid var(--border-color);
       padding-bottom: 0.5rem;
+      flex-wrap: wrap;
     }
     .mode-tab-btn {
       padding: 0.65rem 1.25rem;
@@ -54,7 +56,7 @@
       border: 1px solid var(--border-color);
       border-radius: var(--radius-lg);
       padding: 1.5rem;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.25rem;
       box-shadow: var(--shadow-sm);
       transition: var(--transition);
     }
@@ -78,6 +80,23 @@
       color: white;
       border-color: var(--primary);
     }
+    .explorer-pagination-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1.5rem;
+      padding: 1rem 1.25rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+    }
+    .badge-advanced {
+      background: #fae8ff;
+      color: #86198f;
+      border: 1px solid #f0abfc;
+    }
     @media print {
       body * { visibility: hidden; }
       #testResultSection, #testResultSection * { visibility: visible; }
@@ -91,8 +110,8 @@
   <nav class="navbar">
     <div class="container nav-container">
       <a href="index.html" class="nav-brand">
-        <div class="brand-icon">P</div>
-        <div>Prep<span>Launch</span></div>
+        <div class="brand-icon">SP</div>
+        <div>Student <span>Placement Portal</span></div>
       </a>
 
       <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">☰</button>
@@ -127,18 +146,21 @@
           <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
             <div>
               <span class="badge" style="background: rgba(255,255,255,0.2); color: white; margin-bottom: 0.5rem;" id="totalQuestionsBadge">
-                550+ Placement MCQs Available
+                5,000 Placement MCQs Available
               </span>
               <h1 style="font-size: 2rem; font-weight: 800; margin-bottom: 0.35rem;">
-                Aptitude Preparation & Test Engine
+                Aptitude Preparation &amp; Test Engine
               </h1>
               <p style="color: #bfdbfe; font-size: 0.95rem;">
-                Quantitative, Logical, Verbal, Data Interpretation, and Analytical Ability questions designed for campus hiring assessments (TCS, Infosys, Wipro, Accenture, Cognizant, etc.).
+                5,000 verified Quantitative, Logical, Verbal, Data Interpretation, and Analytical questions across 31 subtopics and 4 difficulty levels (Easy to Advanced).
               </p>
             </div>
-            <div style="display: flex; gap: 0.75rem;">
+            <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+              <button class="btn btn-secondary" onclick="switchAptitudeMode('explorer')" style="background: rgba(255,255,255,0.15); color: white; border-color: rgba(255,255,255,0.3);">
+                📚 Browse 5,000 Qs
+              </button>
               <button class="btn btn-secondary" onclick="switchAptitudeMode('history')" style="background: rgba(255,255,255,0.15); color: white; border-color: rgba(255,255,255,0.3);">
-                📋 View Test History
+                📋 Test History
               </button>
               <button class="btn btn-success" onclick="startTest('exam')">
                 ⏱️ Start Timed Exam
@@ -150,7 +172,10 @@
         <!-- Mode Switcher Tabs -->
         <div class="mode-tab-bar">
           <button class="mode-tab-btn active" id="tabModeTest" onclick="switchAptitudeMode('test')">
-            ⏱️ Timed Practice & Test Engine
+            ⏱️ Timed Practice &amp; Test Engine
+          </button>
+          <button class="mode-tab-btn" id="tabModeExplorer" onclick="switchAptitudeMode('explorer')">
+            📚 Question Bank Explorer (<span id="tabExplorerTotalCount">5,000</span>)
           </button>
           <button class="mode-tab-btn" id="tabModeHistory" onclick="switchAptitudeMode('history')">
             📋 My Test History
@@ -158,31 +183,36 @@
         </div>
 
         <!-- Universal Filter & Search Controls -->
-        <div class="card" style="margin-bottom: 2rem;">
-          <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-main); margin-bottom: 1.25rem;">
-            🎯 Filter & Search Questions
-          </h3>
+        <div class="card" id="filterCardSection" style="margin-bottom: 2rem;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.5rem;">
+            <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-main); margin: 0;">
+              🎯 Filter &amp; Search Questions
+            </h3>
+            <button type="button" class="btn btn-sm btn-outline" onclick="resetAllAptitudeFilters()">
+              ↺ Reset Filters
+            </button>
+          </div>
 
           <div class="form-row" style="margin-bottom: 1.25rem;">
             <!-- Category Filter -->
             <div class="form-group" style="margin-bottom: 0;">
               <label class="form-label" for="filterCategory">Subject / Category</label>
               <select id="filterCategory" class="form-control">
-                <option value="all">All Categories (5 Categories)</option>
-                <option value="Quantitative Aptitude">Quantitative Aptitude (156 Qs)</option>
-                <option value="Logical Reasoning">Logical Reasoning (116 Qs)</option>
-                <option value="Verbal Ability">Verbal Ability (111 Qs)</option>
-                <option value="Data Interpretation">Data Interpretation (84 Qs)</option>
-                <option value="Analytical Ability">Analytical Ability (84 Qs)</option>
+                <option value="all">All Categories (5,000 Qs)</option>
+                <option value="Quantitative Aptitude">Quantitative Aptitude</option>
+                <option value="Logical Reasoning">Logical Reasoning</option>
+                <option value="Verbal Ability">Verbal Ability</option>
+                <option value="Data Interpretation">Data Interpretation</option>
+                <option value="Analytical Ability">Analytical Ability</option>
               </select>
             </div>
 
-            <!-- Topic Filter -->
+            <!-- Subtopic Filter (31 Subtopics) -->
             <div class="form-group" style="margin-bottom: 0;">
-              <label class="form-label" for="filterTopic">Topic</label>
+              <label class="form-label" for="filterTopic">Subtopic (31 Subtopics)</label>
               <select id="filterTopic" class="form-control">
-                <option value="all">All Topics</option>
-                <!-- Populated dynamically by aptitude.js -->
+                <option value="all">All Subtopics</option>
+                <!-- Populated dynamically by aptitude.js from /api/aptitude/meta -->
               </select>
             </div>
 
@@ -190,10 +220,11 @@
             <div class="form-group" style="margin-bottom: 0;">
               <label class="form-label" for="filterDifficulty">Difficulty Level</label>
               <select id="filterDifficulty" class="form-control">
-                <option value="all">All Difficulties</option>
-                <option value="Easy">Easy (Foundational)</option>
-                <option value="Medium">Medium (Campus Standard)</option>
-                <option value="Hard">Hard (Digital / Advanced)</option>
+                <option value="all">All Difficulties (4 Levels)</option>
+                <option value="Easy">Easy (Foundational • 1 Mark)</option>
+                <option value="Medium">Medium (Campus Standard • 1 Mark)</option>
+                <option value="Hard">Hard (Digital / High • 2 Marks)</option>
+                <option value="Advanced">Advanced (Tier-1 / Competitive • 3 Marks)</option>
               </select>
             </div>
           </div>
@@ -201,8 +232,13 @@
           <!-- Search & Test Parameters Row -->
           <div class="form-row" style="align-items: flex-end;">
             <div class="form-group" style="margin-bottom: 0; flex: 2;">
-              <label class="form-label" for="searchQuestions">Search Keywords in Questions</label>
-              <input type="text" id="searchQuestions" class="form-control" placeholder="Search by concept, formula, words (e.g. Percentage, Clock, Syllogism, Permutation)...">
+              <label class="form-label" for="searchQuestions">Search Keywords or Question ID</label>
+              <div style="display: flex; gap: 0.5rem;">
+                <input type="text" id="searchQuestions" class="form-control" placeholder="Search keyword or ID (e.g. Bayes, Percentage, Syllogism, APT-2500)...">
+                <button type="button" class="btn btn-secondary btn-sm" id="btnSearchQuestions" onclick="triggerSearch()" style="white-space: nowrap;">
+                  🔍 Search
+                </button>
+              </div>
             </div>
 
             <div class="form-group test-param-control" style="margin-bottom: 0;">
@@ -213,7 +249,7 @@
                 <option value="15">15 Questions</option>
                 <option value="20">20 Questions (Mock Exam)</option>
                 <option value="30">30 Questions (Full Assessment)</option>
-                <option value="all">All Filtered Questions</option>
+                <option value="50">50 Questions (Max Batch)</option>
               </select>
             </div>
 
@@ -234,10 +270,16 @@
           <!-- Action bar -->
           <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border-color); flex-wrap: wrap; gap: 1rem;">
             <div style="font-size: 0.9rem; font-weight: 600; color: var(--text-muted);" id="filteredCount">
-              Loading questions...
+              Loading question metadata...
             </div>
             
-            <div style="display: flex; gap: 0.75rem;" id="testSetupActionBtns">
+            <div style="display: flex; gap: 0.65rem; flex-wrap: wrap;" id="testSetupActionBtns">
+              <button class="btn btn-outline" onclick="startTest('random')" title="Practice randomized questions matching your filters">
+                🎲 Random Practice
+              </button>
+              <button class="btn btn-secondary" onclick="startTest('advanced')" title="Challenge yourself with Hard & Advanced tier-1 questions">
+                🔥 Advanced Aptitude Test
+              </button>
               <button class="btn btn-primary" onclick="startTest('exam')" title="Simulate timed campus placement exam">
                 ⏱️ Start Timed Exam &rarr;
               </button>
@@ -247,61 +289,113 @@
 
         <!-- VIEW A: Test Mode Category Cards Overview -->
         <div id="testModeOverview">
-          <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">Explore Aptitude By Category</h3>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
+            <h3 style="font-size: 1.25rem; font-weight: 700; margin: 0;">Explore Aptitude By Category</h3>
+            <span style="font-size: 0.85rem; color: var(--text-muted);" id="difficultySummaryText">
+              Easy: 1,250 • Medium: 1,250 • Hard: 1,250 • Advanced: 1,250
+            </span>
+          </div>
           <div class="grid-3" style="margin-bottom: 2rem;">
             <div class="card card-hover" style="cursor: pointer;" onclick="quickFilterCategory('Quantitative Aptitude')">
               <div class="feature-icon-wrapper icon-blue" style="margin-bottom: 0.75rem;">📐</div>
               <h4 style="font-weight: 700; font-size: 1.1rem; margin-bottom: 0.35rem;">Quantitative Aptitude</h4>
               <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5;">
-                Number System, Percentage, Profit & Loss, SI/CI, Ratio, Average, Time & Work, Speed Distance, Ages, Probability, P&C, Mixtures, Clocks & Mensuration.
+                Number Systems, Percentages, Profit &amp; Loss, SI/CI, Ratios, Averages, Time &amp; Work, Speed Distance, Probability, P&amp;C, Algebra, Mixtures &amp; Mensuration.
               </p>
-              <span class="badge badge-primary" style="margin-top: 1rem;" id="cardCountQuant">156 Questions</span>
+              <span class="badge badge-primary" style="margin-top: 1rem;" id="cardCountQuant">Loading...</span>
             </div>
 
             <div class="card card-hover" style="cursor: pointer;" onclick="quickFilterCategory('Logical Reasoning')">
               <div class="feature-icon-wrapper icon-emerald" style="margin-bottom: 0.75rem;">🧩</div>
               <h4 style="font-weight: 700; font-size: 1.1rem; margin-bottom: 0.35rem;">Logical Reasoning</h4>
               <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5;">
-                Number Series, Alphabet Series, Coding & Decoding, Blood Relations, Direction Sense, Seating Arrangements, Puzzles, Syllogisms, Cubes & Dices.
+                Number &amp; Letter Series, Coding &amp; Decoding, Blood Relations, Directions, Seating Arrangements, Puzzles, Syllogisms, Analogies, Clocks &amp; Calendars.
               </p>
-              <span class="badge badge-success" style="margin-top: 1rem;" id="cardCountLog">116 Questions</span>
+              <span class="badge badge-success" style="margin-top: 1rem;" id="cardCountLog">Loading...</span>
             </div>
 
             <div class="card card-hover" style="cursor: pointer;" onclick="quickFilterCategory('Verbal Ability')">
               <div class="feature-icon-wrapper icon-purple" style="margin-bottom: 0.75rem;">📖</div>
               <h4 style="font-weight: 700; font-size: 1.1rem; margin-bottom: 0.35rem;">Verbal Ability</h4>
               <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5;">
-                Grammar, Vocabulary, Synonyms & Antonyms, Sentence Correction, Reading Comprehension, Fill in the Blanks, Error Detection, Para Jumbles.
+                Reading Comprehension, Sentence Correction, Grammar, Vocabulary, Synonyms &amp; Antonyms, Para Jumbles, and Fill in the Blanks.
               </p>
-              <span class="badge badge-primary" style="margin-top: 1rem;" id="cardCountVerb">111 Questions</span>
+              <span class="badge badge-primary" style="margin-top: 1rem;" id="cardCountVerb">Loading...</span>
             </div>
 
             <div class="card card-hover" style="cursor: pointer;" onclick="quickFilterCategory('Data Interpretation')">
               <div class="feature-icon-wrapper icon-amber" style="margin-bottom: 0.75rem;">📊</div>
               <h4 style="font-weight: 700; font-size: 1.1rem; margin-bottom: 0.35rem;">Data Interpretation</h4>
               <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5;">
-                Tables, Bar Graphs, Pie Charts, Line Graphs, Paragraph-based Caselets, Radar Web Charts, and Missing Data Tables.
+                Tables, Bar Graphs, Pie Charts, Line Graphs, Caselets, Radar Web Charts, and Missing Data Tables.
               </p>
-              <span class="badge badge-warning" style="margin-top: 1rem;" id="cardCountDI">84 Questions</span>
+              <span class="badge badge-warning" style="margin-top: 1rem;" id="cardCountDI">Loading...</span>
             </div>
 
             <div class="card card-hover" style="cursor: pointer;" onclick="quickFilterCategory('Analytical Ability')">
               <div class="feature-icon-wrapper icon-rose" style="margin-bottom: 0.75rem;">🔍</div>
               <h4 style="font-weight: 700; font-size: 1.1rem; margin-bottom: 0.35rem;">Analytical Ability</h4>
               <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5;">
-                Logical Sequences, Data Sufficiency, Statement & Conclusion, Statement & Assumption, Course of Action, Cause & Effect.
+                Statement &amp; Conclusions, Assumptions, Course of Action, Cause &amp; Effect, Data Sufficiency, and Logical Sequences.
               </p>
-              <span class="badge badge-danger" style="margin-top: 1rem;" id="cardCountAna">84 Questions</span>
+              <span class="badge badge-danger" style="margin-top: 1rem;" id="cardCountAna">Loading...</span>
             </div>
           </div>
         </div>
 
-        <!-- VIEW B: My Test History -->
+        <!-- VIEW B: Paginated Question Bank Explorer (All 5,000 Questions) -->
+        <div id="explorerModeContainer" style="display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.75rem;">
+            <div>
+              <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--text-main); margin: 0 0 0.2rem 0;">
+                📚 Question Bank Explorer
+              </h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;" id="explorerSummaryText">
+                Browse, search, and verify individual practice questions page-by-page. Answers &amp; explanations reveal only after checking.
+              </p>
+            </div>
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+              <label for="explorerPerPage" style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">Per Page:</label>
+              <select id="explorerPerPage" class="form-control" style="width: auto; padding: 0.35rem 0.65rem; font-size: 0.85rem;" onchange="changeExplorerLimit()">
+                <option value="10" selected>10</option>
+                <option value="20">20</option>
+                <option value="50">50</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="explorerQuestionList">
+            <!-- Populated dynamically via GET /api/aptitude/questions -->
+          </div>
+
+          <!-- Pagination Bar -->
+          <div class="explorer-pagination-bar" id="explorerPaginationBar" style="display: none;">
+            <div id="explorerPageInfo" style="font-size: 0.875rem; font-weight: 600; color: var(--text-muted);">
+              Page 1 of 500
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap;">
+              <button type="button" class="btn btn-sm btn-secondary" id="expFirstBtn" onclick="goToExplorerPage(1)">⏮ First</button>
+              <button type="button" class="btn btn-sm btn-secondary" id="expPrevBtn" onclick="goToExplorerPage(explorerPage - 1)">&larr; Prev</button>
+
+              <div style="display: inline-flex; align-items: center; gap: 0.35rem; margin: 0 0.25rem;">
+                <span style="font-size: 0.8rem; color: var(--text-muted);">Go to page:</span>
+                <input type="number" id="explorerPageJumpInput" min="1" value="1" class="form-control" style="width: 78px; padding: 0.3rem 0.5rem; font-size: 0.85rem;" onkeydown="if(event.key === 'Enter') jumpToExplorerPageInput()">
+                <button type="button" class="btn btn-sm btn-primary" onclick="jumpToExplorerPageInput()">Go</button>
+              </div>
+
+              <button type="button" class="btn btn-sm btn-secondary" id="expNextBtn" onclick="goToExplorerPage(explorerPage + 1)">Next &rarr;</button>
+              <button type="button" class="btn btn-sm btn-secondary" id="expLastBtn" onclick="goToExplorerPage(explorerTotalPages)">Last ⏭</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIEW C: My Test History -->
         <div id="historyModeContainer" style="display: none;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.75rem;">
             <div>
               <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.25rem;">
-                📋 Aptitude Test History & Progress
+                📋 Aptitude Test History &amp; Progress
               </h3>
               <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">
                 All tests submitted by your authenticated profile with verified scores and accuracy.
@@ -341,9 +435,10 @@
           <div class="question-card">
             <div class="q-meta">
               <span class="q-number">Question #<span id="qDisplayNum">1</span></span>
-              <div style="display: flex; gap: 0.5rem; align-items: center;">
+              <div style="display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap;">
                 <span class="badge" id="qDiffBadge">Medium</span>
                 <span style="font-size: 0.8rem; color: var(--text-muted);" id="qTopicPill"></span>
+                <span class="badge badge-primary" id="qMarksBadge" style="font-size: 0.72rem;">1 Mark</span>
               </div>
             </div>
 
@@ -355,9 +450,9 @@
               <!-- 4 Options injected by aptitude.js -->
             </div>
 
-            <!-- Instant explanation box (practice mode) -->
+            <!-- Pre-submission explanation box remains hidden during test -->
             <div class="explanation-box" id="explanationContainer" style="display: none;">
-              <!-- Explanation injected by aptitude.js -->
+              <!-- Explanation injected after submission -->
             </div>
 
             <!-- Action buttons -->
@@ -434,7 +529,7 @@
           <div class="score-circle" id="resultCircle" style="--score-pct: 70;">
             <div class="score-circle-inner">
               <span class="score-val" id="resultScoreVal">7/10</span>
-              <span class="score-sub">Total Score</span>
+              <span class="score-sub" id="resultMarksSub">Total Score</span>
             </div>
           </div>
 
@@ -445,7 +540,7 @@
           </div>
 
           <!-- Score Breakdown Grid -->
-          <div class="result-breakdown" style="grid-template-columns: repeat(4, 1fr);">
+          <div class="result-breakdown">
             <div class="breakdown-box">
               <div class="count" style="color: var(--primary);" id="resultAccuracyVal">70%</div>
               <div style="font-size: 0.75rem; color: var(--text-muted); font-weight: 600;">ACCURACY</div>
@@ -467,7 +562,7 @@
           <!-- Action Buttons -->
           <div style="display: flex; justify-content: center; gap: 0.75rem; margin-bottom: 2.5rem; flex-wrap: wrap;">
             <button class="btn btn-primary" onclick="retakeTest()">
-              🔄 Retake Test
+              🔄 Back to Setup
             </button>
             <button class="btn btn-secondary" onclick="window.print()">
               🖨️ Print Scorecard
@@ -481,7 +576,7 @@
           <div style="text-align: left;">
             <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-color); padding-bottom: 0.75rem; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.75rem;">
               <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--text-main); margin: 0;">
-                Detailed Question Review & Explanations
+                Detailed Question Review &amp; Explanations
               </h3>
               
               <!-- Review Filters -->
@@ -505,11 +600,12 @@
 
   <footer class="footer">
     <div class="container" style="text-align: center; font-size: 0.825rem; color: var(--text-light);">
-      &copy; 2026 PrepLaunch Portal. Designed for Computer Science & Engineering Students.
+      &copy; 2026 Student Placement Preparation Portal. Designed for Computer Science &amp; Engineering Students.
     </div>
   </footer>
 
   <!-- Application Logic -->
+  <script src="js/config.js"></script>
   <script src="js/api.js"></script>
   <script src="js/main.js"></script>
   <script src="js/aptitude.js"></script>

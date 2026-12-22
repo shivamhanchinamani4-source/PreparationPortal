@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Admin Management Console | PrepLaunch Portal</title>
+  <title>Admin Management Console | Student Placement Preparation Portal</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-size='28' font-weight='800' fill='white'%3ESP%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -103,6 +104,16 @@
       justify-content: flex-end;
       background: #f8fafc;
     }
+    @media (max-width: 600px) {
+      .admin-modal-header,
+      .admin-modal-body,
+      .admin-modal-footer {
+        padding: 1rem;
+      }
+      .admin-brand-text {
+        font-size: 0.92rem;
+      }
+    }
   </style>
 </head>
 <body style="min-height: 100vh; display: flex; flex-direction: column; background: var(--bg-main);">
@@ -110,9 +121,9 @@
   <!-- Navbar -->
   <nav class="navbar">
     <div class="container nav-container">
-      <a href="admin-dashboard.html" class="nav-brand">
+      <a href="admin-dashboard.html" class="nav-brand" style="flex-shrink: 1; min-width: 0;">
         <div class="brand-icon" style="background: var(--primary);">👑</div>
-        <div>PrepLaunch <span>Admin</span></div>
+        <div class="admin-brand-text">Placement Portal <span>Admin</span></div>
       </a>
       <div class="nav-auth" id="navAuth">
         <button class="btn btn-sm btn-secondary" onclick="logoutAdmin()">Logout</button>
@@ -130,7 +141,7 @@
           <span class="admin-header-badge">Management Console</span>
           <span id="adminNameDisplay" style="font-size: 0.85rem; color: var(--text-muted);">Signed in as Administrator</span>
         </div>
-        <h1 style="font-size: 1.75rem; font-weight: 800; color: var(--text-main); margin: 0;">Portal Overview & Student Management</h1>
+        <h1 style="font-size: 1.75rem; font-weight: 800; color: var(--text-main); margin: 0;">Student Placement Preparation Portal — Admin Overview</h1>
       </div>
       <div>
         <button class="btn btn-sm btn-outline" onclick="loadDashboardData()" id="refreshBtn">
@@ -151,7 +162,7 @@
         <div class="spinner" style="margin: 0 auto 0.75rem;"></div>
         <p>Loading platform metrics from database...</p>
       </div>
-      <div id="statsGrid" style="display: none; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem;">
+      <div id="statsGrid" style="display: none; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1rem;">
         <!-- Registered Students -->
         <div class="stat-card-admin">
           <div class="stat-title">Registered Students</div>
@@ -224,7 +235,7 @@
             <tr style="border-bottom: 2px solid var(--border-color); color: var(--text-muted); font-size: 0.8rem; text-transform: uppercase;">
               <th style="padding: 0.75rem 1rem;">Student</th>
               <th style="padding: 0.75rem 1rem;">Branch</th>
-              <th style="padding: 0.75rem 1rem;">Graduation</th>
+              <th style="padding: 0.75rem 1rem;">Semester</th>
               <th style="padding: 0.75rem 1rem;">College</th>
               <th style="padding: 0.75rem 1rem;">Registered</th>
               <th style="padding: 0.75rem 1rem; text-align: right;">Action</th>
@@ -279,10 +290,11 @@
   <!-- Footer -->
   <footer class="footer" style="padding: 1.5rem 0; margin-top: auto;">
     <div class="container" style="text-align: center; font-size: 0.825rem; color: var(--text-light);">
-      &copy; 2026 PrepLaunch Portal. Protected Management Console.
+      &copy; 2026 Student Placement Preparation Portal. Protected Management Console.
     </div>
   </footer>
 
+  <script src="js/config.js"></script>
   <script src="js/api.js"></script>
   <script src="js/main.js"></script>
   <script src="js/admin-dashboard.js"></script>

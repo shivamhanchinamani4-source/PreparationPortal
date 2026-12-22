@@ -3,12 +3,31 @@
  * js/progress.js - Performance Analytics, Charts & History Controller with Live Coding Practice Integration
  */
 
+const progressSummaryState = {
+  aptitudeTests: 0,
+  technicalTests: 0,
+  codingSolved: 0,
+  interviewCompleted: 0
+};
+
 if (typeof document !== 'undefined' && typeof document.addEventListener === 'function') {
   document.addEventListener('DOMContentLoaded', () => {
-    renderProgressPage();
+    const apiClient = (typeof window !== 'undefined' && window.api) ? window.api : (typeof api !== 'undefined' ? api : null);
+    if (apiClient && apiClient.isAuthenticated()) {
+      // Avoid overriding authenticated backend metrics with stale localStorage values
+      setElemText('progTotalAttempted', '...');
+      setElemText('progAccuracy', '...');
+      setElemText('progCorrectAnswers', '...');
+      setElemText('progIncorrectAnswers', '...');
+      setElemText('progCodingSolved', '...');
+      setElemText('progTotalTests', '...');
+    } else {
+      renderProgressPage();
+    }
     loadProgressAptitudeAnalytics();
     loadProgressCodingAnalytics();
     loadProgressTechnicalAnalytics();
+    loadProgressInterviewAnalytics();
   });
 }
 
@@ -120,9 +139,9 @@ function drawTrendChart(history) {
 
   if (history.length === 0) {
     ctx.fillStyle = '#64748b';
-    ctx.font = '14px Inter, sans-serif';
+    ctx.font = width < 420 ? '12px Inter, sans-serif' : '14px Inter, sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText('Take tests to generate your performance trend graph!', width / 2, height / 2);
+    ctx.fillText('Take tests to generate your performance trend graph!', width / 2, height / 2, Math.max(180, width - 24));
     return;
   }
 
@@ -202,10 +221,14 @@ function renderTestHistoryTable(history) {
       <td style="padding: 0.85rem 1rem; color: var(--text-muted);">${escapeHtml(t.timeTaken || '10:00')}</td>
       <td style="padding: 0.85rem 1rem; color: var(--text-muted);">${escapeHtml(t.date || '')}</td>
       <td style="padding: 0.85rem 1rem;">
-        <button class="btn btn-sm btn-danger" onclick="deleteTestRecord('${t.id}')" title="Delete record">🗑️</button>
+        <button type="button" class="btn btn-sm btn-danger" data-delete-testid="${escapeHtml(String(t.id || ''))}" title="Delete record">🗑️</button>
       </td>
     </tr>
   `).join('');
+
+  tbody.querySelectorAll('[data-delete-testid]').forEach((btn) => {
+    btn.addEventListener('click', () => deleteTestRecord(btn.getAttribute('data-delete-testid')));
+  });
 }
 
 function deleteTestRecord(testId) {
@@ -220,11 +243,19 @@ function deleteTestRecord(testId) {
 }
 
 function resetAllProgress() {
-  if (typeof confirm === 'function' && confirm('CAUTION: Are you sure you want to reset all your learning progress, test history, and aptitude stats? This cannot be undone!')) {
+  if (typeof confirm === 'function' && confirm('CAUTION: Are you sure you want to clear your local browser progress cache? Server-stored assessment records remain preserved.')) {
     localStorage.removeItem(STORAGE_KEYS.PROGRESS);
-    renderProgressPage();
+    const apiClient = (typeof window !== 'undefined' && window.api) ? window.api : (typeof api !== 'undefined' ? api : null);
+    if (apiClient && apiClient.isAuthenticated()) {
+      loadProgressAptitudeAnalytics();
+      loadProgressCodingAnalytics();
+      loadProgressTechnicalAnalytics();
+      loadProgressInterviewAnalytics();
+    } else {
+      renderProgressPage();
+    }
     if (typeof showToast === 'function') {
-      showToast('All progress metrics have been reset to zero.', 'warning');
+      showToast('Local browser progress cache cleared.', 'info');
     }
   }
 }
@@ -290,14 +321,17 @@ async function loadProgressAptitudeAnalytics() {
   }
 
   try {
-    const response = await apiClient.get('/aptitude/history');
+    const response = await apiClient.get('/aptitude/history?limit=50');
 
     if (!response || !response.success || !Array.isArray(response.data)) {
       throw new Error(response?.message || 'Failed to retrieve aptitude assessment records.');
     }
 
-    const records = response.data;
-    const totalAssessments = records.length;
+    const records = Array.from(
+      new Map(response.data.map(item => [String(item._id || item.createdAt), item])).values()
+    );
+    const totalAssessments = response.pagination?.total ?? records.length;
+    progressSummaryState.aptitudeTests = totalAssessments;
 
     if (totalAssessments === 0) {
       // Empty state
@@ -305,7 +339,7 @@ async function loadProgressAptitudeAnalytics() {
       if (progCorrectAnswers) progCorrectAnswers.textContent = '0';
       if (progIncorrectAnswers) progIncorrectAnswers.textContent = '0';
       if (progAccuracy) progAccuracy.textContent = '0%';
-      if (progTotalTests) progTotalTests.textContent = '0';
+      if (progTotalTests) progTotalTests.textContent = String(progressSummaryState.aptitudeTests + progressSummaryState.technicalTests);
 
       if (catContainer) {
         catContainer.innerHTML = `
@@ -383,7 +417,7 @@ async function loadProgressAptitudeAnalytics() {
       }
     });
 
-    const overallAccuracy = Math.round(sumAccuracy / totalAssessments);
+    const overallAccuracy = Math.round(sumAccuracy / records.length);
     const latestTest = records[0];
     const latestScoreText = `${latestTest.score} / ${latestTest.totalQuestions}`;
     const latestAccuracy = latestTest.accuracy !== undefined ? latestTest.accuracy : Math.round((latestTest.score / latestTest.totalQuestions) * 100);
@@ -395,7 +429,7 @@ async function loadProgressAptitudeAnalytics() {
     if (progCorrectAnswers) progCorrectAnswers.textContent = totalScoreSum;
     if (progIncorrectAnswers) progIncorrectAnswers.textContent = totalIncorrectSum;
     if (progAccuracy) progAccuracy.textContent = `${overallAccuracy}%`;
-    if (progTotalTests) progTotalTests.textContent = totalAssessments;
+    if (progTotalTests) progTotalTests.textContent = String(progressSummaryState.aptitudeTests + progressSummaryState.technicalTests);
 
     // Render Category-wise Performance Bars
     if (catContainer) {
@@ -485,7 +519,7 @@ async function loadProgressAptitudeAnalytics() {
               ${latestScoreText}
             </div>
             <div style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.4rem;">
-              Accuracy: <strong>${latestAccuracy}%</strong> (${latestTest.category})
+              Accuracy: <strong>${latestAccuracy}%</strong> (${escapeHtml(latestTest.category || '')})
             </div>
           </div>
 
@@ -497,7 +531,7 @@ async function loadProgressAptitudeAnalytics() {
               ${bestScoreText}
             </div>
             <div style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.4rem;">
-              Peak accuracy: <strong>${bestAccuracy}%</strong> (${bestRecord.category})
+              Peak accuracy: <strong>${bestAccuracy}%</strong> (${escapeHtml(bestRecord.category || '')})
             </div>
           </div>
 
@@ -517,6 +551,11 @@ async function loadProgressAptitudeAnalytics() {
     }
   } catch (err) {
     console.error('Error loading progress aptitude analytics:', err);
+    if (progTotalAttempted) progTotalAttempted.textContent = '—';
+    if (progCorrectAnswers) progCorrectAnswers.textContent = '—';
+    if (progIncorrectAnswers) progIncorrectAnswers.textContent = '—';
+    if (progAccuracy) progAccuracy.textContent = '—';
+    if (progTotalTests) progTotalTests.textContent = '—';
     if (container) {
       container.innerHTML = `
         <div style="text-align: center; padding: 1.5rem; background: #fef2f2; border: 1px solid #fecaca; border-radius: var(--radius-md); color: #991b1b;">
@@ -578,10 +617,27 @@ async function loadProgressCodingAnalytics() {
       throw new Error('No coding progress data returned');
     }
 
-    // Update top metric card
+    // Update top metric card and language breakdown list strictly from backend data
+    progressSummaryState.codingSolved = progData.uniqueSolvedCount || 0;
     const progCodingSolvedEl = document.getElementById('progCodingSolved');
     if (progCodingSolvedEl) {
       progCodingSolvedEl.textContent = progData.uniqueSolvedCount;
+    }
+
+    const codingSubjectListEl = document.getElementById('codingSubjectList');
+    if (codingSubjectListEl && progData.languageBreakdown) {
+      const langs = [
+        { label: 'Python 3 Accepted', count: progData.languageBreakdown.python || 0 },
+        { label: 'C++ Accepted', count: progData.languageBreakdown.cpp || 0 },
+        { label: 'Java Accepted', count: progData.languageBreakdown.java || 0 },
+        { label: 'C Accepted', count: progData.languageBreakdown.c || 0 }
+      ];
+      codingSubjectListEl.innerHTML = langs.map(item => `
+        <div style="display: flex; justify-content: space-between; align-items: center; padding: 0.65rem 0; border-bottom: 1px solid var(--border-color);">
+          <span style="font-weight: 500; font-size: 0.9rem;">${escapeHtml(item.label)}</span>
+          <span class="badge ${item.count > 0 ? 'badge-success' : 'badge-primary'}">${item.count} Solved</span>
+        </div>
+      `).join('');
     }
 
     const solvedPct = progData.totalAvailableProblems > 0
@@ -661,7 +717,7 @@ async function loadProgressCodingAnalytics() {
                       ${dateStr}
                     </td>
                     <td style="padding: 0.75rem 1rem;">
-                      <a href="coding.html?problem=${item.problem}" class="btn btn-sm btn-outline" style="font-size: 0.75rem; padding: 0.2rem 0.5rem;">
+                      <a href="coding.html?problem=${encodeURIComponent(String(item.problem || ''))}" class="btn btn-sm btn-outline" style="font-size: 0.75rem; padding: 0.2rem 0.5rem;">
                         Solve Again
                       </a>
                     </td>
@@ -802,6 +858,7 @@ async function loadProgressCodingAnalytics() {
     `;
   } catch (err) {
     console.error('Error loading progress coding analytics:', err);
+    setElemText('progCodingSolved', '—');
     container.innerHTML = `
       <div style="text-align: center; padding: 1.5rem; background: #fef2f2; border: 1px solid #fecaca; border-radius: var(--radius-md); color: #991b1b;">
         <p style="margin: 0 0 0.75rem 0; font-weight: 600; font-size: 0.9rem;">
@@ -857,6 +914,8 @@ async function loadProgressTechnicalAnalytics() {
     }
 
     const records = response.data;
+    progressSummaryState.technicalTests = records.length;
+    setElemText('progTotalTests', String(progressSummaryState.aptitudeTests + progressSummaryState.technicalTests));
 
     if (records.length === 0) {
       container.innerHTML = `
@@ -1027,6 +1086,99 @@ async function loadProgressTechnicalAnalytics() {
   }
 }
 
+async function loadProgressInterviewAnalytics() {
+  const container = document.getElementById('progInterviewContainer');
+  if (!container) return;
+
+  const apiClient = (typeof window !== 'undefined' && window.api) ? window.api : (typeof api !== 'undefined' ? api : null);
+  if (!apiClient || !apiClient.isAuthenticated()) {
+    container.innerHTML = `
+      <div style="text-align: center; padding: 2rem 1.5rem; background: var(--bg-subtle); border-radius: var(--radius-md);">
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 0.75rem;">
+          Sign in to synchronize and inspect your Interview Preparation progress.
+        </p>
+        <a href="login.html" class="btn btn-sm btn-primary">Sign In</a>
+      </div>
+    `;
+    return;
+  }
+
+  container.innerHTML = `
+    <div style="text-align: center; padding: 2rem 1rem;">
+      <div class="spinner" style="margin-bottom: 0.75rem;"></div>
+      <p style="color: var(--text-muted); font-size: 0.85rem;">Loading interview preparation progress...</p>
+    </div>
+  `;
+
+  try {
+    const [progRes, metaRes] = await Promise.all([
+      apiClient.get('/interview/progress'),
+      apiClient.get('/interview/meta')
+    ]);
+
+    if (!progRes || !progRes.success || !progRes.data) {
+      throw new Error(progRes?.message || 'Unable to retrieve interview progress.');
+    }
+
+    const completed = Array.isArray(progRes.data.completedQuestions) ? progRes.data.completedQuestions : [];
+    const bookmarks = Array.isArray(progRes.data.bookmarks) ? progRes.data.bookmarks : [];
+    const totalBank = metaRes?.data?.totalQuestions || 491;
+    const pct = totalBank > 0 ? Math.min(100, Math.round((completed.length / totalBank) * 100)) : 0;
+
+    progressSummaryState.interviewCompleted = completed.length;
+
+    container.innerHTML = `
+      <div class="grid-3" style="gap: 1rem;">
+        <div class="card" style="padding: 1rem; background: var(--bg-subtle);">
+          <div style="font-size: 0.8rem; font-weight: 600; color: var(--text-muted); margin-bottom: 0.25rem;">
+            Questions Completed
+          </div>
+          <div style="font-size: 1.75rem; font-weight: 800; color: var(--text-main);">
+            ${completed.length} <span style="font-size: 0.95rem; font-weight: 500; color: var(--text-muted);">/ ${totalBank}</span>
+          </div>
+          <div style="width: 100%; height: 6px; background: rgba(0,0,0,0.08); border-radius: var(--radius-full); overflow: hidden; margin-top: 0.4rem;">
+            <div style="width: ${pct}%; height: 100%; background: var(--success);"></div>
+          </div>
+        </div>
+
+        <div class="card" style="padding: 1rem; background: var(--bg-subtle);">
+          <div style="font-size: 0.8rem; font-weight: 600; color: var(--text-muted); margin-bottom: 0.25rem;">
+            Bank Coverage
+          </div>
+          <div style="font-size: 1.75rem; font-weight: 800; color: var(--primary);">
+            ${pct}%
+          </div>
+          <div style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.4rem;">
+            Technical &amp; Use-Case questions
+          </div>
+        </div>
+
+        <div class="card" style="padding: 1rem; background: var(--bg-subtle);">
+          <div style="font-size: 0.8rem; font-weight: 600; color: var(--text-muted); margin-bottom: 0.25rem;">
+            Bookmarked Questions
+          </div>
+          <div style="font-size: 1.75rem; font-weight: 800; color: #b45309;">
+            ${bookmarks.length}
+          </div>
+          <div style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.4rem;">
+            Saved for quick revision
+          </div>
+        </div>
+      </div>
+    `;
+  } catch (err) {
+    console.error('Error loading progress interview analytics:', err);
+    container.innerHTML = `
+      <div style="text-align: center; padding: 1.5rem; background: #fef2f2; border: 1px solid #fecaca; border-radius: var(--radius-md); color: #991b1b;">
+        <p style="margin: 0 0 0.75rem 0; font-weight: 600; font-size: 0.9rem;">
+          Unable to retrieve interview preparation progress: ${escapeHtml(err.message || 'Network error')}
+        </p>
+        <button class="btn btn-sm btn-outline" onclick="loadProgressInterviewAnalytics()">Retry</button>
+      </div>
+    `;
+  }
+}
+
 // CommonJS export for testing
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = {
@@ -1034,6 +1186,7 @@ if (typeof module !== 'undefined' && module.exports) {
     loadProgressAptitudeAnalytics,
     loadProgressCodingAnalytics,
     loadProgressTechnicalAnalytics,
+    loadProgressInterviewAnalytics,
     renderCategoryBars,
     renderCodingBreakdown,
     renderTestHistoryTable

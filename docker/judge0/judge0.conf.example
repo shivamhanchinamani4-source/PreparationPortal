@@ -1,0 +1,66 @@
+# Self-Hosted Judge0 CE v1.13.1 Configuration Template
+# ---------------------------------------------------------------------------
+# SETUP INSTRUCTIONS:
+# 1. Copy this file to: docker/judge0/judge0.conf
+# 2. Replace ALL placeholder passwords/tokens with strong random values.
+# 3. NEVER commit docker/judge0/judge0.conf to Git (.gitignore excludes it).
+# ---------------------------------------------------------------------------
+
+# Environment Mode
+RAILS_ENV=production
+
+# Persistent Rails Session Secret (generate 128 hex chars; never leave blank)
+SECRET_KEY_BASE=replace_with_strong_random_128_hex_secret_key_base
+
+# Number of Puma web workers/threads inside Judge0 API server
+COUNT=1
+RAILS_MAX_THREADS=5
+
+# ===========================================================================
+# Authentication Protection (Recommended even on 127.0.0.1 loopback)
+# Leave blank only if relying strictly on 127.0.0.1 isolation, OR generate a
+# strong random token and set the same token as JUDGE0_API_KEY in backend/.env.
+# ===========================================================================
+AUTHN_HEADER=X-Auth-Token
+AUTHN_TOKEN=replace_with_strong_random_judge0_auth_token
+
+# ===========================================================================
+# PostgreSQL Configuration (Internal Docker Network Only - Not Exposed)
+# ===========================================================================
+POSTGRES_HOST=db
+POSTGRES_PORT=5432
+POSTGRES_DB=judge0
+POSTGRES_USER=judge0
+POSTGRES_PASSWORD=replace_with_strong_random_postgres_password
+
+# ===========================================================================
+# Redis Configuration (Internal Docker Network Only - Not Exposed)
+# ===========================================================================
+REDIS_HOST=redis
+REDIS_PORT=6379
+REDIS_PASSWORD=replace_with_strong_random_redis_password
+
+# ===========================================================================
+# Execution & Sandbox Hardening Limits
+# Matches backend/services/judge0Service.js caps and prevents resource abuse
+# ===========================================================================
+ENABLE_WAIT_RESULT=true
+ENABLE_BATCHED_SUBMISSIONS=false
+ENABLE_CALLBACKS=false
+ENABLE_ADDITIONAL_FILES=false
+
+MAX_QUEUE_SIZE=100
+MAX_CPU_TIME_LIMIT=5.0
+MAX_CPU_EXTRA_TIME=1.0
+MAX_WALL_TIME_LIMIT=10.0
+MAX_MEMORY_LIMIT=256000
+MAX_STACK_LIMIT=65536
+MAX_MAX_PROCESSES_AND_OR_THREADS=64
+ENABLE_PER_PROCESS_AND_THREAD_TIME_LIMIT=false
+ENABLE_PER_PROCESS_AND_THREAD_MEMORY_LIMIT=false
+ALLOW_ENABLE_NETWORK=false
+MAX_FILE_SIZE=1024
+
+# Cleanup submissions safely after 14 days (in minutes) to preserve disk space
+SUBMISSION_CACHE_DURATION=1
+MAINTENANCE_MODE=false

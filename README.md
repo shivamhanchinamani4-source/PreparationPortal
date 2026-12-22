@@ -1,188 +1,216 @@
-# PrepLaunch - Student Placement Preparation Portal
+# Student Placement Preparation Portal
 
-A complete, modern, professional, and accessible web-based placement preparation portal designed specifically for Computer Science & Engineering students preparing for campus recruitment drives.
-
----
-
-## 🌟 Key Features & Modules
-
-### 1. Home Page (`index.html`)
-- Modern heroic banner with call-to-actions.
-- Platform statistics counter (500+ Questions, 7 Core Subjects, 10 MNC Guides).
-- Feature cards summarizing all portal capabilities.
-- Recruiter logo ribbons and direct navigation shortcuts.
-
-### 2. Student Authentication (`login.html` & `register.html`)
-- Student registration capturing Name, College, Branch, Graduation Year, and Password.
-- 1-Click Demo Login (`rahul@student.edu` / `password123`) for instant testing.
-- LocalStorage-backed authentication and user session persistence.
-
-### 3. Student Dashboard (`dashboard.html`)
-- Personalized greeting and student college details.
-- Real-time preparation metrics: Total Aptitude Attempted, Accuracy Rate, Coding Problems Solved, Interview Questions Reviewed, and Resume ATS Score.
-- Overall Placement Readiness circular progress ring (weighted: 30% Aptitude, 30% Coding, 20% Interview, 20% Resume).
-- Daily learning streak tracker with automatic daily resets.
-- Interactive Today's Learning Goals checklist.
-- Recent test activities log.
-
-### 4. Aptitude Preparation – 500+ Questions (`aptitude.html`)
-- **519 verified multiple-choice questions** across 5 categories and all required subtopics:
-  - **Quantitative Aptitude (144 Questions):** Number System, Percentage, Profit & Loss, Simple & Compound Interest, Ratio & Proportion, Average, Time & Work, Time Speed Distance, Problems on Ages, Probability, Permutation & Combination, Mixtures & Allegations.
-  - **Logical Reasoning (110 Questions):** Number Series, Alphabet Series, Coding & Decoding, Blood Relations, Direction Sense, Seating Arrangements, Puzzles, Syllogisms, Analogy, Classification.
-  - **Verbal Ability (105 Questions):** Grammar, Vocabulary, Synonyms & Antonyms, Sentence Correction, Reading Comprehension, Fill in the Blanks, Error Detection.
-  - **Data Interpretation (80 Questions):** Tables, Bar Graphs, Pie Charts, Line Graphs, Caselets.
-  - **Analytical Ability (80 Questions):** Logical Sequences, Data Sufficiency, Statement & Conclusion, Statement & Assumption.
-- Every question contains 4 options, correct answer, detailed mathematical/logical explanation, category, topic, and difficulty (Easy, Medium, Hard).
-- **Test Engine Capabilities:**
-  - Subject, topic, difficulty filters and live keyword search.
-  - Timed Exam Mode (configurable countdown timer) or Instant Practice Mode.
-  - Color-coded Question Palette: Answered (Green), Marked for Review (Amber), Current Active (Blue), Unvisited (Gray).
-  - Clear choice, mark for review, previous and next navigation.
-  - Automated scoring, accuracy percentage calculation, and comprehensive answer review with explanations.
-  - Retake test option.
-
-### 5. Coding Preparation – Subject-Wise Bank (`coding.html`)
-- Dedicated subject sections:
-  1. **C Programming:** Basics & Data Types, Operators, Conditionals, Loops, Arrays, Strings, Functions, Pointers, Structures, Recursion.
-  2. **C++ & OOP:** Classes & Objects, Constructors, Inheritance, Polymorphism, Encapsulation, Abstraction, Function Overloading, STL.
-  3. **Java:** Java Basics, OOP, Inheritance, Interfaces, Exception Handling, Collections, Multithreading, Strings, JDBC.
-  4. **Python:** Python Basics, Variables, Lists/Tuples, Dicts/Sets, Functions, OOP, File Handling, Exception Handling, Modules.
-  5. **DBMS:** Database Fundamentals, Keys, ER Model, Normalization (1NF to BCNF), SQL, Transactions, ACID Properties, Indexing, Joins.
-  6. **Additional CSE Subjects:** Data Structures, Algorithms, Operating Systems, Computer Networks, Software Engineering.
-  7. **SQL Practice:** SELECT, WHERE, GROUP BY, ORDER BY, Joins, Subqueries, Aggregate Functions, Constraints.
-- Each subject features both MCQs with instant feedback and Coding Challenges with sample inputs, outputs, optimal approaches, and full solution code.
-
-### 6. Interview Preparation (`interview.html`)
-- HR Interview Questions with sample answers structured using the STAR method.
-- Technical Interview Questions across C, C++, Java, Python, DBMS & SQL, OS & Networks, and DSA.
-- Interactive accordion view, live keyword search, "Mark as Reviewed" progress tracking, and Bookmark functionality.
-
-### 7. Company Information (`companies.html`)
-- Comprehensive guides for the Top 10 Recruiters:
-  1. TCS (Tata Consultancy Services)
-  2. Infosys
-  3. Wipro
-  4. Accenture
-  5. Cognizant
-  6. Capgemini
-  7. IBM
-  8. HCLTech
-  9. Tech Mahindra
-  10. Deloitte
-- For each company: Overview, Eligibility Criteria (CGPA, backlogs, education gaps), Selection Process Workflow, Assessment Exam Pattern Table, High-Yield Technical Topics, HR Questions, and official recruitment disclaimer notes.
-
-### 8. Resume Preparation & ATS Checker (`resume.html`)
-- Multi-section resume builder: Personal details, Education, Technical skills, Projects, Experience, Certifications, Achievements.
-- Live real-time preview sheet.
-- 3 template styles: Modern Clean, Classic Corporate, Minimalist Tech.
-- Real-time dynamic ATS Readiness Score calculator (0-100) with pass/fail checklist items.
-- 1-Click "Load Sample CSE Resume" button.
-- One-click PDF printing (`window.print()`).
-
-### 9. Progress Tracking & Performance Analytics (`progress.html`)
-- Overall statistics cards: Questions attempted, Accuracy rate, Solved coding challenges, Total tests taken.
-- Zero-dependency HTML5 Canvas line/bar chart displaying accuracy trends over tests.
-- Category-wise aptitude accuracy progress bars.
-- Coding domain proficiency breakdown.
-- Full Historical Test Log with date, score, accuracy, and record deletion.
-- Progress export (JSON backup download) and full progress reset options.
+A full-stack web application designed to help engineering students prepare systematically for campus recruitment drives. It brings together aptitude practice, branch-specific technical assessments, live multi-language coding execution powered by self-hosted Judge0 CE, HR and technical interview archives, company preparation guides, an ATS-friendly resume builder, performance analytics, and a role-protected administrator console.
 
 ---
 
-## 📁 Project Structure
+## 1. Project Introduction
 
-```
+The **Student Placement Preparation Portal** provides a centralized, structured platform for undergraduate engineering students to practice every stage of the campus placement process in one place. Rather than juggling separate websites for aptitude tests, core branch quizzes, coding sandboxes, interview Q&A, company patterns, and resume formatting, students can track their preparation end-to-end through a single authenticated portal.
+
+---
+
+## 2. Problem Statement
+
+Engineering students preparing for campus placements face several practical challenges:
+- Study resources for aptitude, core technical subjects, coding, interview preparation, and company patterns are scattered across disconnected platforms.
+- Most static practice tools lack server-side scoring, persistent progress tracking, or branch-specific technical assessments for non-CS disciplines.
+- Students often lack a safe, isolated environment to compile and evaluate coding solutions against hidden test cases alongside a single-page ATS resume builder.
+- Placement coordinators and administrators lack a consolidated view of registered students and assessment activity.
+
+---
+
+## 3. Objectives
+
+- Deliver a unified, responsive web portal covering all major stages of campus placement preparation.
+- Provide secure student registration and login using bcrypt password hashing and JWT authentication.
+- Offer a verified, server-scored **5,000-question Aptitude Bank** with timed exam and instant practice modes.
+- Deliver **branch-specific Technical Assessments** across **13 engineering branches**.
+- Enable **live code execution and automated grading** in C, C++, Java, and Python via a self-hosted **Judge0 CE** Docker sandbox.
+- Provide a searchable **Interview Question Bank (491 questions)** with bookmarking and completion tracking persisted to MongoDB.
+- Supply structured **Company Placement Guides** covering eligibility criteria, selection workflows, exam patterns, and high-yield topics.
+- Offer an interactive **ATS Resume Builder** with live preview, template switching, checklist scoring, and PDF printing.
+- Maintain a protected **Admin Management Console** for viewing platform metrics and registered student records.
+
+---
+
+## 4. Technologies Used
+
+### Frontend
+- **HTML5 & CSS3:** Semantic markup, CSS custom properties, Flexbox, CSS Grid, responsive media queries, inline SVG favicon, and print stylesheet for PDF resume export.
+- **Vanilla JavaScript (ES6+):** Modular page controllers (`js/*.js`) with centralized API client (`js/api.js`) and environment-aware config (`js/config.js`).
+- **HTML5 Canvas:** Zero-dependency trend chart rendering on the Progress Analytics page.
+- **LocalStorage API:** Session token storage and client-side resume/cache support.
+
+### Backend
+- **Node.js & Express (`^5.3.0`):** RESTful API architecture with centralized error handling and strict CORS policy.
+- **MongoDB & Mongoose (`^9.12.3`):** Persistent document database for users, question banks, test results, coding submissions, and interview progress.
+- **Authentication & Security:** `jsonwebtoken` (`^9.0.3`), `bcryptjs` (`^3.0.3`), `express-rate-limit` (`^8.7.5`), role-based access control (`protect` / `requireAdmin`), and environment-based secret validation via `dotenv` (`^18.0.10`).
+
+### Code Execution Engine
+- **Judge0 CE (`v1.13.1`):** Self-hosted Docker Compose stack (`db` PostgreSQL 16.2, `redis` 7.2.4, `server`, `workers`) with custom cgroup v2 `isolate` support bound locally to `127.0.0.1:2358`.
+
+---
+
+## 5. Main Modules
+
+| Module | Page | Description |
+| --- | --- | --- |
+| **Home Page** | `index.html` | Portal overview, live aptitude question counter, module cards, recruiter ribbon, and quick navigation. |
+| **Student Auth** | `login.html`, `register.html` | Student registration (name, email, password, branch, semester, college) and JWT login with rate limiting. |
+| **Student Dashboard** | `dashboard.html` | Readiness ring (weighted 30% Aptitude, 30% Coding, 20% Interview, 20% Resume), streak tracker, daily goals, profile editor, module summaries, and recent activity table. |
+| **Aptitude Engine** | `aptitude.html` | **5,000 verified MCQs** across 5 categories (*Quantitative Aptitude*: 2,086; *Logical Reasoning*: 1,394; *Verbal Ability*: 1,160; *Analytical Ability*: 200; *Data Interpretation*: 160), 31 subtopics, 4 difficulty levels (1,250 each), timed/practice modes, question palette, and server-side evaluation. |
+| **Technical Assessments** | `technical.html` | **130 branch-specific MCQs** across **13 engineering branches** (CSE, ISE, ECE, EEE, Mechanical, Civil, AI & ML, AI & DS, Chemical, Biotechnology, Automobile, Aerospace, Robotics & Automation) with subject/difficulty filtering, authoritative grading, and attempt history. |
+| **Coding Practice** | `coding.html` | **8 curated algorithmic problems** with live multi-language editor (C, C++, Java, Python), sample test cases, hidden test evaluation via Judge0 CE, submission history, and core language MCQs tab. |
+| **Interview Preparation** | `interview.html` | **491 interview questions** (*Technical Interview Questions*: 360; *Real-World Use Case Questions*: 100; *Classic Interview Archive*: 31) with search, filtering, bookmarking, and completed-state persistence. |
+| **Company Guides** | `companies.html` | Recruiter preparation profiles (TCS, Infosys, Wipro, Accenture, Cognizant, Amazon, Capgemini, IBM, HCLTech, Tech Mahindra, Deloitte) with eligibility, process workflow, exam pattern tables, and HR topics. |
+| **ATS Resume Builder** | `resume.html` | Interactive builder with 3 templates (*Modern Clean*, *Classic Corporate*, *Minimalist Tech*), live preview, real-time ATS score/checklist, sample CSE resume loader, and one-click PDF print (`window.print()`). |
+| **Progress & Analytics** | `progress.html` | HTML5 Canvas accuracy trend chart, category/subject breakdowns, live API-backed Aptitude, Coding, Technical, and Interview analytics, JSON export, and historical log table. |
+| **Admin Console** | `admin-login.html`, `admin-dashboard.html` | Protected management portal with role-guarded endpoints (`/api/admin/overview`, `/api/admin/students`, `/api/admin/students/:id`), searchable/paginated student directory, and student activity modal. |
+
+---
+
+## 6. System Requirements
+
+- **Operating System:** Windows 10/11 (with WSL 2 for Docker Desktop), macOS, or Linux.
+- **Node.js:** v18+ recommended (tested with Node.js `v25.9.0`).
+- **Python:** Python 3.x (optional, for serving static frontend files locally or running data scripts).
+- **Database:** MongoDB Community Server (local `127.0.0.1:27017`) or MongoDB Atlas cluster.
+- **Docker Desktop (for Coding Execution):** Required to run the self-hosted Judge0 CE stack locally (WSL 2 engine enabled on Windows).
+- **Browser:** Modern Chromium/Firefox/Edge/Safari browser.
+
+---
+
+## 7. Project Structure
+
+```text
 student placement/
-│
-├── index.html                  # Portal Home Page
-├── login.html                  # Student Login
-├── register.html               # Student Registration
-├── dashboard.html              # Student Dashboard & Command Center
-├── aptitude.html               # 500+ Question Aptitude Test Engine
-├── coding.html                 # Subject-wise Coding Bank & Challenges
-├── interview.html              # HR & Technical Interview Q&A
-├── companies.html              # Top 10 MNC Placement Guides
-├── resume.html                 # ATS Resume Builder & Live Preview
-├── progress.html               # Performance Analytics & Canvas Charts
-│
+├── index.html                  # Home page
+├── login.html                  # Student login
+├── register.html               # Student registration
+├── dashboard.html              # Student dashboard & profile editor
+├── aptitude.html               # 5,000-question aptitude test engine
+├── technical.html              # Branch-specific technical assessment
+├── coding.html                 # Live coding workspace (Judge0 CE) & MCQs
+├── interview.html              # 491-question interview archive
+├── companies.html              # Company placement guides
+├── resume.html                 # ATS resume builder & live preview
+├── progress.html               # Performance analytics & charts
+├── admin-login.html            # Admin login
+├── admin-dashboard.html        # Protected admin console
 ├── css/
-│   └── style.css               # Unified modern, responsive stylesheet
-│
-├── js/
-│   ├── main.js                 # Global session state, navigation, streak & toasts
-│   ├── auth.js                 # Registration & Login handlers
-│   ├── dashboard.js            # Dashboard stats & daily goals
-│   ├── aptitude.js             # Test engine, timer, palette & results
-│   ├── coding.js               # Coding subject switcher & problem viewer
-│   ├── interview.js            # Accordion, search & bookmarking
-│   ├── companies.js            # Company guides and exam pattern renderer
-│   ├── resume.js               # Live resume builder & ATS scoring algorithm
-│   └── progress.js             # Performance analytics & HTML5 canvas trend charts
-│
-├── data/
-│   ├── aptitude/               # 519 Aptitude Questions
-│   │   ├── quantitative.js     # Quantitative Aptitude (144 questions)
-│   │   ├── logical.js          # Logical Reasoning (110 questions)
-│   │   ├── verbal.js           # Verbal Ability (105 questions)
-│   │   ├── di.js               # Data Interpretation (80 questions)
-│   │   ├── analytical.js       # Analytical Ability (80 questions)
-│   │   ├── index.js            # Master question bank aggregator
-│   │   └── all_questions.json  # Raw JSON question bank export
-│   │
-│   ├── coding/                 # Subject-wise Coding Data
-│   │   ├── c_programming.js    # C Language MCQs & Challenges
-│   │   ├── cpp.js              # C++ & OOP MCQs & Challenges
-│   │   ├── java.js             # Java MCQs & Challenges
-│   │   ├── python.js           # Python MCQs & Challenges
-│   │   ├── dbms.js             # DBMS MCQs & Queries
-│   │   ├── cse_subjects.js     # OS, CN, DSA, SE Questions
-│   │   ├── sql_practice.js     # SQL MCQs & Query Challenges
-│   │   └── index.js            # Master coding subjects loader
-│   │
-│   ├── interview/
-│   │   ├── interview_data.js   # HR & Technical Interview Questions
-│   │   └── interview_data.json # Raw JSON interview data
-│   │
-│   └── companies/
-│       ├── companies_data.js   # Top 10 Recruiters Data
-│       └── companies_data.json # Raw JSON company data
-│
-└── scripts/                    # Generation and validation scripts
-    ├── generate_aptitude.py
-    ├── generate_coding.py
-    └── generate_interview_companies.py
+│   └── style.css               # Master responsive stylesheet
+├── js/                         # Frontend API client, config, and page modules
+├── data/                       # Static/seed JSON & JS datasets
+├── backend/
+│   ├── server.js               # Express server entry point
+│   ├── .env.example            # Environment variable template
+│   ├── config/db.js            # MongoDB connection setup
+│   ├── models/                 # Mongoose schemas
+│   ├── controllers/            # Route business logic
+│   ├── routes/                 # Express API routes
+│   ├── middleware/             # JWT auth, RBAC, and rate limiters
+│   ├── services/judge0Service.js # Judge0 CE API integration
+│   └── utils/                  # Database seed scripts
+├── docker/judge0/              # Self-hosted Judge0 CE v1.13.1 Docker Compose stack
+├── README.md                   # Project documentation
+└── SUBMISSION_REPORT.md        # College submission report & verification results
 ```
 
 ---
 
-## 💻 Technologies Used
+## 8. Installation Instructions
 
-- **HTML5:** Semantic, accessible layout.
-- **CSS3:** Custom properties (CSS variables), Flexbox, CSS Grid, media queries, print stylesheet.
-- **JavaScript (ES6+):** Pure vanilla JavaScript without external dependencies.
-- **HTML5 Canvas:** Custom charts for accuracy and score trend visualization without heavy chart libraries.
-- **LocalStorage API:** Full frontend data persistence for registered users, sessions, progress, daily goals, learning streaks, test history, and resumes.
-- **JSON & Data Scripts:** Structured question banks compatible with standard browser execution via double-click or local server.
+### Step 1: Install Backend Dependencies
+```bash
+cd backend
+npm install
+```
+
+### Step 2: Configure Environment Variables
+Copy `backend/.env.example` to `backend/.env` and fill in your local values:
+```bash
+# Windows PowerShell
+Copy-Item backend\.env.example backend\.env
+```
+Required variables in `backend/.env`:
+- `PORT` (default `5000`)
+- `NODE_ENV` (`development` for local runs)
+- `MONGODB_URI` (local MongoDB URI or Atlas connection string)
+- `JWT_SECRET` (strong random string, 32+ characters recommended)
+- `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `ADMIN_NAME` (used by `backend/utils/seedAdmin.js`)
+- `JUDGE0_API_URL` (`http://127.0.0.1:2358` for local Docker Judge0)
+- `JUDGE0_API_KEY` (matching `AUTHN_TOKEN` from `docker/judge0/judge0.conf`, if authentication is enabled)
+
+> **Security Note:** Never commit `backend/.env` or `docker/judge0/judge0.conf` to version control. Both are ignored in `.gitignore`.
 
 ---
 
-## 🚀 How to Run the Website
+## 9. Database & Judge0 Setup
 
-1. **Option 1 (Direct Double-Click):**
-   Simply open `index.html` in any web browser (Google Chrome, Microsoft Edge, Firefox, Safari). All question files and scripts are designed to work without needing a web server.
+### MongoDB Setup & Seeding
+1. Ensure MongoDB is running locally (or your MongoDB Atlas URI is configured in `backend/.env`).
+2. Seed the question banks and initial admin account from inside the `backend/` folder:
+```bash
+cd backend
+npm run seed:aptitude
+npm run seed:technical
+npm run seed:coding
+node utils/seedInterview.js
+node utils/seedAdmin.js
+```
 
-2. **Option 2 (Local Development Server):**
-   If you have Python installed:
-   ```bash
-   python -m http.server 8000
-   ```
-   Or using Node.js:
-   ```bash
-   npx serve .
-   ```
-   Then navigate to `http://localhost:8000` in your browser.
+### Self-Hosted Judge0 CE Setup (Docker)
+Detailed Windows/WSL 2 instructions are located in [`docker/judge0/README.md`](docker/judge0/README.md). Quick start:
+1. Copy `docker/judge0/judge0.conf.example` to `docker/judge0/judge0.conf` and set strong random passwords for PostgreSQL, Redis, and `AUTHN_TOKEN`.
+2. Set `JUDGE0_API_KEY` in `backend/.env` to match `AUTHN_TOKEN`.
+3. Start the containers:
+```bash
+cd docker/judge0
+docker compose up -d db redis
+docker compose up -d server workers
+```
+4. Verify container health:
+```bash
+docker compose ps
+```
+5. To stop Judge0 while preserving database volumes:
+```bash
+docker compose down
+```
 
-3. **Instant Testing Credentials:**
-   Click the **"⚡ 1-Click Demo Account"** button on `login.html` to log in as:
-   - **Email:** `rahul@student.edu`
-   - **Password:** `password123`
+---
+
+## 10. How to Run Frontend and Backend
+
+### Start the Backend API Server
+From the project root:
+```bash
+cd backend
+npm start
+```
+The API server starts on `http://localhost:5000`.
+- Health check: `http://localhost:5000/api/health`
+
+### Start the Frontend Static Server
+Open a second terminal in the project root directory:
+```bash
+# Using Python
+python -m http.server 8000 --bind 127.0.0.1
+```
+Or using Node.js:
+```bash
+npx serve -l 8000 .
+```
+Open `http://127.0.0.1:8000` (or `http://localhost:8000`) in your web browser.
+
+---
+
+## 11. Future Enhancements
+
+- Expand the curated live coding problem bank beyond the initial 8 DSA problems and add starter templates for additional languages.
+- Add mock full-length placement tests combining Aptitude, Technical, and Coding sections under a single timer.
+- Support password reset / email verification workflows and OAuth sign-in.
+- Add richer admin analytics charts (branch-wise averages, topic weak-area heatmaps, and CSV report export).
+- Standardize company guide labels (`companies.html`) and expand branch-specific technical question banks.
+- Add automated accessibility (ARIA/label) and end-to-end Playwright/Cypress CI checks.
