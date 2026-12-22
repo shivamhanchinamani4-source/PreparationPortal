@@ -12,7 +12,7 @@
 
 (function (root) {
   const LOCAL_API_URL = 'http://localhost:5000/api';
-  const PRODUCTION_API_URL = '';
+  const PRODUCTION_API_URL = 'https://student-placement-preparation-portal-3.onrender.com/api';
 
   const LOCAL_HOSTNAMES = new Set(['', 'localhost', '127.0.0.1', '0.0.0.0', '::1', '[::1]']);
 
